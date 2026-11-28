@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+.wrangler/
+__pycache__/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.log

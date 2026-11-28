@@ -1,0 +1,346 @@
+diff --git a/contatti.html b/contatti.html
+index c193fd1..1f77a76 100644
+--- a/contatti.html
++++ b/contatti.html
+@@ -3,6 +3,9 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
++    <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192x192.png">
++    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+     <title>Contatti | Hata San Bologna</title>
+     <link rel="alternate" hreflang="it" href="contatti.html">
+     <link rel="alternate" hreflang="en" href="en/contatti.html">
+@@ -13,6 +16,7 @@
+     <link rel="stylesheet" href="navigation.css">
+     <link rel="stylesheet" href="fire-background.css">
+     <script src="navigation.js" defer></script>
++    <script src="booking.js" defer></script>
+     <style>
+         :root { --bg-dark: #000000; --text-light: #f5f5f5; --accent-gold: #c5a059; }
+         body {
+@@ -82,7 +86,7 @@
+                 <a href="en/contatti.html" lang="en" hreflang="en" data-language-link aria-label="Read in English">EN</a>
+             </div>
+             <a href="ordina.html" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-transparent hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-all py-1">Ordina Ora</a>
+-            <a href="#" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
++            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
+         </div>
+         <div id="mobile-menu" hidden>
+             <a href="menu.html">Il nostro menu</a>
+diff --git a/en/contatti.html b/en/contatti.html
+index 49dfc95..e857a92 100644
+--- a/en/contatti.html
++++ b/en/contatti.html
+@@ -3,6 +3,9 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
++    <link rel="icon" type="image/png" sizes="192x192" href="../img/favicon-192x192.png">
++    <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+     <title>Contact | Hata San Bologna</title>
+     <link rel="alternate" hreflang="it" href="../contatti.html">
+     <link rel="alternate" hreflang="en" href="contatti.html">
+@@ -13,6 +16,7 @@
+     <link rel="stylesheet" href="../navigation.css">
+     <link rel="stylesheet" href="../fire-background.css">
+     <script src="../navigation.js" defer></script>
++    <script src="../booking.js" defer></script>
+     <style>
+         :root { --bg-dark: #000000; --text-light: #f5f5f5; --accent-gold: #c5a059; }
+         body {
+@@ -82,7 +86,7 @@
+                 <a href="contatti.html" lang="en" hreflang="en" data-language-link aria-label="Read in English" aria-current="page">EN</a>
+             </div>
+             <a href="order.html" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-transparent hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-all py-1">Order online</a>
+-            <a href="#" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Book</a>
++            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Book</a>
+         </div>
+         <div id="mobile-menu" hidden>
+             <a href="menu.html">Our menu</a>
+diff --git a/en/eventi.html b/en/eventi.html
+index 15a4cc1..dddd176 100644
+--- a/en/eventi.html
++++ b/en/eventi.html
+@@ -3,6 +3,9 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
++    <link rel="icon" type="image/png" sizes="192x192" href="../img/favicon-192x192.png">
++    <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+     <title>Events | Hata San Bologna</title>
+     <link rel="alternate" hreflang="it" href="../eventi.html">
+     <link rel="alternate" hreflang="en" href="eventi.html">
+@@ -14,6 +17,7 @@
+     <link rel="stylesheet" href="../fire-background.css">
+     <link rel="stylesheet" href="../eventi.css">
+     <script src="../navigation.js" defer></script>
++    <script src="../booking.js" defer></script>
+     <style>
+         :root { --bg-dark: #000000; --text-light: #f5f5f5; --accent-gold: #c5a059; }
+         body {
+@@ -82,7 +86,7 @@
+                 <a href="eventi.html" lang="en" hreflang="en" data-language-link aria-label="Read in English" aria-current="page">EN</a>
+             </div>
+             <a href="order.html" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-transparent hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-all py-1">Order online</a>
+-            <a href="#" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Book</a>
++            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Book</a>
+         </div>
+         <div id="mobile-menu" hidden>
+             <a href="menu.html">Our menu</a>
+diff --git a/en/index.html b/en/index.html
+index 7999879..dc9dc1e 100644
+--- a/en/index.html
++++ b/en/index.html
+@@ -3,6 +3,9 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
++    <link rel="icon" type="image/png" sizes="192x192" href="../img/favicon-192x192.png">
++    <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+     <title>Hata San | Japanese Sushi & Robatayaki Bologna</title>
+     <link rel="alternate" hreflang="it" href="../index.html">
+     <link rel="alternate" hreflang="en" href="index.html">
+@@ -10,6 +13,7 @@
+     <link rel="stylesheet" href="../navigation.css">
+     <link rel="stylesheet" href="../fire-background.css">
+     <script src="../navigation.js" defer></script>
++    <script src="../booking.js" defer></script>
+     
+     <!-- Tailwind CSS -->
+     <script src="https://cdn.tailwindcss.com"></script>
+@@ -128,7 +132,7 @@
+                 <a href="index.html" lang="en" hreflang="en" data-language-link aria-label="Read in English" aria-current="page">EN</a>
+             </div>
+             <a href="order.html" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-transparent hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-all py-1">Order online</a>
+-            <a href="#" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Book</a>
++            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Book</a>
+         </div>
+         <div id="mobile-menu" hidden>
+             <a href="menu.html">Our menu</a>
+@@ -141,7 +145,7 @@
+     <!-- Hero Section con Video -->
+     <section class="hero-section">
+         <video autoplay loop muted playsinline class="hero-video">
+-            <source src="https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/11898338_1080_1920_30fps-1.mp4" type="video/mp4">
++            <source src="../video/hero.mp4" type="video/mp4">
+         </video>
+         
+         <div class="hero-content flex-col text-center">
+@@ -183,7 +187,7 @@
+                     At our <strong>Sushi Bar</strong>, skilled chefs handle exceptional ingredients with care, serving raw fish in its purest expression. The intensity of the flame meets the delicacy of our selections, in a setting of contemporary design and soft lighting.
+                 </p>
+                 <div data-aos="fade-up" data-aos-delay="400" class="flex flex-col items-center justify-center gap-4">
+-                    <a href="#" class="btn-outline text-white">Book a table</a>
++                    <a href="#gstpln_openWidget" class="btn-outline text-white">Book a table</a>
+                     <!-- Tasto Ordina visibile solo su mobile -->
+                     <a href="order.html" class="btn-outline text-[var(--accent-gold)] border-[var(--accent-gold)] hover:bg-[var(--accent-gold)] hover:text-black md:hidden">Order online</a>
+                 </div>
+diff --git a/en/menu.html b/en/menu.html
+index a83c2ea..1ac8118 100644
+--- a/en/menu.html
++++ b/en/menu.html
+@@ -3,6 +3,9 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
++    <link rel="icon" type="image/png" sizes="192x192" href="../img/favicon-192x192.png">
++    <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+     <title>Our menu | Hata San Bologna</title>
+     <link rel="alternate" hreflang="it" href="../menu.html">
+     <link rel="alternate" hreflang="en" href="menu.html">
+@@ -12,6 +15,7 @@
+     <link rel="stylesheet" href="../navigation.css">
+     <link rel="stylesheet" href="../fire-background.css">
+     <script src="../navigation.js" defer></script>
++    <script src="../booking.js" defer></script>
+     <style>
+         :root { --bg-dark: #000000; --text-light: #f5f5f5; --accent-gold: #c5a059; }
+         body {
+@@ -82,7 +86,7 @@
+                 <a href="menu.html" lang="en" hreflang="en" data-language-link aria-label="Read in English" aria-current="page">EN</a>
+             </div>
+             <a href="order.html" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-transparent hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-all py-1">Order online</a>
+-            <a href="#" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Book</a>
++            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Book</a>
+         </div>
+         <div id="mobile-menu" hidden>
+             <a href="menu.html" aria-current="page">Our menu</a>
+diff --git a/en/order.html b/en/order.html
+index a5eb93b..c44ebf9 100644
+--- a/en/order.html
++++ b/en/order.html
+@@ -3,6 +3,9 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
++    <link rel="icon" type="image/png" sizes="192x192" href="../img/favicon-192x192.png">
++    <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+     <title>Order Online | Hata San Bologna</title>
+     <link rel="alternate" hreflang="it" href="../ordina.html">
+     <link rel="alternate" hreflang="en" href="order.html">
+@@ -13,6 +16,7 @@
+     <link rel="stylesheet" href="../navigation.css">
+     <link rel="stylesheet" href="../fire-background.css">
+     <script src="../navigation.js" defer></script>
++    <script src="../booking.js" defer></script>
+     <style>
+         :root {
+             --bg-dark: #000000;
+@@ -133,7 +137,7 @@
+                 <a href="order.html" lang="en" hreflang="en" data-language-link aria-label="Read in English" aria-current="page">EN</a>
+             </div>
+             <a href="order.html" aria-current="page" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-[var(--accent-gold)] text-[var(--accent-gold)] transition-all py-1">Order Now</a>
+-            <a href="contatti.html" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Book a Table</a>
++            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Book a Table</a>
+         </div>
+         <div id="mobile-menu" hidden>
+             <a href="menu.html">Our Menu</a>
+diff --git a/eventi.html b/eventi.html
+index c4d93c5..d143d5b 100644
+--- a/eventi.html
++++ b/eventi.html
+@@ -3,6 +3,9 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
++    <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192x192.png">
++    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+     <title>Eventi | Hata San Bologna</title>
+     <link rel="alternate" hreflang="it" href="eventi.html">
+     <link rel="alternate" hreflang="en" href="en/eventi.html">
+@@ -14,6 +17,7 @@
+     <link rel="stylesheet" href="fire-background.css">
+     <link rel="stylesheet" href="eventi.css">
+     <script src="navigation.js" defer></script>
++    <script src="booking.js" defer></script>
+     <style>
+         :root { --bg-dark: #000000; --text-light: #f5f5f5; --accent-gold: #c5a059; }
+         body {
+@@ -82,7 +86,7 @@
+                 <a href="en/eventi.html" lang="en" hreflang="en" data-language-link aria-label="Read in English">EN</a>
+             </div>
+             <a href="ordina.html" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-transparent hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-all py-1">Ordina Ora</a>
+-            <a href="#" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
++            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
+         </div>
+         <div id="mobile-menu" hidden>
+             <a href="menu.html">Il nostro menu</a>
+diff --git a/index.html b/index.html
+index f13e3cb..66f7143 100644
+--- a/index.html
++++ b/index.html
+@@ -3,6 +3,9 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
++    <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192x192.png">
++    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+     <title>Hata San | Japanese Sushi & Robatayaki Bologna</title>
+     <link rel="alternate" hreflang="it" href="index.html">
+     <link rel="alternate" hreflang="en" href="en/index.html">
+@@ -10,6 +13,7 @@
+     <link rel="stylesheet" href="navigation.css">
+     <link rel="stylesheet" href="fire-background.css">
+     <script src="navigation.js" defer></script>
++    <script src="booking.js" defer></script>
+     
+     <!-- Tailwind CSS -->
+     <script src="https://cdn.tailwindcss.com"></script>
+@@ -128,7 +132,7 @@
+                 <a href="en/index.html" lang="en" hreflang="en" data-language-link aria-label="Read in English">EN</a>
+             </div>
+             <a href="ordina.html" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-transparent hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-all py-1">Ordina Ora</a>
+-            <a href="#" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
++            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
+         </div>
+         <div id="mobile-menu" hidden>
+             <a href="menu.html">Il nostro menu</a>
+@@ -141,7 +145,7 @@
+     <!-- Hero Section con Video -->
+     <section class="hero-section">
+         <video autoplay loop muted playsinline class="hero-video">
+-            <source src="https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/11898338_1080_1920_30fps-1.mp4" type="video/mp4">
++            <source src="video/hero.mp4" type="video/mp4">
+         </video>
+         
+         <div class="hero-content flex-col text-center">
+@@ -183,7 +187,7 @@
+                     Non solo fuoco: i nostri maestri del <strong>Sushi Bar</strong> lavorano con tecnica e rispetto una materia prima d'eccellenza, offrendo crudi dal gusto puro ed essenziale. Un incontro perfetto tra l'intensità della fiamma e la delicatezza delle nostre selezioni, in un'atmosfera dal design contemporaneo e luci soffuse.
+                 </p>
+                 <div data-aos="fade-up" data-aos-delay="400" class="flex flex-col items-center justify-center gap-4">
+-                    <a href="#" class="btn-outline text-white">Prenota un tavolo</a>
++                    <a href="#gstpln_openWidget" class="btn-outline text-white">Prenota un tavolo</a>
+                     <!-- Tasto Ordina visibile solo su mobile -->
+                     <a href="ordina.html" class="btn-outline text-[var(--accent-gold)] border-[var(--accent-gold)] hover:bg-[var(--accent-gold)] hover:text-black md:hidden">Ordina</a>
+                 </div>
+diff --git a/menu.html b/menu.html
+index 30cc634..9a9606f 100644
+--- a/menu.html
++++ b/menu.html
+@@ -3,6 +3,9 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
++    <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192x192.png">
++    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+     <title>Menu | Hata San Bologna</title>
+     <link rel="alternate" hreflang="it" href="menu.html">
+     <link rel="alternate" hreflang="en" href="en/menu.html">
+@@ -12,6 +15,7 @@
+     <link rel="stylesheet" href="navigation.css">
+     <link rel="stylesheet" href="fire-background.css">
+     <script src="navigation.js" defer></script>
++    <script src="booking.js" defer></script>
+     <style>
+         :root { --bg-dark: #000000; --text-light: #f5f5f5; --accent-gold: #c5a059; }
+         body {
+@@ -82,7 +86,7 @@
+                 <a href="en/menu.html" lang="en" hreflang="en" data-language-link aria-label="Read in English">EN</a>
+             </div>
+             <a href="ordina.html" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-transparent hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-all py-1">Ordina Ora</a>
+-            <a href="#" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
++            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
+         </div>
+         <div id="mobile-menu" hidden>
+             <a href="menu.html" aria-current="page">Il nostro menu</a>
+diff --git a/ordina.html b/ordina.html
+index cfe0da6..18d7017 100644
+--- a/ordina.html
++++ b/ordina.html
+@@ -3,6 +3,9 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
++    <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192x192.png">
++    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+     <title>Ordina Online | Hata San Bologna</title>
+     <link rel="alternate" hreflang="it" href="ordina.html">
+     <link rel="alternate" hreflang="en" href="en/order.html">
+@@ -13,6 +16,7 @@
+     <link rel="stylesheet" href="navigation.css">
+     <link rel="stylesheet" href="fire-background.css">
+     <script src="navigation.js" defer></script>
++    <script src="booking.js" defer></script>
+     <style>
+         :root {
+             --bg-dark: #000000;
+@@ -133,7 +137,7 @@
+                 <a href="en/order.html" lang="en" hreflang="en" data-language-link aria-label="Read in English">EN</a>
+             </div>
+             <a href="ordina.html" aria-current="page" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-[var(--accent-gold)] text-[var(--accent-gold)] transition-all py-1">Ordina Ora</a>
+-            <a href="contatti.html" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
++            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
+         </div>
+         <div id="mobile-menu" hidden>
+             <a href="menu.html">Il nostro menu</a>

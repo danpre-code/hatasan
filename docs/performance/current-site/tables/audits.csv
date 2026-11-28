@@ -1,0 +1,619 @@
+run,audit,title,score,numeric_value,unit,display,metric_savings
+contatti-desktop-1,first-contentful-paint,First Contentful Paint,0.93,851.6284999999998,millisecond,"0,9 s",{}
+contatti-desktop-1,largest-contentful-paint,Largest Contentful Paint,0.88,1253.0035,millisecond,"1,3 s",{}
+contatti-desktop-1,speed-index,Speed Index,0.38,2613.439094335932,millisecond,"2,6 s",{}
+contatti-desktop-1,max-potential-fid,First Input Delay potenziale max,0.85,145.99999999999955,millisecond,150 ms,{}
+contatti-desktop-1,cumulative-layout-shift,Cumulative Layout Shift,0.05,0.7922925275989499,unitless,"0,792",{}
+contatti-desktop-1,server-response-time,Riduci il tempo di risposta iniziale del server,0,1287,millisecond,Il documento radice ha richiesto 1290 ms,"{""FCP"": 1200, ""LCP"": 1200}"
+contatti-desktop-1,interactive,Time to Interactive,0.61,3929.4571499999993,millisecond,"3,9 s",{}
+contatti-desktop-1,layout-shifts,Evita significative variazioni di layout,0,,,5 variazioni del layout trovate,"{""CLS"": 0.792}"
+contatti-desktop-1,total-byte-weight,Evita payload di rete enormi,0.5,3514443,byte,Dimensioni totali: 3432 KiB,{}
+contatti-desktop-1,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 239 KiB,"{""FCP"": 0, ""LCP"": 0}"
+contatti-desktop-1,unused-javascript,Riduci il codice JavaScript inutilizzato,0,90,millisecond,Risparmio stimato di 545 KiB,"{""FCP"": 0, ""LCP"": 100}"
+contatti-desktop-1,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0.5,311549.7958954065,byte,Risparmio stimato di 304 KiB,"{""FCP"": 0, ""LCP"": 0}"
+contatti-desktop-1,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+contatti-desktop-1,document-latency-insight,Latenza di richiesta di download del documento,0,1187,millisecond,Risparmio stimato di 1190 ms,"{""FCP"": 1200, ""LCP"": 1200}"
+contatti-desktop-1,font-display-insight,Carattere visualizzato,0,220,millisecond,Risparmio stimato di 220 ms,"{""FCP"": 200, ""INP"": 0}"
+contatti-desktop-1,forced-reflow-insight,Adattamento dinamico forzato del contenuto,0,,,,{}
+contatti-desktop-1,image-delivery-insight,Migliora il caricamento delle immagini,0,330183,byte,Risparmio stimato di 322 KiB,"{""FCP"": 0, ""LCP"": 300}"
+contatti-desktop-1,legacy-javascript-insight,JavaScript precedente,0.5,13398,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+contatti-desktop-1,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+contatti-desktop-1,render-blocking-insight,Richieste di blocco del rendering,0,233,millisecond,Risparmio stimato di 230 ms,"{""FCP"": 250, ""LCP"": 0}"
+contatti-desktop-2,first-contentful-paint,First Contentful Paint,0.95,802.8995,millisecond,"0,8 s",{}
+contatti-desktop-2,largest-contentful-paint,Largest Contentful Paint,0.91,1151.5335,millisecond,"1,2 s",{}
+contatti-desktop-2,speed-index,Speed Index,0.23,3174.658262575902,millisecond,"3,2 s",{}
+contatti-desktop-2,max-potential-fid,First Input Delay potenziale max,0.86,141,millisecond,140 ms,{}
+contatti-desktop-2,cumulative-layout-shift,Cumulative Layout Shift,0.05,0.7922925275989499,unitless,"0,792",{}
+contatti-desktop-2,server-response-time,Riduci il tempo di risposta iniziale del server,0,2092,millisecond,Il documento radice ha richiesto 2090 ms,"{""FCP"": 2000, ""LCP"": 2000}"
+contatti-desktop-2,interactive,Time to Interactive,0.63,3824.5604000000003,millisecond,"3,8 s",{}
+contatti-desktop-2,layout-shifts,Evita significative variazioni di layout,0,,,5 variazioni del layout trovate,"{""CLS"": 0.792}"
+contatti-desktop-2,total-byte-weight,Evita payload di rete enormi,0.5,3513010,byte,Dimensioni totali: 3431 KiB,{}
+contatti-desktop-2,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,80,millisecond,Risparmio stimato di 239 KiB,"{""FCP"": 0, ""LCP"": 100}"
+contatti-desktop-2,unused-javascript,Riduci il codice JavaScript inutilizzato,0,80,millisecond,Risparmio stimato di 544 KiB,"{""FCP"": 0, ""LCP"": 100}"
+contatti-desktop-2,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0.5,311526.7437818125,byte,Risparmio stimato di 304 KiB,"{""FCP"": 0, ""LCP"": 0}"
+contatti-desktop-2,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+contatti-desktop-2,document-latency-insight,Latenza di richiesta di download del documento,0,1992,millisecond,Risparmio stimato di 1990 ms,"{""FCP"": 2000, ""LCP"": 2000}"
+contatti-desktop-2,font-display-insight,Carattere visualizzato,0,165,millisecond,Risparmio stimato di 170 ms,"{""FCP"": 150, ""INP"": 0}"
+contatti-desktop-2,forced-reflow-insight,Adattamento dinamico forzato del contenuto,0,,,,{}
+contatti-desktop-2,image-delivery-insight,Migliora il caricamento delle immagini,0,330183,byte,Risparmio stimato di 322 KiB,"{""FCP"": 0, ""LCP"": 300}"
+contatti-desktop-2,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+contatti-desktop-2,legacy-javascript-insight,JavaScript precedente,0.5,13398,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+contatti-desktop-2,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+contatti-desktop-2,render-blocking-insight,Richieste di blocco del rendering,0,235,millisecond,Risparmio stimato di 240 ms,"{""FCP"": 250, ""LCP"": 0}"
+contatti-desktop-3,first-contentful-paint,First Contentful Paint,0.95,806.662,millisecond,"0,8 s",{}
+contatti-desktop-3,largest-contentful-paint,Largest Contentful Paint,0.84,1393.33,millisecond,"1,4 s",{}
+contatti-desktop-3,speed-index,Speed Index,0.32,2805.7405832017103,millisecond,"2,8 s",{}
+contatti-desktop-3,total-blocking-time,Total Blocking Time,0.96,110,millisecond,110 ms,{}
+contatti-desktop-3,max-potential-fid,First Input Delay potenziale max,0.44,270,millisecond,270 ms,{}
+contatti-desktop-3,cumulative-layout-shift,Cumulative Layout Shift,0.05,0.7927355871494031,unitless,"0,793",{}
+contatti-desktop-3,server-response-time,Riduci il tempo di risposta iniziale del server,0,1254,millisecond,Il documento radice ha richiesto 1250 ms,"{""FCP"": 1150, ""LCP"": 1150}"
+contatti-desktop-3,interactive,Time to Interactive,0.58,4054.1261999999997,millisecond,"4,1 s",{}
+contatti-desktop-3,layout-shifts,Evita significative variazioni di layout,0,,,4 variazioni del layout trovate,"{""CLS"": 0.793}"
+contatti-desktop-3,total-byte-weight,Evita payload di rete enormi,0.5,3516820,byte,Dimensioni totali: 3434 KiB,{}
+contatti-desktop-3,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 239 KiB,"{""FCP"": 0, ""LCP"": 0}"
+contatti-desktop-3,unused-javascript,Riduci il codice JavaScript inutilizzato,0,80,millisecond,Risparmio stimato di 546 KiB,"{""FCP"": 0, ""LCP"": 100}"
+contatti-desktop-3,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0.5,317364.5530633146,byte,Risparmio stimato di 310 KiB,"{""FCP"": 0, ""LCP"": 0}"
+contatti-desktop-3,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+contatti-desktop-3,document-latency-insight,Latenza di richiesta di download del documento,0,1154,millisecond,Risparmio stimato di 1150 ms,"{""FCP"": 1150, ""LCP"": 1150}"
+contatti-desktop-3,font-display-insight,Carattere visualizzato,0,135,millisecond,Risparmio stimato di 140 ms,"{""FCP"": 150, ""INP"": 0}"
+contatti-desktop-3,forced-reflow-insight,Adattamento dinamico forzato del contenuto,0,,,,{}
+contatti-desktop-3,image-delivery-insight,Migliora il caricamento delle immagini,0,330183,byte,Risparmio stimato di 322 KiB,"{""FCP"": 0, ""LCP"": 250}"
+contatti-desktop-3,legacy-javascript-insight,JavaScript precedente,0.5,13399,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+contatti-desktop-3,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+contatti-desktop-3,render-blocking-insight,Richieste di blocco del rendering,0,204,millisecond,Risparmio stimato di 200 ms,"{""FCP"": 200, ""LCP"": 0}"
+contatti-mobile-1,first-contentful-paint,First Contentful Paint,0.73,2336.5624999999995,millisecond,"2,3 s",{}
+contatti-mobile-1,largest-contentful-paint,Largest Contentful Paint,0.04,7457.644999999998,millisecond,"7,5 s",{}
+contatti-mobile-1,speed-index,Speed Index,0.29,7228.362277598704,millisecond,"7,2 s",{}
+contatti-mobile-1,total-blocking-time,Total Blocking Time,0.52,565,millisecond,570 ms,{}
+contatti-mobile-1,max-potential-fid,First Input Delay potenziale max,0.02,682,millisecond,680 ms,{}
+contatti-mobile-1,server-response-time,Riduci il tempo di risposta iniziale del server,0,1981,millisecond,Il documento radice ha richiesto 1980 ms,"{""FCP"": 1900, ""LCP"": 1900}"
+contatti-mobile-1,interactive,Time to Interactive,0.02,19705.193750000006,millisecond,"19,7 s",{}
+contatti-mobile-1,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,3905.1839999999634,millisecond,"3,9 s","{""TBT"": 550}"
+contatti-mobile-1,bootup-time,Riduci il tempo di esecuzione di JavaScript,0,1611.7000000000046,millisecond,"1,6 s","{""TBT"": 850}"
+contatti-mobile-1,total-byte-weight,Evita payload di rete enormi,0.5,3309555,byte,Dimensioni totali: 3232 KiB,{}
+contatti-mobile-1,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,190,millisecond,Risparmio stimato di 255 KiB,"{""FCP"": 0, ""LCP"": 200}"
+contatti-mobile-1,unused-javascript,Riduci il codice JavaScript inutilizzato,0,760,millisecond,Risparmio stimato di 570 KiB,"{""FCP"": 0, ""LCP"": 750}"
+contatti-mobile-1,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0.5,251918.4920391061,byte,Risparmio stimato di 246 KiB,"{""FCP"": 0, ""LCP"": 0}"
+contatti-mobile-1,document-latency-insight,Latenza di richiesta di download del documento,0,1881,millisecond,Risparmio stimato di 1880 ms,"{""FCP"": 1900, ""LCP"": 1900}"
+contatti-mobile-1,font-display-insight,Carattere visualizzato,0,120,millisecond,Risparmio stimato di 120 ms,"{""FCP"": 100, ""INP"": 0}"
+contatti-mobile-1,image-delivery-insight,Migliora il caricamento delle immagini,0,310733,byte,Risparmio stimato di 303 KiB,"{""FCP"": 0, ""LCP"": 1500}"
+contatti-mobile-1,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+contatti-mobile-1,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+contatti-mobile-1,legacy-javascript-insight,JavaScript precedente,0,13419,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 200}"
+contatti-mobile-1,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+contatti-mobile-1,render-blocking-insight,Richieste di blocco del rendering,0,508,millisecond,Risparmio stimato di 510 ms,"{""FCP"": 500, ""LCP"": 0}"
+contatti-mobile-2,first-contentful-paint,First Contentful Paint,0.74,2300.0825,millisecond,"2,3 s",{}
+contatti-mobile-2,largest-contentful-paint,Largest Contentful Paint,0.05,7155.507499999999,millisecond,"7,2 s",{}
+contatti-mobile-2,speed-index,Speed Index,0.49,5851.960971643015,millisecond,"5,9 s",{}
+contatti-mobile-2,total-blocking-time,Total Blocking Time,0.8,286,millisecond,290 ms,{}
+contatti-mobile-2,max-potential-fid,First Input Delay potenziale max,0.09,486,millisecond,490 ms,{}
+contatti-mobile-2,interactive,Time to Interactive,0.03,18997.977699999996,millisecond,"19,0 s",{}
+contatti-mobile-2,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,2343.8760000000157,millisecond,"2,3 s","{""TBT"": 300}"
+contatti-mobile-2,total-byte-weight,Evita payload di rete enormi,0.5,3303681,byte,Dimensioni totali: 3226 KiB,{}
+contatti-mobile-2,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,170,millisecond,Risparmio stimato di 255 KiB,"{""FCP"": 0, ""LCP"": 150}"
+contatti-mobile-2,unused-javascript,Riduci il codice JavaScript inutilizzato,0,730,millisecond,Risparmio stimato di 572 KiB,"{""FCP"": 0, ""LCP"": 750}"
+contatti-mobile-2,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0.5,251922.06312849154,byte,Risparmio stimato di 246 KiB,"{""FCP"": 0, ""LCP"": 0}"
+contatti-mobile-2,font-display-insight,Carattere visualizzato,0,180,millisecond,Risparmio stimato di 180 ms,"{""FCP"": 200, ""INP"": 0}"
+contatti-mobile-2,image-delivery-insight,Migliora il caricamento delle immagini,0,310733,byte,Risparmio stimato di 303 KiB,"{""FCP"": 0, ""LCP"": 1500}"
+contatti-mobile-2,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+contatti-mobile-2,legacy-javascript-insight,JavaScript precedente,0,13400,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 150}"
+contatti-mobile-2,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+contatti-mobile-2,render-blocking-insight,Richieste di blocco del rendering,0,662,millisecond,Risparmio stimato di 660 ms,"{""FCP"": 650, ""LCP"": 0}"
+contatti-mobile-3,first-contentful-paint,First Contentful Paint,0.74,2311.3984,millisecond,"2,3 s",{}
+contatti-mobile-3,largest-contentful-paint,Largest Contentful Paint,0.05,7268.193150000002,millisecond,"7,3 s",{}
+contatti-mobile-3,speed-index,Speed Index,0.51,5698.017211562801,millisecond,"5,7 s",{}
+contatti-mobile-3,total-blocking-time,Total Blocking Time,0.74,337,millisecond,340 ms,{}
+contatti-mobile-3,max-potential-fid,First Input Delay potenziale max,0.07,530,millisecond,530 ms,{}
+contatti-mobile-3,server-response-time,Riduci il tempo di risposta iniziale del server,0,1226,millisecond,Il documento radice ha richiesto 1230 ms,"{""FCP"": 1150, ""LCP"": 1150}"
+contatti-mobile-3,interactive,Time to Interactive,0.05,16792.569215000003,millisecond,"16,8 s",{}
+contatti-mobile-3,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,2785.8080000000164,millisecond,"2,8 s","{""TBT"": 350}"
+contatti-mobile-3,total-byte-weight,Evita payload di rete enormi,0.5,2832418,byte,Dimensioni totali: 2766 KiB,{}
+contatti-mobile-3,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,150,millisecond,Risparmio stimato di 255 KiB,"{""FCP"": 0, ""LCP"": 150}"
+contatti-mobile-3,unused-javascript,Riduci il codice JavaScript inutilizzato,0,720,millisecond,Risparmio stimato di 572 KiB,"{""FCP"": 0, ""LCP"": 700}"
+contatti-mobile-3,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0.5,240001.76061452506,byte,Risparmio stimato di 234 KiB,"{""FCP"": 0, ""LCP"": 0}"
+contatti-mobile-3,document-latency-insight,Latenza di richiesta di download del documento,0,1126,millisecond,Risparmio stimato di 1130 ms,"{""FCP"": 1150, ""LCP"": 1150}"
+contatti-mobile-3,font-display-insight,Carattere visualizzato,0,115,millisecond,Risparmio stimato di 120 ms,"{""FCP"": 100, ""INP"": 0}"
+contatti-mobile-3,image-delivery-insight,Migliora il caricamento delle immagini,0,310733,byte,Risparmio stimato di 303 KiB,"{""FCP"": 0, ""LCP"": 1500}"
+contatti-mobile-3,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+contatti-mobile-3,legacy-javascript-insight,JavaScript precedente,0,13398,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 150}"
+contatti-mobile-3,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+contatti-mobile-3,render-blocking-insight,Richieste di blocco del rendering,0,503,millisecond,Risparmio stimato di 500 ms,"{""FCP"": 500, ""LCP"": 0}"
+home-desktop-1,first-contentful-paint,First Contentful Paint,0.8,1119.2110000000002,millisecond,"1,1 s",{}
+home-desktop-1,largest-contentful-paint,Largest Contentful Paint,0.01,7800.507500000003,millisecond,"7,8 s",{}
+home-desktop-1,speed-index,Speed Index,0,7591.996452179321,millisecond,"7,6 s",{}
+home-desktop-1,total-blocking-time,Total Blocking Time,0.97,103,millisecond,100 ms,{}
+home-desktop-1,max-potential-fid,First Input Delay potenziale max,0.83,153,millisecond,150 ms,{}
+home-desktop-1,cumulative-layout-shift,Cumulative Layout Shift,0.41,0.29186871552403476,unitless,"0,292",{}
+home-desktop-1,server-response-time,Riduci il tempo di risposta iniziale del server,0,2546,millisecond,Il documento radice ha richiesto 2550 ms,"{""FCP"": 2450, ""LCP"": 2450}"
+home-desktop-1,interactive,Time to Interactive,0.1,8074.4754500000045,millisecond,"8,1 s",{}
+home-desktop-1,layout-shifts,Evita significative variazioni di layout,0,,,2 variazioni del layout trovate,"{""CLS"": 0.292}"
+home-desktop-1,total-byte-weight,Evita payload di rete enormi,0.5,12432410,byte,Dimensioni totali: 12.141 KiB,{}
+home-desktop-1,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,80,millisecond,Risparmio stimato di 303 KiB,"{""FCP"": 0, ""LCP"": 100}"
+home-desktop-1,unused-javascript,Riduci il codice JavaScript inutilizzato,0,400,millisecond,Risparmio stimato di 543 KiB,"{""FCP"": 0, ""LCP"": 400}"
+home-desktop-1,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,2761442.1307262564,byte,Risparmio stimato di 2697 KiB,"{""FCP"": 0, ""LCP"": 1450}"
+home-desktop-1,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+home-desktop-1,document-latency-insight,Latenza di richiesta di download del documento,0,2446,millisecond,Risparmio stimato di 2450 ms,"{""FCP"": 2450, ""LCP"": 2450}"
+home-desktop-1,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+home-desktop-1,image-delivery-insight,Migliora il caricamento delle immagini,0,5225964,byte,Risparmio stimato di 5103 KiB,"{""FCP"": 0, ""LCP"": 1300}"
+home-desktop-1,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+home-desktop-1,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+home-desktop-1,legacy-javascript-insight,JavaScript precedente,0.5,13400,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+home-desktop-1,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+home-desktop-1,render-blocking-insight,Richieste di blocco del rendering,0,162,millisecond,Risparmio stimato di 160 ms,"{""FCP"": 150, ""LCP"": 0}"
+home-desktop-2,first-contentful-paint,First Contentful Paint,0.81,1091.366,millisecond,"1,1 s",{}
+home-desktop-2,largest-contentful-paint,Largest Contentful Paint,0.03,6359.186999999998,millisecond,"6,4 s",{}
+home-desktop-2,speed-index,Speed Index,0,6703.751425760522,millisecond,"6,7 s",{}
+home-desktop-2,total-blocking-time,Total Blocking Time,0.97,100.5,millisecond,100 ms,{}
+home-desktop-2,max-potential-fid,First Input Delay potenziale max,0.49,251,millisecond,250 ms,{}
+home-desktop-2,cumulative-layout-shift,Cumulative Layout Shift,0.41,0.2920868899213438,unitless,"0,292",{}
+home-desktop-2,server-response-time,Riduci il tempo di risposta iniziale del server,0,1577,millisecond,Il documento radice ha richiesto 1580 ms,"{""FCP"": 1500, ""LCP"": 1500}"
+home-desktop-2,interactive,Time to Interactive,0.2,6583.323099999998,millisecond,"6,6 s",{}
+home-desktop-2,layout-shifts,Evita significative variazioni di layout,0,,,2 variazioni del layout trovate,"{""CLS"": 0.292}"
+home-desktop-2,total-byte-weight,Evita payload di rete enormi,0.5,12433597,byte,Dimensioni totali: 12.142 KiB,{}
+home-desktop-2,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 303 KiB,"{""FCP"": 0, ""LCP"": 0}"
+home-desktop-2,unused-javascript,Riduci il codice JavaScript inutilizzato,0,310,millisecond,Risparmio stimato di 543 KiB,"{""FCP"": 0, ""LCP"": 300}"
+home-desktop-2,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,2761594.38575419,byte,Risparmio stimato di 2697 KiB,"{""FCP"": 0, ""LCP"": 600}"
+home-desktop-2,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+home-desktop-2,document-latency-insight,Latenza di richiesta di download del documento,0,1477,millisecond,Risparmio stimato di 1480 ms,"{""FCP"": 1500, ""LCP"": 1500}"
+home-desktop-2,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+home-desktop-2,image-delivery-insight,Migliora il caricamento delle immagini,0,5225964,byte,Risparmio stimato di 5103 KiB,"{""FCP"": 0, ""LCP"": 800}"
+home-desktop-2,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+home-desktop-2,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+home-desktop-2,legacy-javascript-insight,JavaScript precedente,0.5,13420,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+home-desktop-2,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+home-desktop-2,render-blocking-insight,Richieste di blocco del rendering,0,186,millisecond,Risparmio stimato di 190 ms,"{""FCP"": 200, ""LCP"": 0}"
+home-desktop-3,first-contentful-paint,First Contentful Paint,0.81,1101.462,millisecond,"1,1 s",{}
+home-desktop-3,largest-contentful-paint,Largest Contentful Paint,0.02,6708.065499999999,millisecond,"6,7 s",{}
+home-desktop-3,speed-index,Speed Index,0.02,5558.390480047066,millisecond,"5,6 s",{}
+home-desktop-3,max-potential-fid,First Input Delay potenziale max,0.9,130,millisecond,130 ms,{}
+home-desktop-3,cumulative-layout-shift,Cumulative Layout Shift,0.41,0.2920868899213438,unitless,"0,292",{}
+home-desktop-3,interactive,Time to Interactive,0.17,6939.525949999999,millisecond,"6,9 s",{}
+home-desktop-3,layout-shifts,Evita significative variazioni di layout,0,,,2 variazioni del layout trovate,"{""CLS"": 0.292}"
+home-desktop-3,total-byte-weight,Evita payload di rete enormi,0.5,12432087,byte,Dimensioni totali: 12.141 KiB,{}
+home-desktop-3,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,70,millisecond,Risparmio stimato di 303 KiB,"{""FCP"": 0, ""LCP"": 50}"
+home-desktop-3,unused-javascript,Riduci il codice JavaScript inutilizzato,0,440,millisecond,Risparmio stimato di 543 KiB,"{""FCP"": 0, ""LCP"": 450}"
+home-desktop-3,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,2761476.365921788,byte,Risparmio stimato di 2697 KiB,"{""FCP"": 0, ""LCP"": 600}"
+home-desktop-3,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+home-desktop-3,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+home-desktop-3,image-delivery-insight,Migliora il caricamento delle immagini,0,5225964,byte,Risparmio stimato di 5103 KiB,"{""FCP"": 0, ""LCP"": 800}"
+home-desktop-3,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+home-desktop-3,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+home-desktop-3,legacy-javascript-insight,JavaScript precedente,0,13401,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 50}"
+home-desktop-3,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+home-desktop-3,render-blocking-insight,Richieste di blocco del rendering,0,191,millisecond,Risparmio stimato di 190 ms,"{""FCP"": 200, ""LCP"": 0}"
+home-mobile-1,first-contentful-paint,First Contentful Paint,0.33,3556.8745000000004,millisecond,"3,6 s",{}
+home-mobile-1,largest-contentful-paint,Largest Contentful Paint,0,47032.167499999974,millisecond,"47,0 s",{}
+home-mobile-1,speed-index,Speed Index,0,19297.699525500775,millisecond,"19,3 s",{}
+home-mobile-1,total-blocking-time,Total Blocking Time,0.42,702,millisecond,700 ms,{}
+home-mobile-1,max-potential-fid,First Input Delay potenziale max,0.05,560,millisecond,560 ms,{}
+home-mobile-1,server-response-time,Riduci il tempo di risposta iniziale del server,0,1631,millisecond,Il documento radice ha richiesto 1630 ms,"{""FCP"": 1550, ""LCP"": 1550}"
+home-mobile-1,interactive,Time to Interactive,0,48771.38679999998,millisecond,"48,8 s",{}
+home-mobile-1,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,4180.603999999958,millisecond,"4,2 s","{""TBT"": 700}"
+home-mobile-1,bootup-time,Riduci il tempo di esecuzione di JavaScript,0,1377.888000000003,millisecond,"1,4 s","{""TBT"": 650}"
+home-mobile-1,total-byte-weight,Evita payload di rete enormi,0.5,13194862,byte,Dimensioni totali: 12.886 KiB,{}
+home-mobile-1,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,190,millisecond,Risparmio stimato di 308 KiB,"{""FCP"": 0, ""LCP"": 200}"
+home-mobile-1,unused-javascript,Riduci il codice JavaScript inutilizzato,0,2290,millisecond,Risparmio stimato di 567 KiB,"{""FCP"": 0, ""LCP"": 2300}"
+home-mobile-1,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,1342827.6994413408,byte,Risparmio stimato di 1311 KiB,"{""FCP"": 0, ""LCP"": 3250}"
+home-mobile-1,document-latency-insight,Latenza di richiesta di download del documento,0,1531,millisecond,Risparmio stimato di 1530 ms,"{""FCP"": 1550, ""LCP"": 1550}"
+home-mobile-1,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+home-mobile-1,image-delivery-insight,Migliora il caricamento delle immagini,0,4172636,byte,Risparmio stimato di 4075 KiB,"{""FCP"": 0, ""LCP"": 13300}"
+home-mobile-1,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+home-mobile-1,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+home-mobile-1,legacy-javascript-insight,JavaScript precedente,0.5,13419,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+home-mobile-1,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+home-mobile-1,render-blocking-insight,Richieste di blocco del rendering,0,456,millisecond,Risparmio stimato di 460 ms,"{""FCP"": 450, ""LCP"": 0}"
+home-mobile-2,first-contentful-paint,First Contentful Paint,0.37,3410.366,millisecond,"3,4 s",{}
+home-mobile-2,largest-contentful-paint,Largest Contentful Paint,0,46460.98200000002,millisecond,"46,5 s",{}
+home-mobile-2,speed-index,Speed Index,0,17835.23359637519,millisecond,"17,8 s",{}
+home-mobile-2,total-blocking-time,Total Blocking Time,0.48,621,millisecond,620 ms,{}
+home-mobile-2,max-potential-fid,First Input Delay potenziale max,0.06,539,millisecond,540 ms,{}
+home-mobile-2,server-response-time,Riduci il tempo di risposta iniziale del server,0,2357,millisecond,Il documento radice ha richiesto 2360 ms,"{""FCP"": 2250, ""LCP"": 2250}"
+home-mobile-2,interactive,Time to Interactive,0,48182.99320000001,millisecond,"48,2 s",{}
+home-mobile-2,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,3754.8759999999465,millisecond,"3,8 s","{""TBT"": 600}"
+home-mobile-2,bootup-time,Riduci il tempo di esecuzione di JavaScript,0,1299.7360000000026,millisecond,"1,3 s","{""TBT"": 600}"
+home-mobile-2,total-byte-weight,Evita payload di rete enormi,0.5,13190128,byte,Dimensioni totali: 12.881 KiB,{}
+home-mobile-2,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 308 KiB,"{""FCP"": 0, ""LCP"": 0}"
+home-mobile-2,unused-javascript,Riduci il codice JavaScript inutilizzato,0,2270,millisecond,Risparmio stimato di 569 KiB,"{""FCP"": 0, ""LCP"": 2250}"
+home-mobile-2,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,1342850.0131284916,byte,Risparmio stimato di 1311 KiB,"{""FCP"": 0, ""LCP"": 3200}"
+home-mobile-2,document-latency-insight,Latenza di richiesta di download del documento,0,2257,millisecond,Risparmio stimato di 2260 ms,"{""FCP"": 2250, ""LCP"": 2250}"
+home-mobile-2,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+home-mobile-2,image-delivery-insight,Migliora il caricamento delle immagini,0,3240365,byte,Risparmio stimato di 3164 KiB,"{""FCP"": 0, ""LCP"": 13400}"
+home-mobile-2,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+home-mobile-2,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+home-mobile-2,legacy-javascript-insight,JavaScript precedente,0.5,13397,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+home-mobile-2,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+home-mobile-2,render-blocking-insight,Richieste di blocco del rendering,0,551,millisecond,Risparmio stimato di 550 ms,"{""FCP"": 550, ""LCP"": 0}"
+home-mobile-3,first-contentful-paint,First Contentful Paint,0.26,3849.5590000000007,millisecond,"3,8 s",{}
+home-mobile-3,largest-contentful-paint,Largest Contentful Paint,0,47928.771,millisecond,"47,9 s",{}
+home-mobile-3,speed-index,Speed Index,0,19383.241894476487,millisecond,"19,4 s",{}
+home-mobile-3,total-blocking-time,Total Blocking Time,0.48,626,millisecond,630 ms,{}
+home-mobile-3,max-potential-fid,First Input Delay potenziale max,0.07,520,millisecond,520 ms,{}
+home-mobile-3,cumulative-layout-shift,Cumulative Layout Shift,0.07,0.6938031591737546,unitless,"0,694",{}
+home-mobile-3,server-response-time,Riduci il tempo di risposta iniziale del server,0,1487,millisecond,Il documento radice ha richiesto 1490 ms,"{""FCP"": 1400, ""LCP"": 1400}"
+home-mobile-3,interactive,Time to Interactive,0,49667.1713,millisecond,"49,7 s",{}
+home-mobile-3,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,3880.1639999992863,millisecond,"3,9 s","{""TBT"": 650}"
+home-mobile-3,bootup-time,Riduci il tempo di esecuzione di JavaScript,0,1317.184000000002,millisecond,"1,3 s","{""TBT"": 600}"
+home-mobile-3,layout-shifts,Evita significative variazioni di layout,0,,,2 variazioni del layout trovate,"{""CLS"": 0.6940000000000001}"
+home-mobile-3,total-byte-weight,Evita payload di rete enormi,0.5,13218906,byte,Dimensioni totali: 12.909 KiB,{}
+home-mobile-3,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,190,millisecond,Risparmio stimato di 308 KiB,"{""FCP"": 0, ""LCP"": 200}"
+home-mobile-3,unused-javascript,Riduci il codice JavaScript inutilizzato,0,2670,millisecond,Risparmio stimato di 569 KiB,"{""FCP"": 0, ""LCP"": 2650}"
+home-mobile-3,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,1342862.5620111732,byte,Risparmio stimato di 1311 KiB,"{""FCP"": 0, ""LCP"": 3250}"
+home-mobile-3,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+home-mobile-3,document-latency-insight,Latenza di richiesta di download del documento,0,1387,millisecond,Risparmio stimato di 1390 ms,"{""FCP"": 1400, ""LCP"": 1400}"
+home-mobile-3,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+home-mobile-3,image-delivery-insight,Migliora il caricamento delle immagini,0,5158104,byte,Risparmio stimato di 5037 KiB,"{""FCP"": 0, ""LCP"": 13500}"
+home-mobile-3,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+home-mobile-3,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+home-mobile-3,legacy-javascript-insight,JavaScript precedente,0.5,13400,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+home-mobile-3,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+home-mobile-3,render-blocking-insight,Richieste di blocco del rendering,0,779,millisecond,Risparmio stimato di 780 ms,"{""FCP"": 800, ""LCP"": 0}"
+menu-desktop-1,first-contentful-paint,First Contentful Paint,0.35,1871.5549999999998,millisecond,"1,9 s",{}
+menu-desktop-1,largest-contentful-paint,Largest Contentful Paint,0.08,5009.237000000001,millisecond,"5,0 s",{}
+menu-desktop-1,speed-index,Speed Index,0.19,3340.686408921696,millisecond,"3,3 s",{}
+menu-desktop-1,total-blocking-time,Total Blocking Time,0.99,82,millisecond,80 ms,{}
+menu-desktop-1,max-potential-fid,First Input Delay potenziale max,0.89,132,millisecond,130 ms,{}
+menu-desktop-1,cumulative-layout-shift,Cumulative Layout Shift,0.04,0.8312009056598955,unitless,"0,831",{}
+menu-desktop-1,server-response-time,Riduci il tempo di risposta iniziale del server,0,1297,millisecond,Il documento radice ha richiesto 1300 ms,"{""FCP"": 1200, ""LCP"": 1200}"
+menu-desktop-1,interactive,Time to Interactive,0.4,5009.437000000002,millisecond,"5,0 s",{}
+menu-desktop-1,layout-shifts,Evita significative variazioni di layout,0,,,5 variazioni del layout trovate,"{""CLS"": 0.8310000000000001}"
+menu-desktop-1,total-byte-weight,Evita payload di rete enormi,0.5,4715817,byte,Dimensioni totali: 4605 KiB,{}
+menu-desktop-1,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 256 KiB,"{""FCP"": 0, ""LCP"": 0}"
+menu-desktop-1,unused-javascript,Riduci il codice JavaScript inutilizzato,0,310,millisecond,Risparmio stimato di 545 KiB,"{""FCP"": 0, ""LCP"": 300}"
+menu-desktop-1,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,239956.8561452513,byte,Risparmio stimato di 234 KiB,"{""FCP"": 0, ""LCP"": 100}"
+menu-desktop-1,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+menu-desktop-1,document-latency-insight,Latenza di richiesta di download del documento,0,1197,millisecond,Risparmio stimato di 1200 ms,"{""FCP"": 1200, ""LCP"": 1200}"
+menu-desktop-1,font-display-insight,Carattere visualizzato,0,1270,millisecond,Risparmio stimato di 1270 ms,"{""FCP"": 1250, ""INP"": 0}"
+menu-desktop-1,image-delivery-insight,Migliora il caricamento delle immagini,0,2130194,byte,Risparmio stimato di 2080 KiB,"{""FCP"": 0, ""LCP"": 1400}"
+menu-desktop-1,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+menu-desktop-1,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+menu-desktop-1,legacy-javascript-insight,JavaScript precedente,0.5,13397,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+menu-desktop-1,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+menu-desktop-1,render-blocking-insight,Richieste di blocco del rendering,0,243,millisecond,Risparmio stimato di 240 ms,"{""FCP"": 250, ""LCP"": 0}"
+menu-desktop-2,first-contentful-paint,First Contentful Paint,0.44,1703.4485,millisecond,"1,7 s",{}
+menu-desktop-2,largest-contentful-paint,Largest Contentful Paint,0.07,5139.202499999999,millisecond,"5,1 s",{}
+menu-desktop-2,speed-index,Speed Index,0.34,2749.8410200030758,millisecond,"2,7 s",{}
+menu-desktop-2,total-blocking-time,Total Blocking Time,0.98,86,millisecond,90 ms,{}
+menu-desktop-2,max-potential-fid,First Input Delay potenziale max,0.88,136,millisecond,140 ms,{}
+menu-desktop-2,cumulative-layout-shift,Cumulative Layout Shift,0.04,0.8312009056598955,unitless,"0,831",{}
+menu-desktop-2,interactive,Time to Interactive,0.38,5139.4025,millisecond,"5,1 s",{}
+menu-desktop-2,layout-shifts,Evita significative variazioni di layout,0,,,5 variazioni del layout trovate,"{""CLS"": 0.8310000000000001}"
+menu-desktop-2,total-byte-weight,Evita payload di rete enormi,0.5,4721387,byte,Dimensioni totali: 4611 KiB,{}
+menu-desktop-2,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 256 KiB,"{""FCP"": 0, ""LCP"": 0}"
+menu-desktop-2,unused-javascript,Riduci il codice JavaScript inutilizzato,0,390,millisecond,Risparmio stimato di 544 KiB,"{""FCP"": 0, ""LCP"": 400}"
+menu-desktop-2,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,239953.95418994405,byte,Risparmio stimato di 234 KiB,"{""FCP"": 0, ""LCP"": 100}"
+menu-desktop-2,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+menu-desktop-2,font-display-insight,Carattere visualizzato,0,1265,millisecond,Risparmio stimato di 1270 ms,"{""FCP"": 1250, ""INP"": 0}"
+menu-desktop-2,image-delivery-insight,Migliora il caricamento delle immagini,0,2130194,byte,Risparmio stimato di 2080 KiB,"{""FCP"": 0, ""LCP"": 1550}"
+menu-desktop-2,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+menu-desktop-2,legacy-javascript-insight,JavaScript precedente,0.5,13419,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+menu-desktop-2,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+menu-desktop-2,render-blocking-insight,Richieste di blocco del rendering,0,214,millisecond,Risparmio stimato di 210 ms,"{""FCP"": 200, ""LCP"": 0}"
+menu-desktop-3,first-contentful-paint,First Contentful Paint,0.36,1853.769,millisecond,"1,9 s",{}
+menu-desktop-3,largest-contentful-paint,Largest Contentful Paint,0.08,5059.808000000001,millisecond,"5,1 s",{}
+menu-desktop-3,speed-index,Speed Index,0.15,3612.639365676844,millisecond,"3,6 s",{}
+menu-desktop-3,total-blocking-time,Total Blocking Time,0.98,82.99999999999955,millisecond,80 ms,{}
+menu-desktop-3,max-potential-fid,First Input Delay potenziale max,0.89,132.99999999999955,millisecond,130 ms,{}
+menu-desktop-3,cumulative-layout-shift,Cumulative Layout Shift,0.04,0.8312009056598955,unitless,"0,831",{}
+menu-desktop-3,server-response-time,Riduci il tempo di risposta iniziale del server,0,1980,millisecond,Il documento radice ha richiesto 1980 ms,"{""FCP"": 1900, ""LCP"": 1900}"
+menu-desktop-3,interactive,Time to Interactive,0.4,5060.008000000002,millisecond,"5,1 s",{}
+menu-desktop-3,layout-shifts,Evita significative variazioni di layout,0,,,5 variazioni del layout trovate,"{""CLS"": 0.8310000000000001}"
+menu-desktop-3,total-byte-weight,Evita payload di rete enormi,0.5,4717019,byte,Dimensioni totali: 4606 KiB,{}
+menu-desktop-3,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 256 KiB,"{""FCP"": 0, ""LCP"": 0}"
+menu-desktop-3,unused-javascript,Riduci il codice JavaScript inutilizzato,0,320,millisecond,Risparmio stimato di 545 KiB,"{""FCP"": 0, ""LCP"": 300}"
+menu-desktop-3,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,240011.77793296083,byte,Risparmio stimato di 234 KiB,"{""FCP"": 0, ""LCP"": 150}"
+menu-desktop-3,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+menu-desktop-3,document-latency-insight,Latenza di richiesta di download del documento,0,1880,millisecond,Risparmio stimato di 1880 ms,"{""FCP"": 1900, ""LCP"": 1900}"
+menu-desktop-3,font-display-insight,Carattere visualizzato,0,1205,millisecond,Risparmio stimato di 1210 ms,"{""FCP"": 1200, ""INP"": 0}"
+menu-desktop-3,image-delivery-insight,Migliora il caricamento delle immagini,0,2130194,byte,Risparmio stimato di 2080 KiB,"{""FCP"": 0, ""LCP"": 1400}"
+menu-desktop-3,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+menu-desktop-3,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+menu-desktop-3,legacy-javascript-insight,JavaScript precedente,0.5,13421,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+menu-desktop-3,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+menu-desktop-3,render-blocking-insight,Richieste di blocco del rendering,0,242,millisecond,Risparmio stimato di 240 ms,"{""FCP"": 250, ""LCP"": 0}"
+menu-mobile-1,first-contentful-paint,First Contentful Paint,0.54,2863.3585000000003,millisecond,"2,9 s",{}
+menu-mobile-1,largest-contentful-paint,Largest Contentful Paint,0,23735.494500000004,millisecond,"23,7 s",{}
+menu-mobile-1,speed-index,Speed Index,0.27,7412.715771646699,millisecond,"7,4 s",{}
+menu-mobile-1,total-blocking-time,Total Blocking Time,0.42,700,millisecond,700 ms,{}
+menu-mobile-1,max-potential-fid,First Input Delay potenziale max,0.03,648,millisecond,650 ms,{}
+menu-mobile-1,cumulative-layout-shift,Cumulative Layout Shift,0.09,0.6436360479771149,unitless,"0,644",{}
+menu-mobile-1,interactive,Time to Interactive,0,25697.147200000007,millisecond,"25,7 s",{}
+menu-mobile-1,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,2991.947999999998,millisecond,"3,0 s","{""TBT"": 700}"
+menu-mobile-1,bootup-time,Riduci il tempo di esecuzione di JavaScript,0,1336.588000000004,millisecond,"1,3 s","{""TBT"": 700}"
+menu-mobile-1,layout-shifts,Evita significative variazioni di layout,0,,,2 variazioni del layout trovate,"{""CLS"": 0.644}"
+menu-mobile-1,total-byte-weight,Evita payload di rete enormi,0.5,4717252,byte,Dimensioni totali: 4607 KiB,{}
+menu-mobile-1,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 263 KiB,"{""FCP"": 0, ""LCP"": 0}"
+menu-mobile-1,unused-javascript,Riduci il codice JavaScript inutilizzato,0,2470,millisecond,Risparmio stimato di 569 KiB,"{""FCP"": 0, ""LCP"": 2450}"
+menu-mobile-1,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,239954.2678770949,byte,Risparmio stimato di 234 KiB,"{""FCP"": 0, ""LCP"": 550}"
+menu-mobile-1,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+menu-mobile-1,font-display-insight,Carattere visualizzato,0,1335,millisecond,Risparmio stimato di 1340 ms,"{""FCP"": 1350, ""INP"": 0}"
+menu-mobile-1,image-delivery-insight,Migliora il caricamento delle immagini,0,2111260,byte,Risparmio stimato di 2062 KiB,"{""FCP"": 0, ""LCP"": 9950}"
+menu-mobile-1,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+menu-mobile-1,legacy-javascript-insight,JavaScript precedente,0,13419,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 150}"
+menu-mobile-1,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+menu-mobile-1,render-blocking-insight,Richieste di blocco del rendering,0,713,millisecond,Risparmio stimato di 710 ms,"{""FCP"": 700, ""LCP"": 0}"
+menu-mobile-2,first-contentful-paint,First Contentful Paint,0.46,3109.4365000000003,millisecond,"3,1 s",{}
+menu-mobile-2,largest-contentful-paint,Largest Contentful Paint,0,24211.667250000006,millisecond,"24,2 s",{}
+menu-mobile-2,speed-index,Speed Index,0.13,9240.453181595482,millisecond,"9,2 s",{}
+menu-mobile-2,total-blocking-time,Total Blocking Time,0.52,571,millisecond,570 ms,{}
+menu-mobile-2,max-potential-fid,First Input Delay potenziale max,0.06,552,millisecond,550 ms,{}
+menu-mobile-2,cumulative-layout-shift,Cumulative Layout Shift,0.09,0.6436360479771149,unitless,"0,644",{}
+menu-mobile-2,server-response-time,Riduci il tempo di risposta iniziale del server,0,1407,millisecond,Il documento radice ha richiesto 1410 ms,"{""FCP"": 1300, ""LCP"": 1300}"
+menu-mobile-2,interactive,Time to Interactive,0,25899.86815000001,millisecond,"25,9 s",{}
+menu-mobile-2,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,2715.516000000019,millisecond,"2,7 s","{""TBT"": 550}"
+menu-mobile-2,layout-shifts,Evita significative variazioni di layout,0,,,2 variazioni del layout trovate,"{""CLS"": 0.644}"
+menu-mobile-2,total-byte-weight,Evita payload di rete enormi,0.5,4719955,byte,Dimensioni totali: 4609 KiB,{}
+menu-mobile-2,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,190,millisecond,Risparmio stimato di 263 KiB,"{""FCP"": 0, ""LCP"": 200}"
+menu-mobile-2,unused-javascript,Riduci il codice JavaScript inutilizzato,0,2470,millisecond,Risparmio stimato di 570 KiB,"{""FCP"": 0, ""LCP"": 2450}"
+menu-mobile-2,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,239961.81703910604,byte,Risparmio stimato di 234 KiB,"{""FCP"": 0, ""LCP"": 550}"
+menu-mobile-2,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+menu-mobile-2,document-latency-insight,Latenza di richiesta di download del documento,0,1307,millisecond,Risparmio stimato di 1310 ms,"{""FCP"": 1300, ""LCP"": 1300}"
+menu-mobile-2,font-display-insight,Carattere visualizzato,0,1205,millisecond,Risparmio stimato di 1210 ms,"{""FCP"": 1200, ""INP"": 0}"
+menu-mobile-2,image-delivery-insight,Migliora il caricamento delle immagini,0,2111260,byte,Risparmio stimato di 2062 KiB,"{""FCP"": 0, ""LCP"": 9900}"
+menu-mobile-2,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+menu-mobile-2,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+menu-mobile-2,legacy-javascript-insight,JavaScript precedente,0.5,13420,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+menu-mobile-2,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+menu-mobile-2,render-blocking-insight,Richieste di blocco del rendering,0,732,millisecond,Risparmio stimato di 730 ms,"{""FCP"": 750, ""LCP"": 0}"
+menu-mobile-3,first-contentful-paint,First Contentful Paint,0.47,3080.5455,millisecond,"3,1 s",{}
+menu-mobile-3,largest-contentful-paint,Largest Contentful Paint,0,24001.572000000007,millisecond,"24,0 s",{}
+menu-mobile-3,speed-index,Speed Index,0.44,6171.141729054163,millisecond,"6,2 s",{}
+menu-mobile-3,total-blocking-time,Total Blocking Time,0.18,1280.4999999999995,millisecond,1280 ms,{}
+menu-mobile-3,max-potential-fid,First Input Delay potenziale max,0,1184,millisecond,1180 ms,{}
+menu-mobile-3,cumulative-layout-shift,Cumulative Layout Shift,0.09,0.6436360479771149,unitless,"0,644",{}
+menu-mobile-3,interactive,Time to Interactive,0,25636.539675000007,millisecond,"25,6 s",{}
+menu-mobile-3,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,3707.135999999909,millisecond,"3,7 s","{""TBT"": 1300}"
+menu-mobile-3,bootup-time,Riduci il tempo di esecuzione di JavaScript,0,1803.3760000000043,millisecond,"1,8 s","{""TBT"": 1250}"
+menu-mobile-3,layout-shifts,Evita significative variazioni di layout,0,,,2 variazioni del layout trovate,"{""CLS"": 0.644}"
+menu-mobile-3,total-byte-weight,Evita payload di rete enormi,0.5,4712419,byte,Dimensioni totali: 4602 KiB,{}
+menu-mobile-3,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,190,millisecond,Risparmio stimato di 263 KiB,"{""FCP"": 100, ""LCP"": 200}"
+menu-mobile-3,unused-javascript,Riduci il codice JavaScript inutilizzato,0,2460,millisecond,Risparmio stimato di 571 KiB,"{""FCP"": 0, ""LCP"": 2450}"
+menu-mobile-3,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,239957.22877094964,byte,Risparmio stimato di 234 KiB,"{""FCP"": 0, ""LCP"": 550}"
+menu-mobile-3,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+menu-mobile-3,font-display-insight,Carattere visualizzato,0,1140,millisecond,Risparmio stimato di 1140 ms,"{""FCP"": 1150, ""INP"": 0}"
+menu-mobile-3,image-delivery-insight,Migliora il caricamento delle immagini,0,2111260,byte,Risparmio stimato di 2062 KiB,"{""FCP"": 0, ""LCP"": 9200}"
+menu-mobile-3,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+menu-mobile-3,legacy-javascript-insight,JavaScript precedente,0.5,13419,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+menu-mobile-3,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+menu-mobile-3,render-blocking-insight,Richieste di blocco del rendering,0,588,millisecond,Risparmio stimato di 590 ms,"{""FCP"": 600, ""LCP"": 0}"
+root-desktop-1,first-contentful-paint,First Contentful Paint,0.54,1529.9414999999997,millisecond,"1,5 s",{}
+root-desktop-1,largest-contentful-paint,Largest Contentful Paint,0.02,7031.954999999998,millisecond,"7,0 s",{}
+root-desktop-1,speed-index,Speed Index,0,7904.028341598589,millisecond,"7,9 s",{}
+root-desktop-1,max-potential-fid,First Input Delay potenziale max,0.86,141,millisecond,140 ms,{}
+root-desktop-1,cumulative-layout-shift,Cumulative Layout Shift,0.41,0.2918518518518519,unitless,"0,292",{}
+root-desktop-1,server-response-time,Riduci il tempo di risposta iniziale del server,0,2656,millisecond,Il documento radice ha richiesto 2660 ms,"{""FCP"": 2550, ""LCP"": 2550}"
+root-desktop-1,interactive,Time to Interactive,0.15,7301.4569999999985,millisecond,"7,3 s",{}
+root-desktop-1,redirects,Evita i reindirizzamenti tra più pagine,0,1251.135,millisecond,Risparmio stimato di 1250 ms,"{""LCP"": 1250, ""FCP"": 1250}"
+root-desktop-1,layout-shifts,Evita significative variazioni di layout,0,,,3 variazioni del layout trovate,"{""CLS"": 0.292}"
+root-desktop-1,total-byte-weight,Evita payload di rete enormi,0.5,15147167,byte,Dimensioni totali: 14.792 KiB,{}
+root-desktop-1,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 292 KiB,"{""FCP"": 0, ""LCP"": 0}"
+root-desktop-1,unused-javascript,Riduci il codice JavaScript inutilizzato,0,490,millisecond,Risparmio stimato di 543 KiB,"{""FCP"": 150, ""LCP"": 500}"
+root-desktop-1,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,2761811.091620112,byte,Risparmio stimato di 2697 KiB,"{""FCP"": 0, ""LCP"": 400}"
+root-desktop-1,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+root-desktop-1,document-latency-insight,Latenza di richiesta di download del documento,0,2556,millisecond,Risparmio stimato di 2560 ms,"{""FCP"": 2550, ""LCP"": 2550}"
+root-desktop-1,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+root-desktop-1,forced-reflow-insight,Adattamento dinamico forzato del contenuto,0,,,,{}
+root-desktop-1,image-delivery-insight,Migliora il caricamento delle immagini,0,5225964,byte,Risparmio stimato di 5103 KiB,"{""FCP"": 0, ""LCP"": 650}"
+root-desktop-1,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+root-desktop-1,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+root-desktop-1,legacy-javascript-insight,JavaScript precedente,0.5,13419,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+root-desktop-1,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+root-desktop-1,render-blocking-insight,Richieste di blocco del rendering,0,441,millisecond,Risparmio stimato di 440 ms,"{""FCP"": 450, ""LCP"": 0}"
+root-desktop-2,first-contentful-paint,First Contentful Paint,0.55,1502.347,millisecond,"1,5 s",{}
+root-desktop-2,largest-contentful-paint,Largest Contentful Paint,0.34,2994.4939999999997,millisecond,"3,0 s",{}
+root-desktop-2,speed-index,Speed Index,0.81,1542.1207699677598,millisecond,"1,5 s",{}
+root-desktop-2,cumulative-layout-shift,Cumulative Layout Shift,0.41,0.2918518518518519,unitless,"0,292",{}
+root-desktop-2,interactive,Time to Interactive,0.8,3010.4524,millisecond,"3,0 s",{}
+root-desktop-2,redirects,Evita i reindirizzamenti tra più pagine,0,1079.4859999999999,millisecond,Risparmio stimato di 1080 ms,"{""LCP"": 1100, ""FCP"": 1100}"
+root-desktop-2,layout-shifts,Evita significative variazioni di layout,0,,,3 variazioni del layout trovate,"{""CLS"": 0.292}"
+root-desktop-2,total-byte-weight,Evita payload di rete enormi,0.5,5147195,byte,Dimensioni totali: 5027 KiB,{}
+root-desktop-2,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 260 KiB,"{""FCP"": 0, ""LCP"": 0}"
+root-desktop-2,unused-javascript,Riduci il codice JavaScript inutilizzato,0,160,millisecond,Risparmio stimato di 530 KiB,"{""FCP"": 150, ""LCP"": 150}"
+root-desktop-2,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,551046.3659217877,byte,Risparmio stimato di 538 KiB,"{""FCP"": 0, ""LCP"": 450}"
+root-desktop-2,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+root-desktop-2,image-delivery-insight,Migliora il caricamento delle immagini,0,1015301,byte,Risparmio stimato di 992 KiB,"{""FCP"": 0, ""LCP"": 800}"
+root-desktop-2,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+root-desktop-2,legacy-javascript-insight,JavaScript precedente,0.5,13419,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+root-desktop-2,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+root-desktop-2,render-blocking-insight,Richieste di blocco del rendering,0,427,millisecond,Risparmio stimato di 430 ms,"{""FCP"": 450, ""LCP"": 0}"
+root-desktop-3,server-response-time,Riduci il tempo di risposta iniziale del server,0,1494,millisecond,Il documento radice ha richiesto 1490 ms,"{""FCP"": 1400, ""LCP"": 1400}"
+root-desktop-3,total-byte-weight,Evita payload di rete enormi,0.5,3504517,byte,Dimensioni totali: 3422 KiB,{}
+root-desktop-3,document-latency-insight,Latenza di richiesta di download del documento,0,1394,millisecond,Risparmio stimato di 1390 ms,"{""FCP"": 1400, ""LCP"": 1400}"
+root-mobile-1,first-contentful-paint,First Contentful Paint,0.03,6321.1585,millisecond,"6,3 s",{}
+root-mobile-1,largest-contentful-paint,Largest Contentful Paint,0,39166.57925,millisecond,"39,2 s",{}
+root-mobile-1,speed-index,Speed Index,0,18790.47742351888,millisecond,"18,8 s",{}
+root-mobile-1,total-blocking-time,Total Blocking Time,0.38,773.0000000000009,millisecond,770 ms,{}
+root-mobile-1,max-potential-fid,First Input Delay potenziale max,0.04,604,millisecond,600 ms,{}
+root-mobile-1,cumulative-layout-shift,Cumulative Layout Shift,0.07,0.6938031591737546,unitless,"0,694",{}
+root-mobile-1,interactive,Time to Interactive,0,40880.80452500001,millisecond,"40,9 s",{}
+root-mobile-1,redirects,Evita i reindirizzamenti tra più pagine,0,4361.3060000000005,millisecond,Risparmio stimato di 4360 ms,"{""LCP"": 4350, ""FCP"": 4350}"
+root-mobile-1,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,7432.995999999807,millisecond,"7,4 s","{""TBT"": 750}"
+root-mobile-1,bootup-time,Riduci il tempo di esecuzione di JavaScript,0,2261.3840000000014,millisecond,"2,3 s","{""TBT"": 900}"
+root-mobile-1,layout-shifts,Evita significative variazioni di layout,0,,,3 variazioni del layout trovate,"{""CLS"": 0.6940000000000001}"
+root-mobile-1,total-byte-weight,Evita payload di rete enormi,0.5,13503833,byte,Dimensioni totali: 13.187 KiB,{}
+root-mobile-1,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 297 KiB,"{""FCP"": 0, ""LCP"": 0}"
+root-mobile-1,unused-javascript,Riduci il codice JavaScript inutilizzato,0,3590,millisecond,Risparmio stimato di 570 KiB,"{""FCP"": 1250, ""LCP"": 3600}"
+root-mobile-1,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,1342921.7432960893,byte,Risparmio stimato di 1311 KiB,"{""FCP"": 0, ""LCP"": 3600}"
+root-mobile-1,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+root-mobile-1,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+root-mobile-1,image-delivery-insight,Migliora il caricamento delle immagini,0,4733551,byte,Risparmio stimato di 4623 KiB,"{""FCP"": 0, ""LCP"": 5150}"
+root-mobile-1,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+root-mobile-1,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+root-mobile-1,legacy-javascript-insight,JavaScript precedente,0.5,13397,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+root-mobile-1,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+root-mobile-1,render-blocking-insight,Richieste di blocco del rendering,0,1351,millisecond,Risparmio stimato di 1350 ms,"{""FCP"": 1350, ""LCP"": 0}"
+root-mobile-2,cumulative-layout-shift,Cumulative Layout Shift,0.87,0.1111216585662211,unitless,"0,111",{}
+root-mobile-2,server-response-time,Riduci il tempo di risposta iniziale del server,0,1684,millisecond,Il documento radice ha richiesto 1680 ms,"{""FCP"": 1600, ""LCP"": 1600}"
+root-mobile-2,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0.5,2934.507999999993,millisecond,"2,9 s","{""TBT"": 0}"
+root-mobile-2,layout-shifts,Evita significative variazioni di layout,0,,,2 variazioni del layout trovate,"{""CLS"": 0.111}"
+root-mobile-2,total-byte-weight,Evita payload di rete enormi,0.5,3843123,byte,Dimensioni totali: 3753 KiB,{}
+root-mobile-2,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,0,byte,,{}
+root-mobile-2,document-latency-insight,Latenza di richiesta di download del documento,0,1584,millisecond,Risparmio stimato di 1580 ms,"{""FCP"": 1600, ""LCP"": 1600}"
+root-mobile-3,cumulative-layout-shift,Cumulative Layout Shift,0.87,0.1111216585662211,unitless,"0,111",{}
+root-mobile-3,server-response-time,Riduci il tempo di risposta iniziale del server,0,1570,millisecond,Il documento radice ha richiesto 1570 ms,"{""FCP"": 1450, ""LCP"": 1450}"
+root-mobile-3,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0.5,2335.1640000000198,millisecond,"2,3 s","{""TBT"": 0}"
+root-mobile-3,layout-shifts,Evita significative variazioni di layout,0,,,4 variazioni del layout trovate,"{""CLS"": 0.111}"
+root-mobile-3,total-byte-weight,Evita payload di rete enormi,0.5,3673368,byte,Dimensioni totali: 3587 KiB,{}
+root-mobile-3,document-latency-insight,Latenza di richiesta di download del documento,0,1470,millisecond,Risparmio stimato di 1470 ms,"{""FCP"": 1450, ""LCP"": 1450}"
+root-mobile-4,first-contentful-paint,First Contentful Paint,0.31,3626.7630199999994,millisecond,"3,6 s",{}
+root-mobile-4,largest-contentful-paint,Largest Contentful Paint,0,14082.02835,millisecond,"14,1 s",{}
+root-mobile-4,speed-index,Speed Index,0.73,4452.551055010977,millisecond,"4,5 s",{}
+root-mobile-4,total-blocking-time,Total Blocking Time,0.96,137.5,millisecond,140 ms,{}
+root-mobile-4,max-potential-fid,First Input Delay potenziale max,0.85,147,millisecond,150 ms,{}
+root-mobile-4,cumulative-layout-shift,Cumulative Layout Shift,0.87,0.1111216585662211,unitless,"0,111",{}
+root-mobile-4,interactive,Time to Interactive,0.09,14148.277771000001,millisecond,"14,1 s",{}
+root-mobile-4,redirects,Evita i reindirizzamenti tra più pagine,0,4333.89926,millisecond,Risparmio stimato di 4330 ms,"{""LCP"": 4350, ""FCP"": 4350}"
+root-mobile-4,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,3704.811999999974,millisecond,"3,7 s","{""TBT"": 150}"
+root-mobile-4,layout-shifts,Evita significative variazioni di layout,0,,,2 variazioni del layout trovate,"{""CLS"": 0.111}"
+root-mobile-4,total-byte-weight,Evita payload di rete enormi,0.5,5145535,byte,Dimensioni totali: 5025 KiB,{}
+root-mobile-4,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 260 KiB,"{""FCP"": 0, ""LCP"": 0}"
+root-mobile-4,unused-javascript,Riduci il codice JavaScript inutilizzato,0,1140,millisecond,Risparmio stimato di 510 KiB,"{""FCP"": 0, ""LCP"": 1150}"
+root-mobile-4,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,551075.6796089385,byte,Risparmio stimato di 538 KiB,"{""FCP"": 0, ""LCP"": 2700}"
+root-mobile-4,image-delivery-insight,Migliora il caricamento delle immagini,0,989411,byte,Risparmio stimato di 966 KiB,"{""FCP"": 0, ""LCP"": 4800}"
+root-mobile-4,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+root-mobile-4,legacy-javascript-insight,JavaScript precedente,0.5,13419,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+root-mobile-4,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+root-mobile-4,render-blocking-insight,Richieste di blocco del rendering,0,1557,millisecond,Risparmio stimato di 1560 ms,"{""FCP"": 1550, ""LCP"": 0}"
+take-away-desktop-1,first-contentful-paint,First Contentful Paint,0.36,1849.8609999999999,millisecond,"1,8 s",{}
+take-away-desktop-1,largest-contentful-paint,Largest Contentful Paint,0.04,5996.964499999998,millisecond,"6,0 s",{}
+take-away-desktop-1,speed-index,Speed Index,0.04,4889.919395674243,millisecond,"4,9 s",{}
+take-away-desktop-1,total-blocking-time,Total Blocking Time,0.31,477.49999999999955,millisecond,480 ms,{}
+take-away-desktop-1,max-potential-fid,First Input Delay potenziale max,0.16,406.99999999999955,millisecond,410 ms,{}
+take-away-desktop-1,cumulative-layout-shift,Cumulative Layout Shift,0.05,0.7683101851851852,unitless,"0,768",{}
+take-away-desktop-1,server-response-time,Riduci il tempo di risposta iniziale del server,0,4315,millisecond,Il documento radice ha richiesto 4320 ms,"{""FCP"": 4200, ""LCP"": 4200}"
+take-away-desktop-1,interactive,Time to Interactive,0.24,6244.389149999998,millisecond,"6,2 s",{}
+take-away-desktop-1,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,2990.384999999796,millisecond,"3,0 s","{""TBT"": 500}"
+take-away-desktop-1,layout-shifts,Evita significative variazioni di layout,0,,,5 variazioni del layout trovate,"{""CLS"": 0.768}"
+take-away-desktop-1,total-byte-weight,Evita payload di rete enormi,0.5,8426889,byte,Dimensioni totali: 8229 KiB,{}
+take-away-desktop-1,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,20,millisecond,Risparmio stimato di 277 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-desktop-1,unused-javascript,Riduci il codice JavaScript inutilizzato,0,140,millisecond,Risparmio stimato di 225 KiB,"{""FCP"": 0, ""LCP"": 150}"
+take-away-desktop-1,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0.5,5923722,byte,Risparmio stimato di 5785 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-desktop-1,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+take-away-desktop-1,document-latency-insight,Latenza di richiesta di download del documento,0,4215,millisecond,Risparmio stimato di 4220 ms,"{""FCP"": 4200, ""LCP"": 4200}"
+take-away-desktop-1,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+take-away-desktop-1,forced-reflow-insight,Adattamento dinamico forzato del contenuto,0,,,,{}
+take-away-desktop-1,image-delivery-insight,Migliora il caricamento delle immagini,0.5,310253,byte,Risparmio stimato di 303 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-desktop-1,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+take-away-desktop-1,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+take-away-desktop-1,legacy-javascript-insight,JavaScript precedente,0.5,13401,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-desktop-1,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+take-away-desktop-1,render-blocking-insight,Richieste di blocco del rendering,0,161,millisecond,Risparmio stimato di 160 ms,"{""FCP"": 150, ""LCP"": 0}"
+take-away-desktop-2,first-contentful-paint,First Contentful Paint,0.78,1154.011,millisecond,"1,2 s",{}
+take-away-desktop-2,largest-contentful-paint,Largest Contentful Paint,0.09,4817.645999999999,millisecond,"4,8 s",{}
+take-away-desktop-2,speed-index,Speed Index,0.08,4203.7970067804,millisecond,"4,2 s",{}
+take-away-desktop-2,total-blocking-time,Total Blocking Time,0.22,570.9999999999993,millisecond,570 ms,{}
+take-away-desktop-2,max-potential-fid,First Input Delay potenziale max,0.13,440.99999999999955,millisecond,440 ms,{}
+take-away-desktop-2,cumulative-layout-shift,Cumulative Layout Shift,0.05,0.7683101851851852,unitless,"0,768",{}
+take-away-desktop-2,server-response-time,Riduci il tempo di risposta iniziale del server,0,3696,millisecond,Il documento radice ha richiesto 3700 ms,"{""FCP"": 3600, ""LCP"": 3600}"
+take-away-desktop-2,interactive,Time to Interactive,0.35,5328.980774999998,millisecond,"5,3 s",{}
+take-away-desktop-2,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,2931.7979999998556,millisecond,"2,9 s","{""TBT"": 550}"
+take-away-desktop-2,layout-shifts,Evita significative variazioni di layout,0,,,4 variazioni del layout trovate,"{""CLS"": 0.768}"
+take-away-desktop-2,total-byte-weight,Evita payload di rete enormi,0.5,8426576,byte,Dimensioni totali: 8229 KiB,{}
+take-away-desktop-2,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 277 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-desktop-2,unused-javascript,Riduci il codice JavaScript inutilizzato,0,80,millisecond,Risparmio stimato di 225 KiB,"{""FCP"": 0, ""LCP"": 100}"
+take-away-desktop-2,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,5923692,byte,Risparmio stimato di 5785 KiB,"{""FCP"": 0, ""LCP"": 50}"
+take-away-desktop-2,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+take-away-desktop-2,document-latency-insight,Latenza di richiesta di download del documento,0,3596,millisecond,Risparmio stimato di 3600 ms,"{""FCP"": 3600, ""LCP"": 3600}"
+take-away-desktop-2,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+take-away-desktop-2,forced-reflow-insight,Adattamento dinamico forzato del contenuto,0,,,,{}
+take-away-desktop-2,image-delivery-insight,Migliora il caricamento delle immagini,0.5,310253,byte,Risparmio stimato di 303 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-desktop-2,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+take-away-desktop-2,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+take-away-desktop-2,legacy-javascript-insight,JavaScript precedente,0.5,13397,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-desktop-2,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+take-away-desktop-2,render-blocking-insight,Richieste di blocco del rendering,0,195,millisecond,Risparmio stimato di 200 ms,"{""FCP"": 200, ""LCP"": 0}"
+take-away-desktop-3,first-contentful-paint,First Contentful Paint,0.78,1146.326,millisecond,"1,1 s",{}
+take-away-desktop-3,largest-contentful-paint,Largest Contentful Paint,0.11,4593.694000000001,millisecond,"4,6 s",{}
+take-away-desktop-3,speed-index,Speed Index,0.07,4343.98438771243,millisecond,"4,3 s",{}
+take-away-desktop-3,total-blocking-time,Total Blocking Time,0.27,515.5,millisecond,520 ms,{}
+take-away-desktop-3,max-potential-fid,First Input Delay potenziale max,0.17,405.9999999999998,millisecond,410 ms,{}
+take-away-desktop-3,cumulative-layout-shift,Cumulative Layout Shift,0.05,0.7733038251813181,unitless,"0,773",{}
+take-away-desktop-3,server-response-time,Riduci il tempo di risposta iniziale del server,0,3765,millisecond,Il documento radice ha richiesto 3770 ms,"{""FCP"": 3650, ""LCP"": 3650}"
+take-away-desktop-3,interactive,Time to Interactive,0.37,5242.265575000002,millisecond,"5,2 s",{}
+take-away-desktop-3,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,2912.408999999887,millisecond,"2,9 s","{""TBT"": 500}"
+take-away-desktop-3,layout-shifts,Evita significative variazioni di layout,0,,,4 variazioni del layout trovate,"{""CLS"": 0.773}"
+take-away-desktop-3,total-byte-weight,Evita payload di rete enormi,0.5,8426778,byte,Dimensioni totali: 8229 KiB,{}
+take-away-desktop-3,unused-css-rules,Riduci i contenuti CSS inutilizzati,0.5,0,millisecond,Risparmio stimato di 277 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-desktop-3,unused-javascript,Riduci il codice JavaScript inutilizzato,0.5,0,millisecond,Risparmio stimato di 225 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-desktop-3,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0.5,5923575,byte,Risparmio stimato di 5785 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-desktop-3,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+take-away-desktop-3,document-latency-insight,Latenza di richiesta di download del documento,0,3665,millisecond,Risparmio stimato di 3670 ms,"{""FCP"": 3650, ""LCP"": 3650}"
+take-away-desktop-3,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+take-away-desktop-3,forced-reflow-insight,Adattamento dinamico forzato del contenuto,0,,,,{}
+take-away-desktop-3,image-delivery-insight,Migliora il caricamento delle immagini,0.5,310253,byte,Risparmio stimato di 303 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-desktop-3,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+take-away-desktop-3,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+take-away-desktop-3,legacy-javascript-insight,JavaScript precedente,0.5,13399,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-desktop-3,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+take-away-desktop-3,render-blocking-insight,Richieste di blocco del rendering,0,166,millisecond,Risparmio stimato di 170 ms,"{""FCP"": 150, ""LCP"": 0}"
+take-away-mobile-1,first-contentful-paint,First Contentful Paint,0.49,3022.5090000000005,millisecond,"3,0 s",{}
+take-away-mobile-1,largest-contentful-paint,Largest Contentful Paint,0,25572.528500000008,millisecond,"25,6 s",{}
+take-away-mobile-1,speed-index,Speed Index,0.01,14793.634555234717,millisecond,"14,8 s",{}
+take-away-mobile-1,total-blocking-time,Total Blocking Time,0.01,3712.19,millisecond,3710 ms,{}
+take-away-mobile-1,max-potential-fid,First Input Delay potenziale max,0,2266.000000000001,millisecond,2270 ms,{}
+take-away-mobile-1,cumulative-layout-shift,Cumulative Layout Shift,0.02,1,unitless,1,{}
+take-away-mobile-1,server-response-time,Riduci il tempo di risposta iniziale del server,0,3707,millisecond,Il documento radice ha richiesto 3710 ms,"{""FCP"": 3600, ""LCP"": 3600}"
+take-away-mobile-1,interactive,Time to Interactive,0,28136.600400000014,millisecond,"28,1 s",{}
+take-away-mobile-1,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,12094.459999999031,millisecond,"12,1 s","{""TBT"": 3700}"
+take-away-mobile-1,bootup-time,Riduci il tempo di esecuzione di JavaScript,0,1644.4760000000058,millisecond,"1,6 s","{""TBT"": 750}"
+take-away-mobile-1,layout-shifts,Evita significative variazioni di layout,0,,,3 variazioni del layout trovate,"{""CLS"": 1}"
+take-away-mobile-1,total-byte-weight,Evita payload di rete enormi,0.5,8426920,byte,Dimensioni totali: 8229 KiB,{}
+take-away-mobile-1,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,190,millisecond,Risparmio stimato di 499 KiB,"{""FCP"": 0, ""LCP"": 200}"
+take-away-mobile-1,unused-javascript,Riduci il codice JavaScript inutilizzato,0,570,millisecond,Risparmio stimato di 225 KiB,"{""FCP"": 0, ""LCP"": 550}"
+take-away-mobile-1,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,5923587,byte,Risparmio stimato di 5785 KiB,"{""FCP"": 0, ""LCP"": 550}"
+take-away-mobile-1,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+take-away-mobile-1,document-latency-insight,Latenza di richiesta di download del documento,0,3607,millisecond,Risparmio stimato di 3610 ms,"{""FCP"": 3600, ""LCP"": 3600}"
+take-away-mobile-1,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+take-away-mobile-1,forced-reflow-insight,Adattamento dinamico forzato del contenuto,0,,,,{}
+take-away-mobile-1,image-delivery-insight,Migliora il caricamento delle immagini,0.5,246580,byte,Risparmio stimato di 241 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-mobile-1,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+take-away-mobile-1,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+take-away-mobile-1,legacy-javascript-insight,JavaScript precedente,0,13398,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 200}"
+take-away-mobile-1,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+take-away-mobile-1,render-blocking-insight,Richieste di blocco del rendering,0,638,millisecond,Risparmio stimato di 640 ms,"{""FCP"": 650, ""LCP"": 0}"
+take-away-mobile-2,first-contentful-paint,First Contentful Paint,0.49,3024.9360000000006,millisecond,"3,0 s",{}
+take-away-mobile-2,largest-contentful-paint,Largest Contentful Paint,0,18184.91949999999,millisecond,"18,2 s",{}
+take-away-mobile-2,speed-index,Speed Index,0.01,14743.464958642928,millisecond,"14,7 s",{}
+take-away-mobile-2,total-blocking-time,Total Blocking Time,0.01,3756.5369999999984,millisecond,3760 ms,{}
+take-away-mobile-2,max-potential-fid,First Input Delay potenziale max,0,1887.0000000000014,millisecond,1890 ms,{}
+take-away-mobile-2,server-response-time,Riduci il tempo di risposta iniziale del server,0,3838,millisecond,Il documento radice ha richiesto 3840 ms,"{""FCP"": 3750, ""LCP"": 3750}"
+take-away-mobile-2,interactive,Time to Interactive,0.01,21083.401399999988,millisecond,"21,1 s",{}
+take-away-mobile-2,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,12467.487999998952,millisecond,"12,5 s","{""TBT"": 3750}"
+take-away-mobile-2,bootup-time,Riduci il tempo di esecuzione di JavaScript,0,1718.719999999973,millisecond,"1,7 s","{""TBT"": 800}"
+take-away-mobile-2,total-byte-weight,Evita payload di rete enormi,0.5,8430609,byte,Dimensioni totali: 8233 KiB,{}
+take-away-mobile-2,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,150,millisecond,Risparmio stimato di 499 KiB,"{""FCP"": 0, ""LCP"": 150}"
+take-away-mobile-2,unused-javascript,Riduci il codice JavaScript inutilizzato,0,530,millisecond,Risparmio stimato di 225 KiB,"{""FCP"": 0, ""LCP"": 550}"
+take-away-mobile-2,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0.5,5926362,byte,Risparmio stimato di 5787 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-mobile-2,document-latency-insight,Latenza di richiesta di download del documento,0,3738,millisecond,Risparmio stimato di 3740 ms,"{""FCP"": 3750, ""LCP"": 3750}"
+take-away-mobile-2,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+take-away-mobile-2,forced-reflow-insight,Adattamento dinamico forzato del contenuto,0,,,,{}
+take-away-mobile-2,image-delivery-insight,Migliora il caricamento delle immagini,0.5,246580,byte,Risparmio stimato di 241 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-mobile-2,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+take-away-mobile-2,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+take-away-mobile-2,legacy-javascript-insight,JavaScript precedente,0,13420,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 150}"
+take-away-mobile-2,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+take-away-mobile-2,render-blocking-insight,Richieste di blocco del rendering,0,680,millisecond,Risparmio stimato di 680 ms,"{""FCP"": 700, ""LCP"": 0}"
+take-away-mobile-3,first-contentful-paint,First Contentful Paint,0.45,3137.0109999999995,millisecond,"3,1 s",{}
+take-away-mobile-3,largest-contentful-paint,Largest Contentful Paint,0,25630.21549999999,millisecond,"25,6 s",{}
+take-away-mobile-3,speed-index,Speed Index,0,16266.57042626826,millisecond,"16,3 s",{}
+take-away-mobile-3,total-blocking-time,Total Blocking Time,0.01,3946.500000000001,millisecond,3950 ms,{}
+take-away-mobile-3,max-potential-fid,First Input Delay potenziale max,0,1941,millisecond,1940 ms,{}
+take-away-mobile-3,cumulative-layout-shift,Cumulative Layout Shift,0.02,1,unitless,1,{}
+take-away-mobile-3,server-response-time,Riduci il tempo di risposta iniziale del server,0,4634,millisecond,Il documento radice ha richiesto 4630 ms,"{""FCP"": 4550, ""LCP"": 4550}"
+take-away-mobile-3,interactive,Time to Interactive,0,28193.903999999988,millisecond,"28,2 s",{}
+take-away-mobile-3,mainthread-work-breakdown,Riduci al minimo il lavoro del thread principale,0,13503.587999998565,millisecond,"13,5 s","{""TBT"": 3950}"
+take-away-mobile-3,bootup-time,Riduci il tempo di esecuzione di JavaScript,0,1965.948000000009,millisecond,"2,0 s","{""TBT"": 800}"
+take-away-mobile-3,layout-shifts,Evita significative variazioni di layout,0,,,3 variazioni del layout trovate,"{""CLS"": 1}"
+take-away-mobile-3,total-byte-weight,Evita payload di rete enormi,0.5,8427491,byte,Dimensioni totali: 8230 KiB,{}
+take-away-mobile-3,unused-css-rules,Riduci i contenuti CSS inutilizzati,0,190,millisecond,Risparmio stimato di 499 KiB,"{""FCP"": 0, ""LCP"": 200}"
+take-away-mobile-3,unused-javascript,Riduci il codice JavaScript inutilizzato,0,570,millisecond,Risparmio stimato di 225 KiB,"{""FCP"": 0, ""LCP"": 550}"
+take-away-mobile-3,cache-insight,Utilizza durate della memorizzazione nella cache efficienti,0,5923546,byte,Risparmio stimato di 5785 KiB,"{""FCP"": 0, ""LCP"": 550}"
+take-away-mobile-3,cls-culprits-insight,Responsabili delle variazioni del layout,0,,,,"{""CLS"": 0}"
+take-away-mobile-3,document-latency-insight,Latenza di richiesta di download del documento,0,4534,millisecond,Risparmio stimato di 4530 ms,"{""FCP"": 4550, ""LCP"": 4550}"
+take-away-mobile-3,font-display-insight,Carattere visualizzato,0,3000,millisecond,Risparmio stimato di 3000 ms,"{""FCP"": 3000, ""INP"": 0}"
+take-away-mobile-3,forced-reflow-insight,Adattamento dinamico forzato del contenuto,0,,,,{}
+take-away-mobile-3,image-delivery-insight,Migliora il caricamento delle immagini,0.5,246580,byte,Risparmio stimato di 241 KiB,"{""FCP"": 0, ""LCP"": 0}"
+take-away-mobile-3,lcp-breakdown-insight,Suddivisione LCP,0,,,,"{""LCP"": 0}"
+take-away-mobile-3,lcp-discovery-insight,Rilevamento della richiesta LCP,0,0,millisecond,,"{""LCP"": 0}"
+take-away-mobile-3,legacy-javascript-insight,JavaScript precedente,0,13419,byte,Risparmio stimato di 13 KiB,"{""FCP"": 0, ""LCP"": 200}"
+take-away-mobile-3,network-dependency-tree-insight,Albero delle dipendenze di rete,0,,,,"{""LCP"": 0}"
+take-away-mobile-3,render-blocking-insight,Richieste di blocco del rendering,0,553,millisecond,Risparmio stimato di 550 ms,"{""FCP"": 550, ""LCP"": 0}"

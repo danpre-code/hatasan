@@ -1,0 +1,327 @@
+[
+  {
+    "file": "eventi.html",
+    "sha256": "670796ff11f5602ad3cf646b09252219e8f4d5e134d06c7cec602ac33877d560",
+    "bytes": 19367
+  },
+  {
+    "file": "index.html",
+    "sha256": "313a4ccc4100077d02d3ae44f6a56977d03dc2304b666553596902efce7b7e64",
+    "bytes": 44513
+  },
+  {
+    "file": "contatti.html",
+    "sha256": "dd9abeca96b0f3be94331d419e3be9155f880a4a8ffbd4dc12b3b04f661b026b",
+    "bytes": 12325
+  },
+  {
+    "file": "menu.html",
+    "sha256": "3c374f5351e7019ab1efd218dfd99376fff45e70656ce97b41d65352e3a74308",
+    "bytes": 10307
+  },
+  {
+    "file": "ordina.html",
+    "sha256": "21705386094c344ae46e87e4cb8ce17d584fe99bd198897d36d02cb92a3a0e2e",
+    "bytes": 83357
+  },
+  {
+    "file": "en/order.html",
+    "sha256": "c47f728a390aec683abd53b87c47cbe39e7f16b828790e886ca20e072ddc3201",
+    "bytes": 82169
+  },
+  {
+    "file": "en/eventi.html",
+    "sha256": "b5fc77d32b4e7d61fd9ce7a72f30ac4e8451cdb317140591aaa8173b1ae7d921",
+    "bytes": 19369
+  },
+  {
+    "file": "en/index.html",
+    "sha256": "1108c14e3695d2fea3a1eaf2ffd95bbbff0e9cbcbbf7beb0281d0f2e1bac458e",
+    "bytes": 43978
+  },
+  {
+    "file": "en/contatti.html",
+    "sha256": "beecbcb10215adb43222005dd76474ae64ea6918e46f29f944a6309edc07b395",
+    "bytes": 12302
+  },
+  {
+    "file": "en/menu.html",
+    "sha256": "6081021013f204c87fb2e6c51aa7b5d79038b8a70a2dbb9d84d181af2d8cc9c0",
+    "bytes": 10415
+  },
+  {
+    "file": "fire-background.css",
+    "sha256": "6f29ac65e171e6c55431c8753a6aa53bb5c0117452277e2f7baa376b42873503",
+    "bytes": 2836
+  },
+  {
+    "file": "booking.css",
+    "sha256": "6a34ca0671198944887101d1b2e702c70bd7115578e279eeddb02fa0ebfb55e6",
+    "bytes": 1993
+  },
+  {
+    "file": "contatti.css",
+    "sha256": "b4b0288935cd00748533f82b139f9ff5f831ccd33f028e9ab6c4d99906d26fea",
+    "bytes": 3786
+  },
+  {
+    "file": "navigation.css",
+    "sha256": "a094dec45c10426af7131655b25bef82c45e42ffb8783aaa5cfa1f3cb664a0ad",
+    "bytes": 4231
+  },
+  {
+    "file": "eventi.css",
+    "sha256": "daf6e40cd1712e28a5a3209d9596056ea95a2fe532692e373e7e3bad6c362493",
+    "bytes": 5242
+  },
+  {
+    "file": "booking.js",
+    "sha256": "713d668a20b02b84f567da942fbb4b2290d8d7e5edd13c579374bd1f75a9ed57",
+    "bytes": 5122
+  },
+  {
+    "file": "home.js",
+    "sha256": "549a26c4d131488aeb6f39db9635b58534f5e8469e9552760b3061ec7c4f9f55",
+    "bytes": 5180
+  },
+  {
+    "file": "navigation.js",
+    "sha256": "07000981eaceb0c45527dc0b71c516824c92b4a2f2dd6fb5561c4f1b8dcdda9d",
+    "bytes": 2099
+  },
+  {
+    "file": "assets/tailwind.css",
+    "sha256": "944ed2e8bb84eb4efb4f3b268226acfbba1336473a16469f299c34c6c5269542",
+    "bytes": 26221
+  },
+  {
+    "file": "assets/booking-launcher.css",
+    "sha256": "3d810002140d29d0cde3f42e27f90a062ce0e870560411f6856345030536c22d",
+    "bytes": 1254
+  },
+  {
+    "file": "assets/media-manifest.json",
+    "sha256": "b71bc1f407fcb6a7f51417ff872ec0d169dbbef30e4b1b5d6f432ab1eda4308e",
+    "bytes": 3481
+  },
+  {
+    "file": "assets/video/hero-mobile.mp4",
+    "sha256": "e98c8d6c2dedea81183935e481523d8b8554b8f3c11488200d5ffbc6349e2814",
+    "bytes": 426969
+  },
+  {
+    "file": "assets/video/hero-poster.webp",
+    "sha256": "52eb3614dd71a78491c39f81857814152e48243d0deb8636d448c031871ea1c3",
+    "bytes": 21474
+  },
+  {
+    "file": "assets/img/robata-480.webp",
+    "sha256": "5e6dfe98efda7c8784d48bb0f8c960186ed12d742fefae8c85c614fbfc8c863b",
+    "bytes": 27106
+  },
+  {
+    "file": "assets/img/sushi-960.webp",
+    "sha256": "c08b7e09c66675ce2289f5c2df578c95541bd0fa8dbecfd0e5b63fa40ced2ba7",
+    "bytes": 26372
+  },
+  {
+    "file": "assets/img/sushi-1440.webp",
+    "sha256": "6f6c7656a3997a65571d7beb97874684e05d57f8fc2f4ae8ace678f9f8f71334",
+    "bytes": 45402
+  },
+  {
+    "file": "assets/img/giardino-480.webp",
+    "sha256": "5ec11014137bcd926ca3f852f318d28fc13038687e3c818c11feb9fec90d9480",
+    "bytes": 59622
+  },
+  {
+    "file": "assets/img/cucina-1365.webp",
+    "sha256": "de5bceb4a688076592a6a083ff63f78ea75df92ba78817ef0eef5b2ffb0268e2",
+    "bytes": 198328
+  },
+  {
+    "file": "assets/img/interno-480.webp",
+    "sha256": "01c580b86bf3f697974ee41ed2ed0aa98df6d2f4f3b76839291ba5f0b2d0592e",
+    "bytes": 35748
+  },
+  {
+    "file": "assets/img/giardino-960.webp",
+    "sha256": "a15582bbff8f8a785b2982c67af2b2747b8931bb7952ea7819ef6a470aa4c51b",
+    "bytes": 163064
+  },
+  {
+    "file": "assets/img/sushi-480.webp",
+    "sha256": "29f9bb46923fd2ea95a670e30b08df9a1cc78dcb4a06cf43d7aa71081013497c",
+    "bytes": 9826
+  },
+  {
+    "file": "assets/img/robata-2-1080.webp",
+    "sha256": "513f1fd49a0ec241628e17fe265db5d86e1246f53bff72e9cb22743d4cf2a608",
+    "bytes": 27796
+  },
+  {
+    "file": "assets/img/cucina-960.webp",
+    "sha256": "0e9a679f3564e224f4a65950cee4e41376e03fcb786e0c570a6ac294b1f4d698",
+    "bytes": 68690
+  },
+  {
+    "file": "assets/img/carbone_binchotan-480.webp",
+    "sha256": "f200b36c1baf3844e38972cf0c0f3ae2e7ac788a38aaf876c08a3a11e8e57d1d",
+    "bytes": 17454
+  },
+  {
+    "file": "assets/img/cucina_contemporanea-1365.webp",
+    "sha256": "5f3ff843d320e2f7031242c18a23ea9b17c6f6d5b1f2d2bdc6c4bfb9c3b20f3b",
+    "bytes": 87812
+  },
+  {
+    "file": "assets/img/cucina_contemporanea-960.webp",
+    "sha256": "f8455bc6d260123a50da95c70c8ceee8f07165e4424e30a5815d7636e29f837e",
+    "bytes": 52962
+  },
+  {
+    "file": "assets/img/robata-575.webp",
+    "sha256": "fc279713f7ed3476260a613e862c8f927a12e4c3eea8b44dad770684d7806561",
+    "bytes": 38984
+  },
+  {
+    "file": "assets/img/robata-2-960.webp",
+    "sha256": "85593ec81e3882bd971cfe31f3fd66ff7c5cd6f43ed475ad5d406cff2c1e93f1",
+    "bytes": 21390
+  },
+  {
+    "file": "assets/img/interno-575.webp",
+    "sha256": "e65164ec227bb460b679fbc71d8f71261732435edc77cdb3dacddc36cee2e681",
+    "bytes": 54428
+  },
+  {
+    "file": "assets/img/robata-2-480.webp",
+    "sha256": "c0de6090b1503861f5b36f968721135091f9b5148707e0bf238befb7caede625",
+    "bytes": 9216
+  },
+  {
+    "file": "assets/img/carbone_binchotan-1440.webp",
+    "sha256": "8719a4cf7fd73dcbc0aba6f68b580d4a2140231ad00369bc2e211f3ae7b9cbae",
+    "bytes": 88986
+  },
+  {
+    "file": "assets/img/cucina_contemporanea-480.webp",
+    "sha256": "3f667f67ec2271cd1bfccde0ca1f9a0bc1b6b4d58641a47a6d60cc6cb045934c",
+    "bytes": 20516
+  },
+  {
+    "file": "assets/img/giardino-1440.webp",
+    "sha256": "56c7eb0b39c5a5e632994703e648e14981065164abc8dcae17af55d95232339e",
+    "bytes": 274796
+  },
+  {
+    "file": "assets/img/carbone_binchotan-960.webp",
+    "sha256": "e5cee73ada2393f07b77624c9cc1cd0e90194330de17bdfa7fd2b675e682f76b",
+    "bytes": 50660
+  },
+  {
+    "file": "assets/img/cucina-480.webp",
+    "sha256": "4ba9a7102729472e69520beadb5c425851c4b2f9cff94e49b6bda613e478df2f",
+    "bytes": 20098
+  },
+  {
+    "file": "assets/fonts/montserrat-latin-ext.woff2",
+    "sha256": "920711de9ae96c18970fa4faca73cd302b93ac5ed57ebeb6bfec2ddeff930082",
+    "bytes": 68224
+  },
+  {
+    "file": "assets/fonts/cinzel-latin-ext.woff2",
+    "sha256": "bd11c74f54739723a68677a077d6d562f3e5d09b9bb822eb658ee5314d1a9614",
+    "bytes": 14536
+  },
+  {
+    "file": "assets/fonts/montserrat-latin.woff2",
+    "sha256": "6438d7b8ea9c7c3992d5e2fd2afdb1ff948570a3ef0bedae76247b51632960ba",
+    "bytes": 35508
+  },
+  {
+    "file": "assets/fonts/cinzel-latin.woff2",
+    "sha256": "ef95296c778719c3d658a8284d65078100450948851b9114485ada01d9d3d3f8",
+    "bytes": 25888
+  },
+  {
+    "file": "assets/fonts/Montserrat-OFL.txt",
+    "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+    "bytes": 4400
+  },
+  {
+    "file": "assets/fonts/Cinzel-OFL.txt",
+    "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83",
+    "bytes": 4383
+  },
+  {
+    "file": "assets/fonts/fonts.css",
+    "sha256": "68018e55dd5f98a33c0a12f17656711f87435e3eef9d3e5750869cbca311e11d",
+    "bytes": 1518
+  },
+  {
+    "file": "assets/vendor/aos/LICENSE",
+    "sha256": "4d1f9c2c1c7597f1d3bb3c29aaa4e832cfc264737bccac42543486f6d202ea28",
+    "bytes": 1083
+  },
+  {
+    "file": "assets/vendor/aos/aos.css",
+    "sha256": "1aa8845fd06e475aefe733d4e55b36a92fcd487975049c8172341827ac9cc03e",
+    "bytes": 26053
+  },
+  {
+    "file": "assets/vendor/aos/aos.js",
+    "sha256": "f268612ba59ead1b24353bb77d66783bcc435aff1c22be5f93c40bac3869968e",
+    "bytes": 14239
+  },
+  {
+    "file": "workers/video-range.mjs",
+    "sha256": "bc6d2fc8e7aad00dd384f955dd33a8131d1f2bf87427f72f14cba138ab775833",
+    "bytes": 2090
+  },
+  {
+    "file": "package.json",
+    "sha256": "1f60c8cbf95336d26fbc65b4e0bcd91f47af5c7b0c424ccebbdd45a161c88c1f",
+    "bytes": 651
+  },
+  {
+    "file": "package-lock.json",
+    "sha256": "e698bde59fb7322c2580dfbcac965a1c3e1292afbaeeb68a459cd8423df49453",
+    "bytes": 172415
+  },
+  {
+    "file": "tailwind.config.cjs",
+    "sha256": "15965515929fb3253737c594259782cfcd7e1cbe9f90e07a24466ada57fc5e17",
+    "bytes": 177
+  },
+  {
+    "file": "styles/tailwind.css",
+    "sha256": "cc1a7ad0d019ddb1d32d0ecb588ba0ac26ce41d8625dd6c366348b25f83a28ec",
+    "bytes": 59
+  },
+  {
+    "file": "wrangler.jsonc",
+    "sha256": "68e9068a71abda7147f922f88f9af326d653ad7c2ae19042a346693e5f3452d0",
+    "bytes": 389
+  },
+  {
+    "file": "_headers",
+    "sha256": "9b7a13e49133f1f425d9ccc5ae89b9d0c22423dbc70c2f41499c893099112358",
+    "bytes": 274
+  },
+  {
+    "file": "_redirects",
+    "sha256": "8d78048e5ca6e07702ce3a3243ba80e0e8e4ef714d9cc703bf0fa8c6b0edc897",
+    "bytes": 134
+  },
+  {
+    "file": "scripts/build.mjs",
+    "sha256": "70f7be2a71d58921e0fd2ac674f38221eb1db52c35e9207e2feca8eddfe403ea",
+    "bytes": 626
+  },
+  {
+    "file": "scripts/optimize-media.mjs",
+    "sha256": "50c7cd148bce03e881fbadffe5d1198faeb211c904ca81b8b85bd0d57e280d93",
+    "bytes": 1975
+  }
+]

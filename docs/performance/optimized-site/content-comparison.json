@@ -1,0 +1,42 @@
+[
+  {
+    "page": "eventi.html",
+    "sameText": true
+  },
+  {
+    "page": "index.html",
+    "sameText": true
+  },
+  {
+    "page": "contatti.html",
+    "sameText": true
+  },
+  {
+    "page": "menu.html",
+    "sameText": true
+  },
+  {
+    "page": "ordina.html",
+    "sameText": true
+  },
+  {
+    "page": "en/order.html",
+    "sameText": true
+  },
+  {
+    "page": "en/eventi.html",
+    "sameText": true
+  },
+  {
+    "page": "en/index.html",
+    "sameText": true
+  },
+  {
+    "page": "en/contatti.html",
+    "sameText": true
+  },
+  {
+    "page": "en/menu.html",
+    "sameText": true
+  }
+]

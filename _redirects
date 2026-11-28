@@ -1,0 +1,18 @@
+# Static Assets supports redirects, not status-200 rewrites.
+/ /index.html 302
+/en/ /en/index.html 302
+/en /en/index.html 301
+# Existing public WordPress URLs. Keep query strings and browser fragments.
+/home /index.html 301
+/home/ /index.html 301
+/menu /menu.html 301
+/menu/ /menu.html 301
+/contatti /contatti.html 301
+/contatti/ /contatti.html 301
+/eventi /eventi.html 301
+/eventi/ /eventi.html 301
+/take-away /ordina.html 301
+/take-away/ /ordina.html 301
+/chi-siamo/ /index.html 301
+/menu-drink/ /Menu-drink.pdf 301
+/wp-content/uploads/2025/04/Menu-drink.pdf /Menu-drink.pdf 301

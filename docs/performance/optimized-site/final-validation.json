@@ -1,0 +1,22 @@
+{
+  "reportChecks": [
+    {
+      "phase": "baseline",
+      "validReports": 18,
+      "runtimeErrors": 0
+    },
+    {
+      "phase": "after",
+      "validReports": 18,
+      "runtimeErrors": 0
+    }
+  ],
+  "afterManifestMatches": true,
+  "layoutCases": 20,
+  "workersLocalChecks": 21,
+  "videoRangeUnitCases": 13,
+  "edgeCases": 44,
+  "motionCases": 2,
+  "deployPerformed": false,
+  "dnsModified": false
+}

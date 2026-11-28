@@ -1,0 +1,10 @@
+{
+  "outputRoot": "/Users/davide/Documents/projects/HataSun/docs/performance/optimized-site/after",
+  "repeats": 3,
+  "pages": [
+    {
+      "id": "order",
+      "url": "http://127.0.0.1:4173/ordina.html"
+    }
+  ]
+}

@@ -1,0 +1,813 @@
+[
+  {
+    "phase": "baseline",
+    "archive": "baseline/lighthouse-evidence.tar.gz",
+    "bytes": 31600902,
+    "sha256": "98741426295793d1bd3f2ecc2b586f4a3f8e911a4f8536a6b0be6cbe77665ba6",
+    "members": [
+      {
+        "file": "originals/lighthouse/home-desktop-1-0.devtoolslog.json",
+        "bytes": 1210016,
+        "sha256": "035b48b70e720513d01c63e257ba0a781f2815c937a81702195235e9f23522f7"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-1.log.txt",
+        "bytes": 12260,
+        "sha256": "ee2d3ad77ed63bb07adbae470d2275b9865d0a50200d3af907f0639cd995406a"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-1.report.html",
+        "bytes": 547758,
+        "sha256": "d905c1fc1df5a6a7b27af54672e4eacb46e066e813e46a535a39972f157309bd"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-1.report.json",
+        "bytes": 455611,
+        "sha256": "22bdf11871c3588c713ee7d22d42144c67852886da50a055c5b8eb2c078832f6"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-2-0.devtoolslog.json",
+        "bytes": 1211605,
+        "sha256": "0a40a249baa9da1f4abc4438e0fe221d457a4f60ea23bda90e0b7bba5081c5af"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-2.log.txt",
+        "bytes": 11912,
+        "sha256": "9fcf1eca0a02e271c6bb1a3849d283884d644b7daa2d8566da3b851123a486e2"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-2.report.html",
+        "bytes": 551914,
+        "sha256": "7b153fc19ab8a997f19961086e9f2be32fff67ae350c4412ac620c4f4142b2c8"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-2.report.json",
+        "bytes": 460898,
+        "sha256": "45e1bd52f215cdc3a0dada784cece64679a62fe6665dedca5f0e615c43ac29db"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-3-0.devtoolslog.json",
+        "bytes": 1206331,
+        "sha256": "3a2d6027ef303f2bdfc8b0996cddc3691711669f7f31c2743ceb763a53df4e8c"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-3.log.txt",
+        "bytes": 11672,
+        "sha256": "10a95935c650f017cc165d2a89e77ce5361f4222441543eb32dd0be2bd98b93e"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-3.report.html",
+        "bytes": 547401,
+        "sha256": "402e104625e5cd3fa4ce90c8b4374d7a9dea59a07846d028654d05a1ab7ee9a7"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-3.report.json",
+        "bytes": 455505,
+        "sha256": "7e1540a08d98fb2c860d216b8e2071949d393c550a8c07deac1b503e158421dc"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-1-0.devtoolslog.json",
+        "bytes": 804140,
+        "sha256": "7a6b36a15d15a10c3da2b2398e9b90e9ec6dbccf7d3df26377658078d8694f6a"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-1-0.trace.json",
+        "bytes": 17563595,
+        "sha256": "ae54eed7448b4a408da38337d420c624ab5c611a8733978abe9ae502eab12006"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-1.log.txt",
+        "bytes": 11746,
+        "sha256": "f22c9bac2f3f11f3f6f3e1e5a95414fd10ba9bc17ef9efa96aaab22cbc539bfd"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-1.report.html",
+        "bytes": 472212,
+        "sha256": "740ff4fd83e6aab358481c0503fbfa4c934fae291dcf3e872cf8b3bbb3e192b4"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-1.report.json",
+        "bytes": 363515,
+        "sha256": "993a32f8cabffc5e485e46d9606815973872aa4e24437e1a9ec36f9eed9430fd"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-2-0.devtoolslog.json",
+        "bytes": 798680,
+        "sha256": "28cbf09b1c740d946082d0bf81389271aa775f633ab4a947ca61fcf4eb0b08b9"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-2.log.txt",
+        "bytes": 11518,
+        "sha256": "91a33a8dd323cb36cea831850d90e7141685a622c747f9066f2b9c6c83eb2770"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-2.report.html",
+        "bytes": 498836,
+        "sha256": "5912b9918648afe2f49102ce3c70066c6ea2acfd66d9600e372b72d380d39b9d"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-2.report.json",
+        "bytes": 387249,
+        "sha256": "4c283b19aee1b5ac4f06836a15d944091a88bcb98d20c57ad3cc5df47ede33de"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-3-0.devtoolslog.json",
+        "bytes": 801669,
+        "sha256": "fb8053bd8d83e05b1457a3cf02142a21cb6c22ee4c8a61d998edc439dbb86aa7"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-3.log.txt",
+        "bytes": 11518,
+        "sha256": "3e39fbec3746df8f1ce2f62733ed6b352cee0c6ff53c14301004ab1c11278915"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-3.report.html",
+        "bytes": 493904,
+        "sha256": "3692a2b48f0bfb3b6d378b799d5a604de2756423d0b761a5f768fef3fb7cc2e0"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-3.report.json",
+        "bytes": 379965,
+        "sha256": "90651d38d2c6cb07390762d004b390d705641038a0fd23b4d6be30888408ed99"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-1-0.devtoolslog.json",
+        "bytes": 1160695,
+        "sha256": "491029e4a2507ad9977e62f1e8b9d6244c5bbbb014d7682f7e5e1b468124f7cb"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-1.log.txt",
+        "bytes": 11829,
+        "sha256": "070591a7585f5224feaa751ac19f3b060edebe50d68fce26ccd510e6f65ee8ad"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-1.report.html",
+        "bytes": 598001,
+        "sha256": "38c855dee1753c36c52766afa9a593440373422f0c61174e0142c7db33bfe579"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-1.report.json",
+        "bytes": 495455,
+        "sha256": "235dcf0ddf691d14b5319d6b15c42d9ff45d2e55842d8330a92ab70cafeb6893"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-2-0.devtoolslog.json",
+        "bytes": 1162549,
+        "sha256": "3a3993a8e043782c60293691be6ded50e979140fddfe5ad7f648f44326bfccf3"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-2.log.txt",
+        "bytes": 11595,
+        "sha256": "2bf2e7b7ea5b0bb8e65e35722357439f0b1d8e9f2586fb19f498349d869ef94c"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-2.report.html",
+        "bytes": 621819,
+        "sha256": "d804873202d056e19d10b18ab4d64edd596a15e6d316235a8f323eba3bfc0254"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-2.report.json",
+        "bytes": 519006,
+        "sha256": "59efa8e75b1d4582d33ec3dc0180afbef6700e62fc227a61bd344ed174b788ff"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-3-0.devtoolslog.json",
+        "bytes": 1153955,
+        "sha256": "be1eb44a37e1b4f6fdd56d8376f86b5bf291a7e3722fe64067198d87e4be1395"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-3.log.txt",
+        "bytes": 12541,
+        "sha256": "af8a887361174f23a032ab6f0c1affc7b902c16b8c707d6c1491d1c95a9a3c37"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-3.report.html",
+        "bytes": 597220,
+        "sha256": "76c9855a8806061b9038ddf1d14b6606a1cedf488d4bcb78f42863df182bf88e"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-3.report.json",
+        "bytes": 494240,
+        "sha256": "01c173189be8f7c97acf022a67a974f78603ac2964756b4014dfb74f5ea74e41"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-1-0.devtoolslog.json",
+        "bytes": 752424,
+        "sha256": "eb86f47032e0b9b03ab98dfaa0183ef17e262b25d16814c91b1bcef0d623b69e"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-1.log.txt",
+        "bytes": 11825,
+        "sha256": "79c56c375c4ee99c2896e789c0cea69eeebc1b3e93606b290d89c9291ba9c459"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-1.report.html",
+        "bytes": 535096,
+        "sha256": "22942be2429c783a930f118a718753bfdc822d1a90536f6f038461ea8697e8f4"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-1.report.json",
+        "bytes": 411157,
+        "sha256": "833227b71d98fa5c3b00c2e7e9ca8659272d9a5c8b69cecd72ff9c9ce643f64e"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-2-0.devtoolslog.json",
+        "bytes": 753742,
+        "sha256": "38645e5b2cc0f111eb180af7360f6999cbf48d5d76a3b517d97c52018e3ae93e"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-2.log.txt",
+        "bytes": 11745,
+        "sha256": "a227499fa0178ec2681091df2f8888906a4623d678fad894cb660d07c1f68b29"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-2.report.html",
+        "bytes": 557405,
+        "sha256": "6139446a653f39666f33a1e8bf7360979070467a02ee0483f0e94d1e1a5092d9"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-2.report.json",
+        "bytes": 432645,
+        "sha256": "d5a90ba6a0f8ba07be166f19b22cc468bcbde93b82e81bef78dc0f4e64e26880"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-3-0.devtoolslog.json",
+        "bytes": 752101,
+        "sha256": "bf32a85288b6f8592c016a9ba366fdc294c923746721576b76de67abdbc39961"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-3.log.txt",
+        "bytes": 11667,
+        "sha256": "7c081a4085c840501788f7d1ae50a362ad766a9a3d00d0ec7260ffb86522c1b2"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-3.report.html",
+        "bytes": 582858,
+        "sha256": "bbcde724a28de7050c45e446500a7191a95f621c521bcf33bb5aab1dbfde5afc"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-3.report.json",
+        "bytes": 457621,
+        "sha256": "80edc7c758bfc5c8dded65865d6471777266a4fa830e1fcbd6c73ab26c687a86"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-1-0.devtoolslog.json",
+        "bytes": 1163621,
+        "sha256": "0daf9e6925e0d8d43ed369f3d2e520d2172cd35abb6ea7cf308ddc9b7b5938b1"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-1.log.txt",
+        "bytes": 11755,
+        "sha256": "55e26d4d38b5d17f3659253ccc66df20e84a03aa9cebbc00a8aded85d2493bf6"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-1.report.html",
+        "bytes": 1025974,
+        "sha256": "87f701eeafcf3dba4069ec081c54cf77c226cb6f19f2296bcfaeedaa4fcb63e4"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-1.report.json",
+        "bytes": 922321,
+        "sha256": "ac8504d1422c3b3685137b83ff121b22117c1a5c71b35e8a4be9c4e2def7067d"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-2-0.devtoolslog.json",
+        "bytes": 1165180,
+        "sha256": "d94e53159f9e0c71a28449ec94ab6aa02a600c9bd526116f761a68cf521d32f2"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-2.log.txt",
+        "bytes": 11527,
+        "sha256": "683c6496dc585a79205a6c1bfd336f23e899f059362d189b7f927c02ab47f601"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-2.report.html",
+        "bytes": 1072080,
+        "sha256": "a303cd6636db4bd1f2a000fa594515661100dacceb4737b48f6abedc922120d7"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-2.report.json",
+        "bytes": 968515,
+        "sha256": "e346b449e9dcc25cbdb114158fdcb40f4b8a83d6779b8af62b65259b3c7e9531"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-3-0.devtoolslog.json",
+        "bytes": 1167885,
+        "sha256": "0c47ff43fa6a9b4f76f2b6fd0df8b26049db40954779a68e431f9051f7c35f58"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-3.log.txt",
+        "bytes": 11677,
+        "sha256": "c969b5e542b3bad274c08b86d6ef24c1d79c38e2094896f8ce5c863ab3f29323"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-3.report.html",
+        "bytes": 1081928,
+        "sha256": "a930cdea64b44cfd7a09061d88ab74965e6f8e836aa0a35dfcdbf67a8778ad0c"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-3.report.json",
+        "bytes": 978954,
+        "sha256": "05061da8c7f086251aad0679479f3aae88b0f1490b2994f8cf0b150d029c245c"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-1-0.devtoolslog.json",
+        "bytes": 753747,
+        "sha256": "aea2fff070a97ddfc9840f83e35f1d42401a857d9f1b23ed23d99868a94f6970"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-1.log.txt",
+        "bytes": 11673,
+        "sha256": "b89bdd8756f8dcdbe48fc96918c233661903ddc38d97008c5366c5dadce37d6b"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-1.report.html",
+        "bytes": 816160,
+        "sha256": "2cad1de6ecb2201563790a1bcebcb8c220d1b89c4da306278420f7d3798828df"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-1.report.json",
+        "bytes": 694008,
+        "sha256": "4452a9fe7f68ad0f0ed1520e6ad47f052cb921172fe6ed6e6ba1d5ef8ffeaf84"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-2-0.devtoolslog.json",
+        "bytes": 757614,
+        "sha256": "47d5e6a925e4043686a32fb86973ea9c8c6f5c78249fba61f666f02b84588e6b"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-2.log.txt",
+        "bytes": 11523,
+        "sha256": "700e2e32de7445053b424f4ed563f0552f6c1422a1441436be3871f87efb6e73"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-2.report.html",
+        "bytes": 872806,
+        "sha256": "7e45a875b91f1e511fad78ed24489dc0c80aaa0f2f9a33fe718a2269d5cdec16"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-2.report.json",
+        "bytes": 749239,
+        "sha256": "3dc57286ab303cb5c901ebddc560f0c404670484ae5aec7d80ec4ba22957b549"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-3-0.devtoolslog.json",
+        "bytes": 757012,
+        "sha256": "072c8abac64c4c7b7d461d6da0e378d0595db1f651af995c8c1cf6f403b4d64c"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-3-0.trace.json",
+        "bytes": 16504938,
+        "sha256": "e7579d5cf434d0ba4b673fcac21e16b001ddb3094067f2486703d6c888e8aab4"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-3.log.txt",
+        "bytes": 11597,
+        "sha256": "c64946d0fc0c20947c73c89017ec96efe19fa1c5a4cefcdbe933f7ec4e801c1c"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-3.report.html",
+        "bytes": 823893,
+        "sha256": "ed4e275b441cc7a0aae044921ea50aab9ac11c8c47bfbd5e7465bf22825e7c26"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-3.report.json",
+        "bytes": 700279,
+        "sha256": "bcbbbc0e288cf81df48b78bee607ab63e86339c29b55232ff30c5f702b12eaeb"
+      }
+    ],
+    "omittedTraceFiles": [
+      "originals/lighthouse/home-desktop-1-0.trace.json",
+      "originals/lighthouse/home-desktop-2-0.trace.json",
+      "originals/lighthouse/home-desktop-3-0.trace.json",
+      "originals/lighthouse/home-mobile-2-0.trace.json",
+      "originals/lighthouse/home-mobile-3-0.trace.json",
+      "originals/lighthouse/menu-desktop-1-0.trace.json",
+      "originals/lighthouse/menu-desktop-2-0.trace.json",
+      "originals/lighthouse/menu-desktop-3-0.trace.json",
+      "originals/lighthouse/menu-mobile-1-0.trace.json",
+      "originals/lighthouse/menu-mobile-2-0.trace.json",
+      "originals/lighthouse/menu-mobile-3-0.trace.json",
+      "originals/lighthouse/order-desktop-1-0.trace.json",
+      "originals/lighthouse/order-desktop-2-0.trace.json",
+      "originals/lighthouse/order-desktop-3-0.trace.json",
+      "originals/lighthouse/order-mobile-1-0.trace.json",
+      "originals/lighthouse/order-mobile-2-0.trace.json"
+    ],
+    "completeRawArchiveLocal": "/private/tmp/hatasan-performance-full-evidence/baseline-full.tar.gz"
+  },
+  {
+    "phase": "after",
+    "archive": "after/lighthouse-evidence.tar.gz",
+    "bytes": 15029045,
+    "sha256": "f4304425de4a7f24ce2016244308fb148ae2d0279254bb6e03b58fa0befc5be0",
+    "members": [
+      {
+        "file": "originals/lighthouse/home-desktop-1-0.devtoolslog.json",
+        "bytes": 117495,
+        "sha256": "5522e3ea567c0fdb28b930bce82b69e3fc5a448d7def50ac0f7eb587b75349c0"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-1.log.txt",
+        "bytes": 11584,
+        "sha256": "b2ff416509ae21bf48555b673f2863cca242ed8523f8f350fb7908aff99a3d07"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-1.report.html",
+        "bytes": 514483,
+        "sha256": "552ca6026267764a20c09dfda8714073d9b71aec54b86e77c8df738899500f81"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-1.report.json",
+        "bytes": 393329,
+        "sha256": "f84147bfdb3e65d0cefd83cf93ee4eb8bcb9bb29ddba30d9be2e1c07e997eda3"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-2-0.devtoolslog.json",
+        "bytes": 117476,
+        "sha256": "81133d607efcb254f227a4c3af467dc7a6c2dbdd0b5999d3ee638aa14cc56b35"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-2.log.txt",
+        "bytes": 11510,
+        "sha256": "76d68afd37f816fa232af18d3092b7f22033c8668d8c4659b0addb7283eea909"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-2.report.html",
+        "bytes": 498584,
+        "sha256": "4c1aebd08267f6cf8ea4284514d04569d06a7a9d3592ea1671889fd530cf50d9"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-2.report.json",
+        "bytes": 376404,
+        "sha256": "e3639e5038a5891e1b3006247c160386da151704ef21f0be1c905a329da5a2b3"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-3-0.devtoolslog.json",
+        "bytes": 117672,
+        "sha256": "3a0adc5b7cbe5dc26e035f79e0916fd12abd0ee74a838d506904fb2772d14f81"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-3.log.txt",
+        "bytes": 11510,
+        "sha256": "70091449e607ce7ed90347d0b5202681d6467ffd39709aea7a49f68624e6b515"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-3.report.html",
+        "bytes": 515406,
+        "sha256": "4439222e48945676d1448d1a2590f22268a8609dfdf5c86a4ab798f0d84b232a"
+      },
+      {
+        "file": "originals/lighthouse/home-desktop-3.report.json",
+        "bytes": 393291,
+        "sha256": "12fd80c36c3c29ad42ee73a8fc981f65eb404e31183b865ebca7f7ea726c6bce"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-1-0.devtoolslog.json",
+        "bytes": 89472,
+        "sha256": "0a4f752d4ab59cfc2cc2da062b4b268b021fb70f968fb32d28e250798020cb69"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-1-0.trace.json",
+        "bytes": 9273950,
+        "sha256": "624886111895ac8d45ee466cad85f3331d28c27384221afa780c34cf06185ada"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-1.log.txt",
+        "bytes": 11580,
+        "sha256": "e45ee5da1f10d688989ca206a2757160c251ad3e032342f6724ee82085e92920"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-1.report.html",
+        "bytes": 488281,
+        "sha256": "bb028146662e1719a7ebe390a7dd70cf9dd2c2c36105065ae9be5d7d175837c5"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-1.report.json",
+        "bytes": 356264,
+        "sha256": "f7f9a17cfa9e2bad207984a920d78efe8f557b8878c716a82fd9fc8c09d44d87"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-2-0.devtoolslog.json",
+        "bytes": 89472,
+        "sha256": "a020df0658e1c5da35b31651f956a86f185775ea821d5c08863cb426ddd719b0"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-2.log.txt",
+        "bytes": 11506,
+        "sha256": "1c294a6a12dbdf97877f540c77d5efee52225ea789dec12e14e7ba9b0621950e"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-2.report.html",
+        "bytes": 490265,
+        "sha256": "7918a13373400026fa41270634d971055360ddc4868878f08d925ec1b1c44027"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-2.report.json",
+        "bytes": 359530,
+        "sha256": "a7a3ea84946a2a5975846f81324226e371d7be966b1495b8c5f417706cb35d2b"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-3-0.devtoolslog.json",
+        "bytes": 89660,
+        "sha256": "64d7fd7d6c3f8a3a12e148226f96587c0aeabc6354ef4a749182f0de3ee74add"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-3.log.txt",
+        "bytes": 11506,
+        "sha256": "a338abb801e9efb9989796bd97adc466a42997db0ba328e9731caa7122cb65c0"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-3.report.html",
+        "bytes": 487256,
+        "sha256": "ee4ccca1393957ba6da41d815a8a4f8b944e47fc4879cfb94a3eb24f30b6c2ae"
+      },
+      {
+        "file": "originals/lighthouse/home-mobile-3.report.json",
+        "bytes": 354553,
+        "sha256": "f10c00ce7cc94111e2078460dd5d4a6935c8a89c5d1a84982f1ff8de80a963fc"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-1-0.devtoolslog.json",
+        "bytes": 69621,
+        "sha256": "9b34aeb836c3295f0ec3e87d47ec7c7e3b583704f86d649d1a6bce86769f6b14"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-1.log.txt",
+        "bytes": 11583,
+        "sha256": "a546ebf8772dd4ec85980ca0ee2ea5adeb76bc63c2c9a1a3b130acac1b0d3961"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-1.report.html",
+        "bytes": 572173,
+        "sha256": "7e5b04799ec028ef3dd69d94889cb8d3bf9d6aa11b723c9e014f8e81f5ce74c5"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-1.report.json",
+        "bytes": 443147,
+        "sha256": "5b98004f5fa21326ef541c46d662a4beff5602c025fadf7944b367b180a2f5be"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-2-0.devtoolslog.json",
+        "bytes": 69420,
+        "sha256": "abf11889f35bd42ff6c943565044a5ff175434ab66177c8f36fdf606077121fe"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-2.log.txt",
+        "bytes": 11583,
+        "sha256": "48bb34e713d1c5982cde4bc6c41251f6baceb2837d2c27700d1b6d1e60bc2a5f"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-2.report.html",
+        "bytes": 572124,
+        "sha256": "5b7b26c13ac66e17ed10f571b84a3f5b6b0770f122f25671839b9dd4529b94b2"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-2.report.json",
+        "bytes": 443048,
+        "sha256": "a0b88020785b3b4877aae54595fc11b9468030cfc41e266c42fcf7f96e3110a3"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-3-0.devtoolslog.json",
+        "bytes": 69411,
+        "sha256": "487212380c1c9c71e01b31b251e0893eb68540634611a7e5a54ab2a699bf50da"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-3.log.txt",
+        "bytes": 11437,
+        "sha256": "87773c0b273563b66b81b4919e17c7e3a31587ea3bcc1d058e086f41484cbb2f"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-3.report.html",
+        "bytes": 571990,
+        "sha256": "b4950be50694ea7eae65e15dc751cf9fc7f03c38f7fa5c5ef3bb6e581c97c845"
+      },
+      {
+        "file": "originals/lighthouse/menu-desktop-3.report.json",
+        "bytes": 442614,
+        "sha256": "dcc2423631b6e5f7edf448c219f3b384848ca3089c3fae81b59afdda459f7cc8"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-1-0.devtoolslog.json",
+        "bytes": 70307,
+        "sha256": "08cd7ecb11b91a9f5c82630d0a0612d44e3436d5da2195a4080ca961f7393d3d"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-1.log.txt",
+        "bytes": 11579,
+        "sha256": "d40321734eee023855fc42d42cbb772d9714ec59152dbdbc48eba84f6ae342a4"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-1.report.html",
+        "bytes": 564433,
+        "sha256": "7477f1a7dc35aa1bf7d14fa3fde53451e1737f595181d7601371ba4205cd6e2b"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-1.report.json",
+        "bytes": 428658,
+        "sha256": "aa3fa18f3e697c7c27fdf6fedd75d5648f41936bcecbc712873b45319e21d068"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-2-0.devtoolslog.json",
+        "bytes": 70104,
+        "sha256": "e6ecf7acd8399d8bafc27dc7a3d00d2d363d778e4d4e34e221228817010de708"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-2.log.txt",
+        "bytes": 11505,
+        "sha256": "61c8004b214c28562dc0e4bcdd7c6947c7fb355b0c41d64a5947bc667a4a2c76"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-2.report.html",
+        "bytes": 563325,
+        "sha256": "bf4db796a38c4857f6e2ef64855768c8d387535acecba3b2c628218070dc40b8"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-2.report.json",
+        "bytes": 426340,
+        "sha256": "d6ca7d17b64712961110b7777baff6b276602fc7c10e520e2332c5fbf8a6ef8e"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-3-0.devtoolslog.json",
+        "bytes": 70493,
+        "sha256": "cd1361dde124d8ed905ee7bccdbbbf652515526ae2684f956533ea654c88ffd7"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-3.log.txt",
+        "bytes": 11505,
+        "sha256": "48f1cff068e8c71c9c7ecba5f49b9e4462e21cf20014a847fb6081b5b5a6dc22"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-3.report.html",
+        "bytes": 563148,
+        "sha256": "985c350b0a15d3e89b579159805a27472f46de218aa698cbfa27912b3a27cdd8"
+      },
+      {
+        "file": "originals/lighthouse/menu-mobile-3.report.json",
+        "bytes": 426063,
+        "sha256": "3b862042995dbf6e7704334ddea7a86f4e926acfe47dbfc79d770d65391d44b9"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-1-0.devtoolslog.json",
+        "bytes": 64789,
+        "sha256": "a671346d014a1dedda8cf7588ff4bdf5b93f88596e6df23efe1f5728adbf2221"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-1.log.txt",
+        "bytes": 11513,
+        "sha256": "dd88be793f1a8ed1fac269763a0418fd10a6c8f79e6d2c8f50de87663c6723c5"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-1.report.html",
+        "bytes": 1028536,
+        "sha256": "671b9b22a54a57b1b2d2b636a5e81414f4d593ea374aca18a9016783858f5bb7"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-1.report.json",
+        "bytes": 897779,
+        "sha256": "74ed12e51dccb5f9369ba2bac7e24eee7f0a734eb796660981f274da538466bf"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-2-0.devtoolslog.json",
+        "bytes": 64787,
+        "sha256": "94498c9cf7e6cfc4fba961aa81482c4b60e9e9da55242e5af2fe8020bdd6af95"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-2.log.txt",
+        "bytes": 11821,
+        "sha256": "af487d33c2ae0af90832878e6e59f775a7fd10b1e6e86b39c075e127d6b63447"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-2.report.html",
+        "bytes": 1028050,
+        "sha256": "deb30c5294c6d721efcd6d3a028829a46271ef6e3bc0d244673402ec96b21d3e"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-2.report.json",
+        "bytes": 897597,
+        "sha256": "43612aabbe09534e239ba1e8525196e99833eb4b129679c439be61d71d870163"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-3-0.devtoolslog.json",
+        "bytes": 64586,
+        "sha256": "dacc0a19de6a31b3d60bfdd464e9a8ace034aac8321032bd06cc3ae6528dc162"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-3.log.txt",
+        "bytes": 11513,
+        "sha256": "87db83ac7eb8735d0b07a671dd444b788127dd314a717db0e9105e88d293f8ce"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-3.report.html",
+        "bytes": 1028509,
+        "sha256": "ada51ec650f09148d5211f49d0d121d72b9ce00f06ec8cc96532ef59616217e6"
+      },
+      {
+        "file": "originals/lighthouse/order-desktop-3.report.json",
+        "bytes": 898056,
+        "sha256": "d305238ccee03b9d0a98645062cfe8e4dd771af4245cda2c849e10859a7afe50"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-1-0.devtoolslog.json",
+        "bytes": 65057,
+        "sha256": "f43b48316cdef16273f33b3dbc375582a5176c1392a564ac59595541a00a79a0"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-1.log.txt",
+        "bytes": 11659,
+        "sha256": "67ed71d8f2873967edb63fef999a372547e8c143b15a3896cf1200db261af00e"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-1.report.html",
+        "bytes": 857714,
+        "sha256": "c2fa825f190009a58436c8a8c5d74868a95a167cddb3ea326405f2510a30007b"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-1.report.json",
+        "bytes": 720993,
+        "sha256": "4f47e08b2fec72f2c830bbe1d2c48bfd2b66ef75575ec2f6d075a6a849b6f7d7"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-2-0.devtoolslog.json",
+        "bytes": 65033,
+        "sha256": "9bce767747f62ffcfb74f4d4e25702b5becb6b5b25813ce3ef9fe8f6c09fca0f"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-2.log.txt",
+        "bytes": 11509,
+        "sha256": "7d062ff2e2aa288974795af157ddc9254941ae115ce41610c0cd1249a0899a10"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-2.report.html",
+        "bytes": 857898,
+        "sha256": "328e577b91dd8f421d33fdb963c2ff05ab686a31709192b94a7efc1aa8a95faa"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-2.report.json",
+        "bytes": 720936,
+        "sha256": "fc4c4af472fe77bfbd97e37b1002eb73fc2b0be0f006dc2af98a58bc17ef6c46"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-3-0.devtoolslog.json",
+        "bytes": 70050,
+        "sha256": "5ca5bf3025cb802c501f7c13d80199a23fb35c6985bdcb307c23f5e144af4707"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-3-0.trace.json",
+        "bytes": 9837385,
+        "sha256": "a477611c907804812cba77029b95179faa5980e370b3528eea2904327d892581"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-3.log.txt",
+        "bytes": 11583,
+        "sha256": "0faf340ec78cfc379e46d6fe7d485cd5a08c54e5e4f27539463580d1f53434af"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-3.report.html",
+        "bytes": 858881,
+        "sha256": "7af90af57f8e79b79aacc14ed1a4eb9cf73a4215790bf6c29b9098fdd5d76d50"
+      },
+      {
+        "file": "originals/lighthouse/order-mobile-3.report.json",
+        "bytes": 723013,
+        "sha256": "9a21000001c9cb0b546287bee58338ff9644adf401017b1e74f8baeaa8993d46"
+      }
+    ],
+    "omittedTraceFiles": [
+      "originals/lighthouse/home-desktop-1-0.trace.json",
+      "originals/lighthouse/home-desktop-2-0.trace.json",
+      "originals/lighthouse/home-desktop-3-0.trace.json",
+      "originals/lighthouse/home-mobile-2-0.trace.json",
+      "originals/lighthouse/home-mobile-3-0.trace.json",
+      "originals/lighthouse/menu-desktop-1-0.trace.json",
+      "originals/lighthouse/menu-desktop-2-0.trace.json",
+      "originals/lighthouse/menu-desktop-3-0.trace.json",
+      "originals/lighthouse/menu-mobile-1-0.trace.json",
+      "originals/lighthouse/menu-mobile-2-0.trace.json",
+      "originals/lighthouse/menu-mobile-3-0.trace.json",
+      "originals/lighthouse/order-desktop-1-0.trace.json",
+      "originals/lighthouse/order-desktop-2-0.trace.json",
+      "originals/lighthouse/order-desktop-3-0.trace.json",
+      "originals/lighthouse/order-mobile-1-0.trace.json",
+      "originals/lighthouse/order-mobile-2-0.trace.json"
+    ],
+    "completeRawArchiveLocal": "/private/tmp/hatasan-performance-full-evidence/after-full.tar.gz"
+  },
+  {
+    "phase": "intermediate-order",
+    "archive": "intermediate-order-evidence.tar.gz",
+    "bytes": 5223865,
+    "sha256": "c844edb0f7acdb0e68cac9f66aac8643416883b3341c344b116a082853c4af04",
+    "note": "Six diagnostic audits superseded by synchronous catalogue rendering; excluded from final medians.",
+    "members": [],
+    "omittedTraceFiles": [
+      "intermediate-order-audits/order-desktop-1-0.trace.json",
+      "intermediate-order-audits/order-desktop-2-0.trace.json",
+      "intermediate-order-audits/order-desktop-3-0.trace.json",
+      "intermediate-order-audits/order-mobile-1-0.trace.json",
+      "intermediate-order-audits/order-mobile-2-0.trace.json",
+      "intermediate-order-audits/order-mobile-3-0.trace.json"
+    ],
+    "completeRawArchiveLocal": "/private/tmp/hatasan-performance-full-evidence/intermediate-order-full.tar.gz"
+  }
+]

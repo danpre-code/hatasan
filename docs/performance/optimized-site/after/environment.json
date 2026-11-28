@@ -1,0 +1,18 @@
+{
+  "capturedAt": "2026-11-25T09:28:27.620Z",
+  "node": "v26.7.0",
+  "platform": "darwin",
+  "release": "25.6.0",
+  "arch": "arm64",
+  "cpu": "Apple M1",
+  "logicalCpus": 8,
+  "memoryBytes": 8589934592,
+  "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "chromeVersion": "Google Chrome 158.0.8127.37",
+  "lighthouseVersion": "13.6.0",
+  "location": "Client timezone Europe/Rome; physical test/egress location NOT verified; no geolocation lookup",
+  "network": "Local host network; access medium, VPN and egress unverified. Lighthouse simulated profiles in each JSON.",
+  "concurrency": 1,
+  "cache": "Fresh Chrome profile each run, Lighthouse storage reset and browser cache cleared; OS DNS and server/CDN cache uncontrolled.",
+  "interaction": "Navigation only; no scrolling, clicking, consent choice or submitting forms."
+}

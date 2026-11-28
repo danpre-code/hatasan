@@ -3,17 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
     <title>Eventi | Hata San Bologna</title>
     <link rel="alternate" hreflang="it" href="eventi.html">
     <link rel="alternate" hreflang="en" href="en/eventi.html">
     <link rel="alternate" hreflang="x-default" href="eventi.html">
     <meta name="description" content="Gli eventi di Hata-san a Bologna: degustazioni Robatayaki, sake pairing e incontri intorno alla cucina giapponese.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/booking-launcher.css">
     <link rel="stylesheet" href="navigation.css">
     <link rel="stylesheet" href="fire-background.css">
     <link rel="stylesheet" href="eventi.css">
     <script src="navigation.js" defer></script>
+    <script src="booking.js" defer></script>
     <style>
         :root { --bg-dark: #000000; --text-light: #f5f5f5; --accent-gold: #c5a059; }
         body {
@@ -40,6 +45,8 @@
             .btn-outline, .btn-outline::before { transition: none; }
         }
     </style>
+    <!-- Preserve the cascade order of the former runtime-generated utilities. -->
+    <link rel="stylesheet" href="assets/tailwind.css">
 </head>
 <body id="inizio">
 
@@ -73,7 +80,7 @@
         </div>
         
         <a href="index.html" aria-label="Hata San — homepage" class="w-1/3 flex justify-center">
-            <img src="img/hatasan-logo-orizzontale.svg" onerror="this.src='https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/Livello_1.svg'" alt="Hata San" class="h-8 md:h-10 w-auto filter drop-shadow-md">
+            <img width="278" height="89" src="img/hatasan-logo-orizzontale.svg" alt="Hata San" class="h-8 md:h-10 w-auto filter drop-shadow-md">
         </a>
         
         <div class="nav-actions w-1/3 flex justify-end gap-3 md:gap-6 items-center">
@@ -82,7 +89,7 @@
                 <a href="en/eventi.html" lang="en" hreflang="en" data-language-link aria-label="Read in English">EN</a>
             </div>
             <a href="ordina.html" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-transparent hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-all py-1">Ordina Ora</a>
-            <a href="#" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
+            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
         </div>
         <div id="mobile-menu" hidden>
             <a href="menu.html">Il nostro menu</a>
@@ -116,7 +123,7 @@
 
                 <article id="sake-robata" class="event-feature">
                     <div class="event-feature-photo">
-                        <img src="img/robata-2.webp" alt="La cottura a fuoco vivo sulla griglia Robata" width="1080" height="720">
+                        <img srcset="assets/img/robata-2-480.webp 480w, assets/img/robata-2-960.webp 960w, assets/img/robata-2-1080.webp 1080w" sizes="(min-width: 1024px) 40vw, (min-width: 768px) 50vw, 100vw" decoding="async" src="assets/img/robata-2-960.webp" alt="La cottura a fuoco vivo sulla griglia Robata" width="1080" height="720">
                         <span class="event-photo-label">Il prossimo evento</span>
                     </div>
                     <div class="event-feature-content">
@@ -134,7 +141,7 @@
 
                 <div class="events-grid">
                     <article id="wagyu-carbone" class="event-card">
-                        <img src="img/carbone_binchotan.jpg" alt="Carbone Binchotan pronto per la cottura alla brace" width="2560" height="1707" loading="lazy">
+                        <img srcset="assets/img/carbone_binchotan-480.webp 480w, assets/img/carbone_binchotan-960.webp 960w, assets/img/carbone_binchotan-1440.webp 1440w" sizes="(min-width: 1024px) 40vw, (min-width: 768px) 50vw, 100vw" decoding="async" src="assets/img/carbone_binchotan-960.webp" alt="Carbone Binchotan pronto per la cottura alla brace" width="2560" height="1707" loading="lazy">
                         <div class="event-card-content">
                             <p class="events-eyebrow"><time datetime="2026-12-12T20:00">12 dicembre 2026 · ore 20:00</time></p>
                             <h3 class="zuma-font">Wagyu &amp; Carbone</h3>
@@ -147,7 +154,7 @@
                         </div>
                     </article>
                     <article id="umami-inverno" class="event-card">
-                        <img src="img/cucina_contemporanea.jpg" alt="La cucina contemporanea di Hata-san" loading="lazy">
+                        <img srcset="assets/img/cucina_contemporanea-480.webp 480w, assets/img/cucina_contemporanea-960.webp 960w, assets/img/cucina_contemporanea-1365.webp 1365w" sizes="(min-width: 1024px) 40vw, (min-width: 768px) 50vw, 100vw" decoding="async" width="1365" height="2048" src="assets/img/cucina_contemporanea-960.webp" alt="La cucina contemporanea di Hata-san" loading="lazy">
                         <div class="event-card-content">
                             <p class="events-eyebrow"><time datetime="2027-01-22T20:00">22 gennaio 2027 · ore 20:00</time></p>
                             <h3 class="zuma-font">Umami d’inverno</h3>
@@ -172,7 +179,7 @@
                 </div>
                 <div class="events-grid">
                     <article id="bluefin-experience" class="event-story">
-                        <img src="img/sushi.jpg" alt="Nigiri di tonno preparati al Sushi Bar" width="2560" height="1707" loading="lazy">
+                        <img srcset="assets/img/sushi-480.webp 480w, assets/img/sushi-960.webp 960w, assets/img/sushi-1440.webp 1440w" sizes="(min-width: 1024px) 40vw, (min-width: 768px) 50vw, 100vw" decoding="async" src="assets/img/sushi-960.webp" alt="Nigiri di tonno preparati al Sushi Bar" width="2560" height="1707" loading="lazy">
                         <p class="events-eyebrow"><time datetime="2026-09-24">24 settembre 2026</time> · Evento concluso</p>
                         <h3 class="zuma-font">Bluefin Experience</h3>
                         <p class="event-story-subtitle">Una serata dedicata al Tonno Rosso</p>
@@ -180,7 +187,7 @@
                         <p class="events-copy">Ad accompagnare il percorso, una selezione di sake scelti per esaltare la progressione dal gusto più netto alla parte più ricca e avvolgente.</p>
                     </article>
                     <article id="omakase-guest" class="event-story">
-                        <img src="img/interno.webp" alt="L’atmosfera raccolta delle sale di Hata-san" loading="lazy">
+                        <img srcset="assets/img/interno-480.webp 480w, assets/img/interno-575.webp 575w" sizes="(min-width: 1024px) 40vw, (min-width: 768px) 50vw, 100vw" decoding="async" width="575" height="776" src="assets/img/interno-480.webp" alt="L’atmosfera raccolta delle sale di Hata-san" loading="lazy">
                         <p class="events-eyebrow"><time datetime="2026-07-16">16 luglio 2026</time> · Evento concluso</p>
                         <h3 class="zuma-font">Hata-san × Omakase Guest</h3>
                         <p class="event-story-subtitle">Il mare senza regole</p>

@@ -1,0 +1,1770 @@
+{
+  "rows": [
+    {
+      "phase": "baseline",
+      "page": "home",
+      "device": "desktop",
+      "run": 1,
+      "score": 76,
+      "fcp": 598.41,
+      "lcp": 4050.4434999999994,
+      "tbt": 66.5,
+      "cls": 0.08099160754642318,
+      "speedIndex": 1271.9358409994884,
+      "transfer": 7945700,
+      "requests": 34,
+      "js": 1396306,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "home",
+      "device": "desktop",
+      "run": 2,
+      "score": 76,
+      "fcp": 664.0823,
+      "lcp": 4218.623299999999,
+      "tbt": 85.6869999999999,
+      "cls": 0.04271186585669737,
+      "speedIndex": 1477.7106001352604,
+      "transfer": 7945738,
+      "requests": 34,
+      "js": 1396326,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "home",
+      "device": "desktop",
+      "run": 3,
+      "score": 77,
+      "fcp": 618.9059000000001,
+      "lcp": 4056.7043999999996,
+      "tbt": 71.5,
+      "cls": 0.04128307004646186,
+      "speedIndex": 1326.1703026603846,
+      "transfer": 7945736,
+      "requests": 34,
+      "js": 1396300,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "home",
+      "device": "mobile",
+      "run": 1,
+      "score": 40,
+      "fcp": 2333.2065000000002,
+      "lcp": 24800.307250000005,
+      "tbt": 3225.446,
+      "cls": 0.04318789332722204,
+      "speedIndex": 4370.317330076736,
+      "transfer": 7943495,
+      "requests": 29,
+      "js": 1397475,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "home",
+      "device": "mobile",
+      "run": 2,
+      "score": 61,
+      "fcp": 2297.4919999999997,
+      "lcp": 25466.1385,
+      "tbt": 447,
+      "cls": 0.006178131402845587,
+      "speedIndex": 2752.8307879719023,
+      "transfer": 7942226,
+      "requests": 29,
+      "js": 1396104,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "home",
+      "device": "mobile",
+      "run": 3,
+      "score": 67,
+      "fcp": 2290.0841,
+      "lcp": 17633.492850000006,
+      "tbt": 275.5,
+      "cls": 0.003911715610258028,
+      "speedIndex": 2290.0841,
+      "transfer": 7942349,
+      "requests": 29,
+      "js": 1396305,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "menu",
+      "device": "desktop",
+      "run": 1,
+      "score": 96,
+      "fcp": 599.8966,
+      "lcp": 1124.8804,
+      "tbt": 86,
+      "cls": 0.051042263111795536,
+      "speedIndex": 1164.4874253753753,
+      "transfer": 1950001,
+      "requests": 25,
+      "js": 1391340,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "menu",
+      "device": "desktop",
+      "run": 2,
+      "score": 98,
+      "fcp": 610.01025,
+      "lcp": 1043.4285,
+      "tbt": 46.5,
+      "cls": 0.027939950118896974,
+      "speedIndex": 914.470365284349,
+      "transfer": 1950012,
+      "requests": 25,
+      "js": 1391340,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "menu",
+      "device": "desktop",
+      "run": 3,
+      "score": 97,
+      "fcp": 600.6076999999999,
+      "lcp": 1127.5247999999997,
+      "tbt": 48,
+      "cls": 0.03817437144733813,
+      "speedIndex": 1118.6030656544463,
+      "transfer": 1950007,
+      "requests": 25,
+      "js": 1391342,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "menu",
+      "device": "mobile",
+      "run": 1,
+      "score": 72,
+      "fcp": 2184.76665,
+      "lcp": 2184.76665,
+      "tbt": 1065.6989999999996,
+      "cls": 0.028713881813016904,
+      "speedIndex": 4258.152139821226,
+      "transfer": 1946619,
+      "requests": 20,
+      "js": 1391349,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "menu",
+      "device": "mobile",
+      "run": 2,
+      "score": 79,
+      "fcp": 2340.3985000000002,
+      "lcp": 2340.3985000000002,
+      "tbt": 626,
+      "cls": 0.007775284652070041,
+      "speedIndex": 2772.1659332852423,
+      "transfer": 1946623,
+      "requests": 20,
+      "js": 1391356,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "menu",
+      "device": "mobile",
+      "run": 3,
+      "score": 86,
+      "fcp": 2293.5763500000003,
+      "lcp": 2293.5763500000003,
+      "tbt": 393,
+      "cls": 0.005417615178501039,
+      "speedIndex": 2293.5763500000003,
+      "transfer": 1946581,
+      "requests": 20,
+      "js": 1391317,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "order",
+      "device": "desktop",
+      "run": 1,
+      "score": 61,
+      "fcp": 642.3846999999998,
+      "lcp": 2096.6942,
+      "tbt": 172.5,
+      "cls": 0.7110906453025129,
+      "speedIndex": 1349.03315116022,
+      "transfer": 1559511,
+      "requests": 25,
+      "js": 1391323,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/ordina.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "order",
+      "device": "desktop",
+      "run": 2,
+      "score": 76,
+      "fcp": 639.153,
+      "lcp": 888.1742999999999,
+      "tbt": 79.50000000000011,
+      "cls": 0.6797084776945977,
+      "speedIndex": 767.6902631885703,
+      "transfer": 1559771,
+      "requests": 25,
+      "js": 1391303,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/ordina.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "order",
+      "device": "desktop",
+      "run": 3,
+      "score": 76,
+      "fcp": 632.1114,
+      "lcp": 632.1114,
+      "tbt": 81.5,
+      "cls": 0.6816796103303855,
+      "speedIndex": 1033.8119959794378,
+      "transfer": 1559546,
+      "requests": 25,
+      "js": 1391360,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/ordina.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "order",
+      "device": "mobile",
+      "run": 1,
+      "score": 35,
+      "fcp": 2444.9368999999997,
+      "lcp": 10632.266399999997,
+      "tbt": 943.3625000000002,
+      "cls": 0.2823378829524944,
+      "speedIndex": 3830.928328642662,
+      "transfer": 1556108,
+      "requests": 20,
+      "js": 1391309,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/ordina.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "order",
+      "device": "mobile",
+      "run": 2,
+      "score": 56.99999999999999,
+      "fcp": 2387.9627,
+      "lcp": 3411.8962,
+      "tbt": 502,
+      "cls": 0.4170369808489764,
+      "speedIndex": 2387.9627,
+      "transfer": 1556122,
+      "requests": 20,
+      "js": 1391325,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/ordina.html"
+    },
+    {
+      "phase": "baseline",
+      "page": "order",
+      "device": "mobile",
+      "run": 3,
+      "score": 38,
+      "fcp": 2305.9004,
+      "lcp": 10478.417899999997,
+      "tbt": 550.6269999999995,
+      "cls": 0.424741378137687,
+      "speedIndex": 2851.0670532577733,
+      "transfer": 1556177,
+      "requests": 20,
+      "js": 1391375,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/ordina.html"
+    },
+    {
+      "phase": "after",
+      "page": "home",
+      "device": "desktop",
+      "run": 1,
+      "score": 100,
+      "fcp": 246.3012,
+      "lcp": 429.4518,
+      "tbt": 1,
+      "cls": 0.013829465020576132,
+      "speedIndex": 525.2398065223433,
+      "transfer": 1845826,
+      "requests": 23,
+      "js": 9509,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "phase": "after",
+      "page": "home",
+      "device": "desktop",
+      "run": 2,
+      "score": 100,
+      "fcp": 251.78339999999997,
+      "lcp": 437.6751,
+      "tbt": 19,
+      "cls": 0.027564808247964277,
+      "speedIndex": 581.9750647161703,
+      "transfer": 1845826,
+      "requests": 23,
+      "js": 9509,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "phase": "after",
+      "page": "home",
+      "device": "desktop",
+      "run": 3,
+      "score": 100,
+      "fcp": 248.32369999999997,
+      "lcp": 432.48555,
+      "tbt": 0,
+      "cls": 0.013433497942386831,
+      "speedIndex": 424.55558508207116,
+      "transfer": 2173505,
+      "requests": 23,
+      "js": 9509,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "phase": "after",
+      "page": "home",
+      "device": "mobile",
+      "run": 1,
+      "score": 97,
+      "fcp": 1062.0125,
+      "lcp": 1818.0187499999997,
+      "tbt": 192,
+      "cls": 0,
+      "speedIndex": 1491.9910437013239,
+      "transfer": 553791,
+      "requests": 17,
+      "js": 9509,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "phase": "after",
+      "page": "home",
+      "device": "mobile",
+      "run": 2,
+      "score": 99,
+      "fcp": 1118.46085,
+      "lcp": 1810.46085,
+      "tbt": 116,
+      "cls": 0.01002155237132399,
+      "speedIndex": 1344.8583014040394,
+      "transfer": 553791,
+      "requests": 17,
+      "js": 9509,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "phase": "after",
+      "page": "home",
+      "device": "mobile",
+      "run": 3,
+      "score": 99,
+      "fcp": 1151.0544,
+      "lcp": 1808.0544,
+      "tbt": 111,
+      "cls": 0,
+      "speedIndex": 1283.6500038282593,
+      "transfer": 553791,
+      "requests": 17,
+      "js": 9509,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "phase": "after",
+      "page": "menu",
+      "device": "desktop",
+      "run": 1,
+      "score": 100,
+      "fcp": 247.2507,
+      "lcp": 450.87604999999996,
+      "tbt": 0,
+      "cls": 0.011024115226337448,
+      "speedIndex": 292.93890499615463,
+      "transfer": 139610,
+      "requests": 13,
+      "js": 3170,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "phase": "after",
+      "page": "menu",
+      "device": "desktop",
+      "run": 2,
+      "score": 100,
+      "fcp": 249.06759999999997,
+      "lcp": 453.60139999999996,
+      "tbt": 0,
+      "cls": 0.011024115226337448,
+      "speedIndex": 283.598249168346,
+      "transfer": 139610,
+      "requests": 13,
+      "js": 3170,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "phase": "after",
+      "page": "menu",
+      "device": "desktop",
+      "run": 3,
+      "score": 100,
+      "fcp": 251.0419,
+      "lcp": 456.56285,
+      "tbt": 0,
+      "cls": 0.01061415637860082,
+      "speedIndex": 259.229156669621,
+      "transfer": 139610,
+      "requests": 13,
+      "js": 3170,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "phase": "after",
+      "page": "menu",
+      "device": "mobile",
+      "run": 1,
+      "score": 100,
+      "fcp": 1061.5502,
+      "lcp": 1061.5502,
+      "tbt": 4,
+      "cls": 0,
+      "speedIndex": 1061.5502,
+      "transfer": 139610,
+      "requests": 13,
+      "js": 3170,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "phase": "after",
+      "page": "menu",
+      "device": "mobile",
+      "run": 2,
+      "score": 100,
+      "fcp": 1061.1004,
+      "lcp": 1061.1004,
+      "tbt": 0,
+      "cls": 0,
+      "speedIndex": 1061.1004,
+      "transfer": 139610,
+      "requests": 13,
+      "js": 3170,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "phase": "after",
+      "page": "menu",
+      "device": "mobile",
+      "run": 3,
+      "score": 100,
+      "fcp": 1063.8242,
+      "lcp": 1063.8242,
+      "tbt": 0,
+      "cls": 0,
+      "speedIndex": 1063.8242,
+      "transfer": 139610,
+      "requests": 13,
+      "js": 3170,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "phase": "after",
+      "page": "order",
+      "device": "desktop",
+      "run": 1,
+      "score": 100,
+      "fcp": 289.72860000000003,
+      "lcp": 289.72860000000003,
+      "tbt": 0,
+      "cls": 0.01061415637860082,
+      "speedIndex": 308.91598581377286,
+      "transfer": 103481,
+      "requests": 12,
+      "js": 3170,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/ordina.html"
+    },
+    {
+      "phase": "after",
+      "page": "order",
+      "device": "desktop",
+      "run": 2,
+      "score": 100,
+      "fcp": 287.082,
+      "lcp": 287.082,
+      "tbt": 0,
+      "cls": 0.011024115226337448,
+      "speedIndex": 335.4649745377328,
+      "transfer": 103481,
+      "requests": 12,
+      "js": 3170,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/ordina.html"
+    },
+    {
+      "phase": "after",
+      "page": "order",
+      "device": "desktop",
+      "run": 3,
+      "score": 100,
+      "fcp": 285.8906,
+      "lcp": 285.8906,
+      "tbt": 0,
+      "cls": 0.011024115226337448,
+      "speedIndex": 344.3615144269353,
+      "transfer": 103481,
+      "requests": 12,
+      "js": 3170,
+      "warnings": [],
+      "settings": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screen": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/ordina.html"
+    },
+    {
+      "phase": "after",
+      "page": "order",
+      "device": "mobile",
+      "run": 1,
+      "score": 100,
+      "fcp": 1228.4815,
+      "lcp": 1228.4815,
+      "tbt": 48,
+      "cls": 0,
+      "speedIndex": 1228.4815,
+      "transfer": 103481,
+      "requests": 12,
+      "js": 3170,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/ordina.html"
+    },
+    {
+      "phase": "after",
+      "page": "order",
+      "device": "mobile",
+      "run": 2,
+      "score": 100,
+      "fcp": 1208.8186,
+      "lcp": 1208.8186,
+      "tbt": 0,
+      "cls": 0,
+      "speedIndex": 1208.8186,
+      "transfer": 103481,
+      "requests": 12,
+      "js": 3170,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/ordina.html"
+    },
+    {
+      "phase": "after",
+      "page": "order",
+      "device": "mobile",
+      "run": 3,
+      "score": 98,
+      "fcp": 1210.5542,
+      "lcp": 1210.5542,
+      "tbt": 177.36145,
+      "cls": 0,
+      "speedIndex": 1210.5542,
+      "transfer": 171882,
+      "requests": 13,
+      "js": 3170,
+      "warnings": [],
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "finalUrl": "http://127.0.0.1:4173/ordina.html"
+    }
+  ],
+  "groups": [
+    {
+      "phase": "baseline",
+      "page": "home",
+      "device": "mobile",
+      "runs": 3,
+      "score": {
+        "median": 61,
+        "min": 40,
+        "max": 67
+      },
+      "fcp": {
+        "median": 2297.4919999999997,
+        "min": 2290.0841,
+        "max": 2333.2065000000002
+      },
+      "lcp": {
+        "median": 24800.307250000005,
+        "min": 17633.492850000006,
+        "max": 25466.1385
+      },
+      "tbt": {
+        "median": 447,
+        "min": 275.5,
+        "max": 3225.446
+      },
+      "cls": {
+        "median": 0.006178131402845587,
+        "min": 0.003911715610258028,
+        "max": 0.04318789332722204
+      },
+      "speedIndex": {
+        "median": 2752.8307879719023,
+        "min": 2290.0841,
+        "max": 4370.317330076736
+      },
+      "transfer": {
+        "median": 7942349,
+        "min": 7942226,
+        "max": 7943495
+      },
+      "requests": {
+        "median": 29,
+        "min": 29,
+        "max": 29
+      },
+      "js": {
+        "median": 1396305,
+        "min": 1396104,
+        "max": 1397475
+      }
+    },
+    {
+      "phase": "baseline",
+      "page": "home",
+      "device": "desktop",
+      "runs": 3,
+      "score": {
+        "median": 76,
+        "min": 76,
+        "max": 77
+      },
+      "fcp": {
+        "median": 618.9059000000001,
+        "min": 598.41,
+        "max": 664.0823
+      },
+      "lcp": {
+        "median": 4056.7043999999996,
+        "min": 4050.4434999999994,
+        "max": 4218.623299999999
+      },
+      "tbt": {
+        "median": 71.5,
+        "min": 66.5,
+        "max": 85.6869999999999
+      },
+      "cls": {
+        "median": 0.04271186585669737,
+        "min": 0.04128307004646186,
+        "max": 0.08099160754642318
+      },
+      "speedIndex": {
+        "median": 1326.1703026603846,
+        "min": 1271.9358409994884,
+        "max": 1477.7106001352604
+      },
+      "transfer": {
+        "median": 7945736,
+        "min": 7945700,
+        "max": 7945738
+      },
+      "requests": {
+        "median": 34,
+        "min": 34,
+        "max": 34
+      },
+      "js": {
+        "median": 1396306,
+        "min": 1396300,
+        "max": 1396326
+      }
+    },
+    {
+      "phase": "baseline",
+      "page": "menu",
+      "device": "mobile",
+      "runs": 3,
+      "score": {
+        "median": 79,
+        "min": 72,
+        "max": 86
+      },
+      "fcp": {
+        "median": 2293.5763500000003,
+        "min": 2184.76665,
+        "max": 2340.3985000000002
+      },
+      "lcp": {
+        "median": 2293.5763500000003,
+        "min": 2184.76665,
+        "max": 2340.3985000000002
+      },
+      "tbt": {
+        "median": 626,
+        "min": 393,
+        "max": 1065.6989999999996
+      },
+      "cls": {
+        "median": 0.007775284652070041,
+        "min": 0.005417615178501039,
+        "max": 0.028713881813016904
+      },
+      "speedIndex": {
+        "median": 2772.1659332852423,
+        "min": 2293.5763500000003,
+        "max": 4258.152139821226
+      },
+      "transfer": {
+        "median": 1946619,
+        "min": 1946581,
+        "max": 1946623
+      },
+      "requests": {
+        "median": 20,
+        "min": 20,
+        "max": 20
+      },
+      "js": {
+        "median": 1391349,
+        "min": 1391317,
+        "max": 1391356
+      }
+    },
+    {
+      "phase": "baseline",
+      "page": "menu",
+      "device": "desktop",
+      "runs": 3,
+      "score": {
+        "median": 97,
+        "min": 96,
+        "max": 98
+      },
+      "fcp": {
+        "median": 600.6076999999999,
+        "min": 599.8966,
+        "max": 610.01025
+      },
+      "lcp": {
+        "median": 1124.8804,
+        "min": 1043.4285,
+        "max": 1127.5247999999997
+      },
+      "tbt": {
+        "median": 48,
+        "min": 46.5,
+        "max": 86
+      },
+      "cls": {
+        "median": 0.03817437144733813,
+        "min": 0.027939950118896974,
+        "max": 0.051042263111795536
+      },
+      "speedIndex": {
+        "median": 1118.6030656544463,
+        "min": 914.470365284349,
+        "max": 1164.4874253753753
+      },
+      "transfer": {
+        "median": 1950007,
+        "min": 1950001,
+        "max": 1950012
+      },
+      "requests": {
+        "median": 25,
+        "min": 25,
+        "max": 25
+      },
+      "js": {
+        "median": 1391340,
+        "min": 1391340,
+        "max": 1391342
+      }
+    },
+    {
+      "phase": "baseline",
+      "page": "order",
+      "device": "mobile",
+      "runs": 3,
+      "score": {
+        "median": 38,
+        "min": 35,
+        "max": 56.99999999999999
+      },
+      "fcp": {
+        "median": 2387.9627,
+        "min": 2305.9004,
+        "max": 2444.9368999999997
+      },
+      "lcp": {
+        "median": 10478.417899999997,
+        "min": 3411.8962,
+        "max": 10632.266399999997
+      },
+      "tbt": {
+        "median": 550.6269999999995,
+        "min": 502,
+        "max": 943.3625000000002
+      },
+      "cls": {
+        "median": 0.4170369808489764,
+        "min": 0.2823378829524944,
+        "max": 0.424741378137687
+      },
+      "speedIndex": {
+        "median": 2851.0670532577733,
+        "min": 2387.9627,
+        "max": 3830.928328642662
+      },
+      "transfer": {
+        "median": 1556122,
+        "min": 1556108,
+        "max": 1556177
+      },
+      "requests": {
+        "median": 20,
+        "min": 20,
+        "max": 20
+      },
+      "js": {
+        "median": 1391325,
+        "min": 1391309,
+        "max": 1391375
+      }
+    },
+    {
+      "phase": "baseline",
+      "page": "order",
+      "device": "desktop",
+      "runs": 3,
+      "score": {
+        "median": 76,
+        "min": 61,
+        "max": 76
+      },
+      "fcp": {
+        "median": 639.153,
+        "min": 632.1114,
+        "max": 642.3846999999998
+      },
+      "lcp": {
+        "median": 888.1742999999999,
+        "min": 632.1114,
+        "max": 2096.6942
+      },
+      "tbt": {
+        "median": 81.5,
+        "min": 79.50000000000011,
+        "max": 172.5
+      },
+      "cls": {
+        "median": 0.6816796103303855,
+        "min": 0.6797084776945977,
+        "max": 0.7110906453025129
+      },
+      "speedIndex": {
+        "median": 1033.8119959794378,
+        "min": 767.6902631885703,
+        "max": 1349.03315116022
+      },
+      "transfer": {
+        "median": 1559546,
+        "min": 1559511,
+        "max": 1559771
+      },
+      "requests": {
+        "median": 25,
+        "min": 25,
+        "max": 25
+      },
+      "js": {
+        "median": 1391323,
+        "min": 1391303,
+        "max": 1391360
+      }
+    },
+    {
+      "phase": "after",
+      "page": "home",
+      "device": "mobile",
+      "runs": 3,
+      "score": {
+        "median": 99,
+        "min": 97,
+        "max": 99
+      },
+      "fcp": {
+        "median": 1118.46085,
+        "min": 1062.0125,
+        "max": 1151.0544
+      },
+      "lcp": {
+        "median": 1810.46085,
+        "min": 1808.0544,
+        "max": 1818.0187499999997
+      },
+      "tbt": {
+        "median": 116,
+        "min": 111,
+        "max": 192
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0.01002155237132399
+      },
+      "speedIndex": {
+        "median": 1344.8583014040394,
+        "min": 1283.6500038282593,
+        "max": 1491.9910437013239
+      },
+      "transfer": {
+        "median": 553791,
+        "min": 553791,
+        "max": 553791
+      },
+      "requests": {
+        "median": 17,
+        "min": 17,
+        "max": 17
+      },
+      "js": {
+        "median": 9509,
+        "min": 9509,
+        "max": 9509
+      }
+    },
+    {
+      "phase": "after",
+      "page": "home",
+      "device": "desktop",
+      "runs": 3,
+      "score": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp": {
+        "median": 248.32369999999997,
+        "min": 246.3012,
+        "max": 251.78339999999997
+      },
+      "lcp": {
+        "median": 432.48555,
+        "min": 429.4518,
+        "max": 437.6751
+      },
+      "tbt": {
+        "median": 1,
+        "min": 0,
+        "max": 19
+      },
+      "cls": {
+        "median": 0.013829465020576132,
+        "min": 0.013433497942386831,
+        "max": 0.027564808247964277
+      },
+      "speedIndex": {
+        "median": 525.2398065223433,
+        "min": 424.55558508207116,
+        "max": 581.9750647161703
+      },
+      "transfer": {
+        "median": 1845826,
+        "min": 1845826,
+        "max": 2173505
+      },
+      "requests": {
+        "median": 23,
+        "min": 23,
+        "max": 23
+      },
+      "js": {
+        "median": 9509,
+        "min": 9509,
+        "max": 9509
+      }
+    },
+    {
+      "phase": "after",
+      "page": "menu",
+      "device": "mobile",
+      "runs": 3,
+      "score": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp": {
+        "median": 1061.5502,
+        "min": 1061.1004,
+        "max": 1063.8242
+      },
+      "lcp": {
+        "median": 1061.5502,
+        "min": 1061.1004,
+        "max": 1063.8242
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 4
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 1061.5502,
+        "min": 1061.1004,
+        "max": 1063.8242
+      },
+      "transfer": {
+        "median": 139610,
+        "min": 139610,
+        "max": 139610
+      },
+      "requests": {
+        "median": 13,
+        "min": 13,
+        "max": 13
+      },
+      "js": {
+        "median": 3170,
+        "min": 3170,
+        "max": 3170
+      }
+    },
+    {
+      "phase": "after",
+      "page": "menu",
+      "device": "desktop",
+      "runs": 3,
+      "score": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp": {
+        "median": 249.06759999999997,
+        "min": 247.2507,
+        "max": 251.0419
+      },
+      "lcp": {
+        "median": 453.60139999999996,
+        "min": 450.87604999999996,
+        "max": 456.56285
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "median": 0.011024115226337448,
+        "min": 0.01061415637860082,
+        "max": 0.011024115226337448
+      },
+      "speedIndex": {
+        "median": 283.598249168346,
+        "min": 259.229156669621,
+        "max": 292.93890499615463
+      },
+      "transfer": {
+        "median": 139610,
+        "min": 139610,
+        "max": 139610
+      },
+      "requests": {
+        "median": 13,
+        "min": 13,
+        "max": 13
+      },
+      "js": {
+        "median": 3170,
+        "min": 3170,
+        "max": 3170
+      }
+    },
+    {
+      "phase": "after",
+      "page": "order",
+      "device": "mobile",
+      "runs": 3,
+      "score": {
+        "median": 100,
+        "min": 98,
+        "max": 100
+      },
+      "fcp": {
+        "median": 1210.5542,
+        "min": 1208.8186,
+        "max": 1228.4815
+      },
+      "lcp": {
+        "median": 1210.5542,
+        "min": 1208.8186,
+        "max": 1228.4815
+      },
+      "tbt": {
+        "median": 48,
+        "min": 0,
+        "max": 177.36145
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 1210.5542,
+        "min": 1208.8186,
+        "max": 1228.4815
+      },
+      "transfer": {
+        "median": 103481,
+        "min": 103481,
+        "max": 171882
+      },
+      "requests": {
+        "median": 12,
+        "min": 12,
+        "max": 13
+      },
+      "js": {
+        "median": 3170,
+        "min": 3170,
+        "max": 3170
+      }
+    },
+    {
+      "phase": "after",
+      "page": "order",
+      "device": "desktop",
+      "runs": 3,
+      "score": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp": {
+        "median": 287.082,
+        "min": 285.8906,
+        "max": 289.72860000000003
+      },
+      "lcp": {
+        "median": 287.082,
+        "min": 285.8906,
+        "max": 289.72860000000003
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "median": 0.011024115226337448,
+        "min": 0.01061415637860082,
+        "max": 0.011024115226337448
+      },
+      "speedIndex": {
+        "median": 335.4649745377328,
+        "min": 308.91598581377286,
+        "max": 344.3615144269353
+      },
+      "transfer": {
+        "median": 103481,
+        "min": 103481,
+        "max": 103481
+      },
+      "requests": {
+        "median": 12,
+        "min": 12,
+        "max": 12
+      },
+      "js": {
+        "median": 3170,
+        "min": 3170,
+        "max": 3170
+      }
+    }
+  ]
+}

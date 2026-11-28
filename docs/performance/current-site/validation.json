@@ -1,0 +1,148 @@
+{
+  "checked_at_utc": "2026-11-24T23:18:38.730877+00:00",
+  "errors": [],
+  "attempts": 31,
+  "valid_runs": 28,
+  "groups": [
+    {
+      "page": "root",
+      "device": "mobile",
+      "attempts": 4,
+      "valid": 2,
+      "comparison_eligible": false
+    },
+    {
+      "page": "root",
+      "device": "desktop",
+      "attempts": 3,
+      "valid": 2,
+      "comparison_eligible": false
+    },
+    {
+      "page": "home",
+      "device": "mobile",
+      "attempts": 3,
+      "valid": 3,
+      "comparison_eligible": true
+    },
+    {
+      "page": "home",
+      "device": "desktop",
+      "attempts": 3,
+      "valid": 3,
+      "comparison_eligible": true
+    },
+    {
+      "page": "menu",
+      "device": "mobile",
+      "attempts": 3,
+      "valid": 3,
+      "comparison_eligible": true
+    },
+    {
+      "page": "menu",
+      "device": "desktop",
+      "attempts": 3,
+      "valid": 3,
+      "comparison_eligible": true
+    },
+    {
+      "page": "contatti",
+      "device": "mobile",
+      "attempts": 3,
+      "valid": 3,
+      "comparison_eligible": true
+    },
+    {
+      "page": "contatti",
+      "device": "desktop",
+      "attempts": 3,
+      "valid": 3,
+      "comparison_eligible": true
+    },
+    {
+      "page": "take-away",
+      "device": "mobile",
+      "attempts": 3,
+      "valid": 3,
+      "comparison_eligible": true
+    },
+    {
+      "page": "take-away",
+      "device": "desktop",
+      "attempts": 3,
+      "valid": 3,
+      "comparison_eligible": true
+    }
+  ],
+  "invalid_runs": [
+    {
+      "run": "root-desktop-3",
+      "runtime_error": "null",
+      "audit_errors": {
+        "first-contentful-paint": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "largest-contentful-paint": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "speed-index": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "total-blocking-time": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "max-potential-fid": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "interactive": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "redirects": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "long-tasks": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "unminified-css": "Il gatherer Stylesheets richiesto ha riscontrato un errore: Failed to execute 'getComputedStyle' on 'Window': parameter 1 is not of type 'Element'.",
+        "unminified-javascript": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "unused-css-rules": "Il gatherer Stylesheets richiesto ha riscontrato un errore: Failed to execute 'getComputedStyle' on 'Window': parameter 1 is not of type 'Element'.",
+        "unused-javascript": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "lcp-breakdown-insight": "no navigation metrics",
+        "lcp-discovery-insight": "no navigation metrics"
+      }
+    },
+    {
+      "run": "root-mobile-2",
+      "runtime_error": "null",
+      "audit_errors": {
+        "first-contentful-paint": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "largest-contentful-paint": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "speed-index": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "total-blocking-time": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "max-potential-fid": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "interactive": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "redirects": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "long-tasks": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "unminified-css": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "unminified-javascript": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "unused-css-rules": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "unused-javascript": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "lcp-breakdown-insight": "no navigation metrics",
+        "lcp-discovery-insight": "no navigation metrics"
+      }
+    },
+    {
+      "run": "root-mobile-3",
+      "runtime_error": "null",
+      "audit_errors": {
+        "first-contentful-paint": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "largest-contentful-paint": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "speed-index": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "total-blocking-time": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "max-potential-fid": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "interactive": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "redirects": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "long-tasks": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "unminified-css": "Il gatherer Stylesheets richiesto ha riscontrato un errore: Failed to execute 'getComputedStyle' on 'Window': parameter 1 is not of type 'Element'.",
+        "unminified-javascript": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "unused-css-rules": "Il gatherer Stylesheets richiesto ha riscontrato un errore: Failed to execute 'getComputedStyle' on 'Window': parameter 1 is not of type 'Element'.",
+        "unused-javascript": "La pagina non ha visualizzato alcun contenuto. Assicurati che la finestra del browser rimanga in primo piano durante il caricamento e riprova. (NO_FCP)",
+        "lcp-breakdown-insight": "no navigation metrics",
+        "lcp-discovery-insight": "no navigation metrics"
+      }
+    }
+  ],
+  "configuration_variants_per_profile": {
+    "desktop": 1,
+    "mobile": 1
+  },
+  "benchmark_index_min": 2480,
+  "benchmark_index_max": 2990.5,
+  "http_request_records": 3403,
+  "all_new_site_cells_empty": true
+}

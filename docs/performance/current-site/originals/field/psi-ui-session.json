@@ -1,0 +1,108 @@
+{
+  "startedAt": "2026-11-24T23:14:54.157Z",
+  "requestedUrl": "https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fwww.hatasanrestaurant.it%2F&form_factor=mobile",
+  "finalUrl": "https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fwww.hatasanrestaurant.it%2F&form_factor=mobile",
+  "endedAt": "2026-11-24T23:15:54.746Z",
+  "responses": [
+    {
+      "id": 1,
+      "url": "https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fwww.hatasanrestaurant.it%2F&form_factor=mobile",
+      "status": 200
+    },
+    {
+      "id": 2,
+      "url": "https://www.gstatic.com/_/mss/boq-chrome-wdi-lightbrary/_/js/k=boq-chrome-wdi-lightbrary.PagespeedUi.it.UYVRxkg6Rmw.2018.O/am=AAAAAACa/d=1/excm=_b,_tp,analysisview/ed=1/dg=0/wt=2/ujg=1/rs=AJ3lrY7_MlIg8Pp-PfxuJ5UwMWgFuZojzg/dti=1/m=_b,_tp",
+      "status": 200
+    },
+    {
+      "id": 3,
+      "url": "https://www.gstatic.com/pagespeed/insights/ui/logo/favicon_48.png",
+      "status": 200
+    },
+    {
+      "id": 4,
+      "url": "https://pagespeed.web.dev/_/PagespeedUi/manifest.json",
+      "status": 200
+    },
+    {
+      "id": 5,
+      "url": "https://www.gstatic.com/_/mss/boq-chrome-wdi-lightbrary/_/js/k=boq-chrome-wdi-lightbrary.PagespeedUi.it.UYVRxkg6Rmw.2018.O/ck=boq-chrome-wdi-lightbrary.PagespeedUi.EWg0o4iho24.L.B1.O/am=AAAAAACa/d=1/exm=A7fCU,BBI74,BVgquf,EFQ78c,GkRiKb,IZT63,JNoxi,KUM7Z,L1AAkb,LEikZe,MdUzUe,MpJwZc,NwH0H,O1Gjze,OTA3Ae,OlKbNb,PrPYRd,QIhFr,RMhBfe,SdcwHb,SpsfSb,UUJqVe,Uas9Hd,Ulmmrd,V3dDOb,XVMNvd,YYmHzb,Z5uLle,ZDZcre,ZwDk9d,_b,_tp,aW3pY,byfTOb,e5qFLc,gychg,hc6Ubd,iHYER,lsjVmc,lwddkf,n73qwf,pjICDe,pw70Gc,sJmisf,w9hDv,ws9Tlc,xQtZb,xUdipf,zbML3c,zr1jrb/excm=_b,_tp,analysisview/ed=1/wt=2/ujg=1/rs=AJ3lrY4zCpMYFEEzT8-kocmlxCv-dDoTZw/ee=EVNhjf:pw70Gc;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:SdcwHb;Me32dd:MEeYgc;NJ1rfe:qTnoBf;NPKaK:SdcwHb;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;Uvc8o:VDovNc;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:QIhFr;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;pXdRYb:MdUzUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;wR5FRb:O1Gjze;xqZiqf:BBI74;yEQyxe:h9EUVb;yxTchf:KUM7Z;zxnPse:GkRiKb/dti=1/m=JIOGxd,soHxf,nKuFpb,UMu52b",
+      "status": 200
+    },
+    {
+      "id": 6,
+      "url": "https://www.gstatic.com/_/mss/boq-chrome-wdi-lightbrary/_/js/k=boq-chrome-wdi-lightbrary.PagespeedUi.it.UYVRxkg6Rmw.2018.O/ck=boq-chrome-wdi-lightbrary.PagespeedUi.EWg0o4iho24.L.B1.O/am=AAAAAACa/d=1/exm=_b,_tp/excm=_b,_tp,analysisview/ed=1/wt=2/ujg=1/rs=AJ3lrY4zCpMYFEEzT8-kocmlxCv-dDoTZw/ee=EVNhjf:pw70Gc;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:SdcwHb;Me32dd:MEeYgc;NJ1rfe:qTnoBf;NPKaK:SdcwHb;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;Uvc8o:VDovNc;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:QIhFr;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;pXdRYb:MdUzUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;wR5FRb:O1Gjze;xqZiqf:BBI74;yEQyxe:h9EUVb;yxTchf:KUM7Z;zxnPse:GkRiKb/dti=1/m=ws9Tlc,OlKbNb,L1AAkb,GkRiKb,e5qFLc,IZT63,YYmHzb,pw70Gc,n73qwf,UUJqVe,KUM7Z,O1Gjze,byfTOb,lsjVmc,xUdipf,ZDZcre,OTA3Ae,ZwDk9d,aW3pY,V3dDOb,iHYER,sJmisf,PrPYRd,MpJwZc,LEikZe,NwH0H,XVMNvd,QIhFr,xQtZb,lwddkf,gychg,w9hDv,RMhBfe,SdcwHb,EFQ78c,Ulmmrd,A7fCU,hc6Ubd,JNoxi,BVgquf,SpsfSb,Z5uLle,BBI74,MdUzUe,zbML3c,zr1jrb,Uas9Hd,pjICDe",
+      "status": 200
+    },
+    {
+      "id": 7,
+      "url": "https://www.gstatic.com/_/mss/boq-chrome-wdi-lightbrary/_/js/k=boq-chrome-wdi-lightbrary.PagespeedUi.it.UYVRxkg6Rmw.2018.O/ck=boq-chrome-wdi-lightbrary.PagespeedUi.EWg0o4iho24.L.B1.O/am=AAAAAACa/d=1/exm=A7fCU,BBI74,BVgquf,EFQ78c,GJQ7jd,GkRiKb,IZT63,JIOGxd,JNoxi,KUM7Z,L1AAkb,LEikZe,MdUzUe,MpJwZc,NwH0H,O1Gjze,OTA3Ae,OlKbNb,PrPYRd,QIhFr,RMhBfe,SdcwHb,SpsfSb,UMu52b,UUJqVe,Uas9Hd,Ulmmrd,V3dDOb,XVMNvd,YYmHzb,Z5uLle,ZDZcre,ZwDk9d,_b,_tp,aW3pY,byfTOb,e5qFLc,gychg,hc6Ubd,iHYER,lsjVmc,lwddkf,n73qwf,nKuFpb,pjICDe,pw70Gc,q0xTif,sJmisf,sOXFj,soHxf,w9hDv,ws9Tlc,xQtZb,xUdipf,zbML3c,zr1jrb/excm=_b,_tp,analysisview/ed=1/wt=2/ujg=1/rs=AJ3lrY4zCpMYFEEzT8-kocmlxCv-dDoTZw/ee=EVNhjf:pw70Gc;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:SdcwHb;Me32dd:MEeYgc;NJ1rfe:qTnoBf;NPKaK:SdcwHb;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;Uvc8o:VDovNc;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:QIhFr;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;pXdRYb:MdUzUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;wR5FRb:O1Gjze;xqZiqf:BBI74;yEQyxe:h9EUVb;yxTchf:KUM7Z;zxnPse:GkRiKb/dti=1/m=P6sQOc",
+      "status": 200
+    },
+    {
+      "id": 8,
+      "url": "https://www.gstatic.com/_/mss/boq-chrome-wdi-lightbrary/_/js/k=boq-chrome-wdi-lightbrary.PagespeedUi.it.UYVRxkg6Rmw.2018.O/ck=boq-chrome-wdi-lightbrary.PagespeedUi.EWg0o4iho24.L.B1.O/am=AAAAAACa/d=1/exm=A7fCU,BBI74,BVgquf,EFQ78c,GkRiKb,IZT63,JIOGxd,JNoxi,KUM7Z,L1AAkb,LEikZe,MdUzUe,MpJwZc,NwH0H,O1Gjze,OTA3Ae,OlKbNb,PrPYRd,QIhFr,RMhBfe,SdcwHb,SpsfSb,UMu52b,UUJqVe,Uas9Hd,Ulmmrd,V3dDOb,XVMNvd,YYmHzb,Z5uLle,ZDZcre,ZwDk9d,_b,_tp,aW3pY,byfTOb,e5qFLc,gychg,hc6Ubd,iHYER,lsjVmc,lwddkf,n73qwf,nKuFpb,pjICDe,pw70Gc,sJmisf,soHxf,w9hDv,ws9Tlc,xQtZb,xUdipf,zbML3c,zr1jrb/excm=_b,_tp,analysisview/ed=1/wt=2/ujg=1/rs=AJ3lrY4zCpMYFEEzT8-kocmlxCv-dDoTZw/ee=EVNhjf:pw70Gc;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:SdcwHb;Me32dd:MEeYgc;NJ1rfe:qTnoBf;NPKaK:SdcwHb;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;Uvc8o:VDovNc;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:QIhFr;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;pXdRYb:MdUzUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;wR5FRb:O1Gjze;xqZiqf:BBI74;yEQyxe:h9EUVb;yxTchf:KUM7Z;zxnPse:GkRiKb/dti=1/m=sOXFj,q0xTif,GJQ7jd",
+      "status": 200
+    },
+    {
+      "id": 9,
+      "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-S8N9N15MT1&gtm=45je6bh1h1v9127017449za208zd9127017449xf1&_p=1795562094419&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=EA&cid=148344004.1795562095&frm=0&ir=1&ngs=1&pscdl=noapi&rcb=5&sr=800x600&uaa=arm&uab=64&uafvl=Chromium%3B158.0.8127.37%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.37&uam=&uamb=0&uap=macOS&uapv=26.6.2&uaw=0&ul=it-it&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034~123785234&sid=1795562094&sct=1&seg=0&dl=https%3A%2F%2Fpagespeed.web.dev%2Fanalysis%3Furl%3Dhttps%253A%252F%252Fwww.hatasanrestaurant.it%252F%26form_factor%3Dmobile&dt=PageSpeed%20Insights&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=426",
+      "status": 204
+    },
+    {
+      "id": 10,
+      "url": "https://www.gstatic.com/pagespeed/insights/ui/logo/favicon_48.png",
+      "status": 200
+    },
+    {
+      "id": 11,
+      "url": "https://www.gstatic.com/_/mss/boq-chrome-wdi-lightbrary/_/js/k=boq-chrome-wdi-lightbrary.PagespeedUi.it.UYVRxkg6Rmw.2018.O/ck=boq-chrome-wdi-lightbrary.PagespeedUi.EWg0o4iho24.L.B1.O/am=AAAAAACa/d=1/exm=A7fCU,BBI74,BVgquf,EFQ78c,GJQ7jd,GkRiKb,IZT63,JIOGxd,JNoxi,KUM7Z,L1AAkb,LEikZe,MdUzUe,MpJwZc,NwH0H,O1Gjze,OTA3Ae,OlKbNb,P6sQOc,PrPYRd,QIhFr,RMhBfe,SdcwHb,SpsfSb,UMu52b,UUJqVe,Uas9Hd,Ulmmrd,V3dDOb,XVMNvd,YYmHzb,Z5uLle,ZDZcre,ZwDk9d,_b,_tp,aW3pY,byfTOb,e5qFLc,gychg,hc6Ubd,iHYER,lsjVmc,lwddkf,n73qwf,nKuFpb,pjICDe,pw70Gc,q0xTif,sJmisf,sOXFj,soHxf,w9hDv,ws9Tlc,xQtZb,xUdipf,zbML3c,zr1jrb/excm=_b,_tp,analysisview/ed=1/wt=2/ujg=1/rs=AJ3lrY4zCpMYFEEzT8-kocmlxCv-dDoTZw/ee=EVNhjf:pw70Gc;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:SdcwHb;Me32dd:MEeYgc;NJ1rfe:qTnoBf;NPKaK:SdcwHb;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;Uvc8o:VDovNc;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:QIhFr;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;pXdRYb:MdUzUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;wR5FRb:O1Gjze;xqZiqf:BBI74;yEQyxe:h9EUVb;yxTchf:KUM7Z;zxnPse:GkRiKb/dti=1/m=Wt6vjf,hhhU8,FCpbqb,WhJNk",
+      "status": 200
+    },
+    {
+      "id": 12,
+      "url": "https://pagespeed.web.dev/_/PagespeedUi/browserinfo?f.sid=6477094906758112847&bl=boq_chrome-lightbrary-ui_20261123.04_p0&hl=it&_reqid=100895&rt=j",
+      "status": 200
+    },
+    {
+      "id": 13,
+      "url": "https://pagespeed.web.dev/_/PagespeedUi/data/batchexecute?rpcids=nqfuif&source-path=%2Fanalysis&f.sid=6477094906758112847&bl=boq_chrome-lightbrary-ui_20261123.04_p0&hl=it&_reqid=895&rt=c",
+      "status": 429
+    },
+    {
+      "id": 14,
+      "url": "https://www.gstatic.com/pagespeed/insights/ui/img/error-graphic.svg",
+      "status": 200
+    },
+    {
+      "id": 15,
+      "url": "https://www.gstatic.com/_/mss/boq-chrome-wdi-lightbrary/_/js/k=boq-chrome-wdi-lightbrary.PagespeedUi.it.UYVRxkg6Rmw.2018.O/ck=boq-chrome-wdi-lightbrary.PagespeedUi.EWg0o4iho24.L.B1.O/am=AAAAAACa/d=1/exm=A7fCU,BBI74,BVgquf,EFQ78c,FCpbqb,GJQ7jd,GkRiKb,IZT63,JIOGxd,JNoxi,KUM7Z,L1AAkb,LEikZe,MdUzUe,MpJwZc,NwH0H,O1Gjze,OTA3Ae,OlKbNb,P6sQOc,PrPYRd,QIhFr,RMhBfe,SdcwHb,SpsfSb,UMu52b,UUJqVe,Uas9Hd,Ulmmrd,V3dDOb,WhJNk,Wt6vjf,XVMNvd,YYmHzb,Z5uLle,ZDZcre,ZwDk9d,_b,_tp,aW3pY,byfTOb,e5qFLc,gychg,hc6Ubd,hhhU8,hpa48d,iHYER,lsjVmc,lwddkf,n73qwf,nKuFpb,pjICDe,pw70Gc,q0xTif,sJmisf,sOXFj,soHxf,w9hDv,ws9Tlc,xQtZb,xUdipf,zbML3c,zr1jrb/excm=_b,_tp,analysisview/ed=1/wt=2/ujg=1/rs=AJ3lrY4zCpMYFEEzT8-kocmlxCv-dDoTZw/ee=EVNhjf:pw70Gc;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:SdcwHb;Me32dd:MEeYgc;NJ1rfe:qTnoBf;NPKaK:SdcwHb;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;Uvc8o:VDovNc;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:QIhFr;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;pXdRYb:MdUzUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;wR5FRb:O1Gjze;xqZiqf:BBI74;yEQyxe:h9EUVb;yxTchf:KUM7Z;zxnPse:GkRiKb/dti=1/m=EF8pe,bTi8wc,eM1C7d",
+      "status": 200
+    },
+    {
+      "id": 16,
+      "url": "https://www.gstatic.com/_/mss/boq-chrome-wdi-lightbrary/_/js/k=boq-chrome-wdi-lightbrary.PagespeedUi.it.UYVRxkg6Rmw.2018.O/ck=boq-chrome-wdi-lightbrary.PagespeedUi.EWg0o4iho24.L.B1.O/am=AAAAAACa/d=1/exm=A7fCU,BBI74,BVgquf,EFQ78c,FCpbqb,GJQ7jd,GkRiKb,IZT63,JIOGxd,JNoxi,KUM7Z,L1AAkb,LEikZe,MdUzUe,MpJwZc,NwH0H,O1Gjze,OTA3Ae,OlKbNb,P6sQOc,PrPYRd,QIhFr,RMhBfe,SdcwHb,SpsfSb,UMu52b,UUJqVe,Uas9Hd,Ulmmrd,V3dDOb,WhJNk,Wt6vjf,XVMNvd,YYmHzb,Z5uLle,ZDZcre,ZwDk9d,_b,_tp,aW3pY,byfTOb,e5qFLc,gychg,hc6Ubd,hhhU8,iHYER,lsjVmc,lwddkf,n73qwf,nKuFpb,pjICDe,pw70Gc,q0xTif,sJmisf,sOXFj,soHxf,w9hDv,ws9Tlc,xQtZb,xUdipf,zbML3c,zr1jrb/excm=_b,_tp,analysisview/ed=1/wt=2/ujg=1/rs=AJ3lrY4zCpMYFEEzT8-kocmlxCv-dDoTZw/ee=EVNhjf:pw70Gc;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:SdcwHb;Me32dd:MEeYgc;NJ1rfe:qTnoBf;NPKaK:SdcwHb;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;Uvc8o:VDovNc;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:QIhFr;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;pXdRYb:MdUzUe;qQEoOc:KUM7Z;qafBPd:yDVVkb;qddgKe:xQtZb;wR5FRb:O1Gjze;xqZiqf:BBI74;yEQyxe:h9EUVb;yxTchf:KUM7Z;zxnPse:GkRiKb/dti=1/m=hpa48d",
+      "status": 200
+    },
+    {
+      "id": 17,
+      "url": "https://pagespeed.web.dev/_/PagespeedUi/reporthttp4xxerror?url=https%3A%2F%2Fpagespeed.web.dev%2F_%2FPagespeedUi%2Fdata%2Fbatchexecute%3Frpcids%3Dnqfuif%26source-path%3D%252Fanalysis%26f.sid%3D6477094906758112847%26bl%3Dboq_chrome-lightbrary-ui_20261123.04_p0%26hl%3Dit%26_reqid%3D895%26rt%3Dc&status=429",
+      "status": 200
+    },
+    {
+      "id": 18,
+      "url": "https://pagespeed.web.dev/_/PagespeedUi/reporthttp4xxerror?url=https%3A%2F%2Fpagespeed.web.dev%2F_%2FPagespeedUi%2Fdata%2Fbatchexecute%3Frpcids%3Dnqfuif%26source-path%3D%252Fanalysis%26f.sid%3D6477094906758112847%26bl%3Dboq_chrome-lightbrary-ui_20261123.04_p0%26hl%3Dit%26_reqid%3D895%26rt%3Dc&status=429",
+      "status": 200
+    },
+    {
+      "id": 19,
+      "url": "https://pagespeed.web.dev/_/PagespeedUi/jserror?script=https%3A%2F%2Fpagespeed.web.dev%2Fanalysis%3Furl%3Dhttps%253A%252F%252Fwww.hatasanrestaurant.it%252F%26form_factor%3Dmobile&error=Tb%60https%3A%2F%2Fpagespeed.web.dev%2F_%2FPagespeedUi%2Fdata%2Fbatchexecute%3Frpcids%3Dnqfuif%26source-path%3D%252Fanalysis%26f.sid%3D6477094906758112847%26bl%3Dboq_chrome-lightbrary-ui_20261123.04_p0%26hl%3Dit%26_reqid%3D895%26rt%3Dc%60429&line=Not%20available",
+      "status": 204
+    },
+    {
+      "id": 20,
+      "url": "https://pagespeed.web.dev/_/PagespeedUi/jserror?script=https%3A%2F%2Fpagespeed.web.dev%2Fanalysis%3Furl%3Dhttps%253A%252F%252Fwww.hatasanrestaurant.it%252F%26form_factor%3Dmobile&error=Tb%60https%3A%2F%2Fpagespeed.web.dev%2F_%2FPagespeedUi%2Fdata%2Fbatchexecute%3Frpcids%3Dnqfuif%26source-path%3D%252Fanalysis%26f.sid%3D6477094906758112847%26bl%3Dboq_chrome-lightbrary-ui_20261123.04_p0%26hl%3Dit%26_reqid%3D895%26rt%3Dc%60429&line=Not%20available",
+      "status": 204
+    }
+  ]
+}

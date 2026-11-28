@@ -1,0 +1,6 @@
+# Mutable filenames must revalidate on every reuse, including HTML and PDFs.
+/*
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Robots-Tag: noindex, nofollow

@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hatasan",
+  "workers_dev": true,
+  "preview_urls": false,
+  "compatibility_date": "2026-11-25",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "none",
+    "not_found_handling": "404-page",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/video/hero.mp4",
+      "/assets/video/hero-mobile.mp4"
+    ]
+  },
+  "main": "workers/video-range.mjs"
+}

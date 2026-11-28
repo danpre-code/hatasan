@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preload" href="assets/video/hero-poster.webp" as="image" fetchpriority="high">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
     <title>Hata San | Japanese Sushi & Robatayaki Bologna</title>
     <link rel="alternate" hreflang="it" href="index.html">
     <link rel="alternate" hreflang="en" href="en/index.html">
@@ -10,16 +14,19 @@
     <link rel="stylesheet" href="navigation.css">
     <link rel="stylesheet" href="fire-background.css">
     <script src="navigation.js" defer></script>
+    <script src="booking.js" defer></script>
     
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Precompiled Tailwind CSS -->
     
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Montserrat:wght@200;300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Self-hosted Cinzel and Montserrat -->
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/booking-launcher.css">
     
     <!-- Intersection Observer per animazioni -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <script src="assets/vendor/aos/aos.js" defer></script>
+    <script src="home.js" defer></script>
 
     <style>
         :root {
@@ -86,6 +93,8 @@
         @media (min-width: 769px) { .mobile-carousel-aspect { aspect-ratio: 3 / 4; } }
 
     </style>
+    <!-- Preserve the cascade order of the former runtime-generated utilities. -->
+    <link rel="stylesheet" href="assets/tailwind.css">
 </head>
 <body id="inizio">
 
@@ -119,7 +128,7 @@
         </div>
         
         <div id="nav-logo-container" class="w-1/3 flex justify-center">
-            <img src="img/hatasan-logo-orizzontale.svg" onerror="this.src='https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/Livello_1.svg'" alt="Hata San" class="h-8 md:h-10 w-auto filter drop-shadow-md">
+            <img width="278" height="89" src="img/hatasan-logo-orizzontale.svg" alt="Hata San" class="h-8 md:h-10 w-auto filter drop-shadow-md">
         </div>
         
         <div class="nav-actions w-1/3 flex justify-end gap-3 md:gap-6 items-center">
@@ -128,7 +137,7 @@
                 <a href="en/index.html" lang="en" hreflang="en" data-language-link aria-label="Read in English">EN</a>
             </div>
             <a href="ordina.html" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-transparent hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-all py-1">Ordina Ora</a>
-            <a href="#" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
+            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
         </div>
         <div id="mobile-menu" hidden>
             <a href="menu.html">Il nostro menu</a>
@@ -140,13 +149,14 @@
 
     <!-- Hero Section con Video -->
     <section class="hero-section">
-        <video autoplay loop muted playsinline class="hero-video">
-            <source src="https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/11898338_1080_1920_30fps-1.mp4" type="video/mp4">
+        <video loop muted playsinline preload="none" poster="assets/video/hero-poster.webp" width="1920" height="1080" class="hero-video">
+            <source data-src="assets/video/hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
+            <source data-src="video/hero.mp4" type="video/mp4">
         </video>
         
         <div class="hero-content flex-col text-center">
-            <div id="hero-logo-container" class="absolute top-[40%] transform -translate-y-1/2 w-full px-4 flex flex-col items-center" data-aos="fade-up" data-aos-duration="1500">
-                <img src="img/hatasan-logo-orizzontale.svg" onerror="this.src='https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/Livello_1.svg'" alt="Hata San" class="h-24 md:h-32 w-auto mb-6 filter drop-shadow-xl">
+            <div id="hero-logo-container" class="absolute top-[40%] transform -translate-y-1/2 w-full px-4 flex flex-col items-center" style="transform: translateZ(0)">
+                <img width="278" height="89" src="img/hatasan-logo-orizzontale.svg" alt="Hata San" class="h-24 md:h-32 w-auto mb-6 filter drop-shadow-xl">
                 
                 <h2 class="text-sm md:text-lg tracking-[0.3em] uppercase text-white mb-2 zuma-font">Japanese Sushi & Robatayaki</h2>
                 <h1 class="text-xl md:text-3xl tracking-[0.2em] text-[var(--accent-gold)] mb-6 zuma-font">Materia. Fuoco. Precisione.</h1>
@@ -183,7 +193,7 @@
                     Non solo fuoco: i nostri maestri del <strong>Sushi Bar</strong> lavorano con tecnica e rispetto una materia prima d'eccellenza, offrendo crudi dal gusto puro ed essenziale. Un incontro perfetto tra l'intensità della fiamma e la delicatezza delle nostre selezioni, in un'atmosfera dal design contemporaneo e luci soffuse.
                 </p>
                 <div data-aos="fade-up" data-aos-delay="400" class="flex flex-col items-center justify-center gap-4">
-                    <a href="#" class="btn-outline text-white">Prenota un tavolo</a>
+                    <a href="#gstpln_openWidget" class="btn-outline text-white">Prenota un tavolo</a>
                     <!-- Tasto Ordina visibile solo su mobile -->
                     <a href="ordina.html" class="btn-outline text-[var(--accent-gold)] border-[var(--accent-gold)] hover:bg-[var(--accent-gold)] hover:text-black md:hidden">Ordina</a>
                 </div>
@@ -281,7 +291,7 @@ Dal mare al piatto, ogni dettaglio conta.</p>
                     
                     <div class="shrink-0 w-[85vw] md:w-80 flex flex-col items-center text-center cursor-pointer group transition-transform duration-500 hover:-translate-y-2">
                         <div class="mobile-carousel-aspect mb-6 img-zoom-container bg-black border border-white/10 group-hover:border-[var(--accent-gold)] group-hover:shadow-[0_0_20px_rgba(197,160,89,0.2)] w-full overflow-hidden flex items-center justify-center transition-all duration-500">
-                            <img src="img/cucina.jpg" onerror="this.src='https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/hata-san-bologna-16-1.jpg'" alt="Cucina a vista" class="w-full h-full object-cover">
+                            <img loading="lazy" srcset="assets/img/cucina-480.webp 480w, assets/img/cucina-960.webp 960w, assets/img/cucina-1365.webp 1365w" sizes="(min-width: 768px) 320px, 85vw" decoding="async" width="1365" height="2048" src="assets/img/cucina-960.webp" alt="Cucina a vista" class="w-full h-full object-cover">
                         </div>
                         <h3 class="text-base md:text-lg tracking-[0.2em] uppercase mb-2 text-white">Cucina a Vista</h3>
                         <p class="text-[var(--accent-gold)] text-xs md:text-sm tracking-widest">● オープンキッチン</p>
@@ -289,7 +299,7 @@ Dal mare al piatto, ogni dettaglio conta.</p>
 
                     <div class="shrink-0 w-[85vw] md:w-80 flex flex-col items-center text-center cursor-pointer group transition-transform duration-500 hover:-translate-y-2">
                         <div class="mobile-carousel-aspect mb-6 img-zoom-container bg-black border border-white/10 group-hover:border-[var(--accent-gold)] group-hover:shadow-[0_0_20px_rgba(197,160,89,0.2)] w-full overflow-hidden flex items-center justify-center transition-all duration-500">
-                            <img src="img/sushi.jpg" onerror="this.src='https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/hata-san-bologna-45.jpg'" alt="Sushi Bar" class="w-full h-full object-cover">
+                            <img loading="lazy" srcset="assets/img/sushi-480.webp 480w, assets/img/sushi-960.webp 960w, assets/img/sushi-1440.webp 1440w" sizes="(min-width: 768px) 320px, 85vw" decoding="async" width="2560" height="1707" src="assets/img/sushi-960.webp" alt="Sushi Bar" class="w-full h-full object-cover">
                         </div>
                         <h3 class="text-base md:text-lg tracking-[0.2em] uppercase mb-2 text-white">Sushi Bar</h3>
                         <p class="text-[var(--accent-gold)] text-xs md:text-sm tracking-widest">● 寿司バー</p>
@@ -297,7 +307,7 @@ Dal mare al piatto, ogni dettaglio conta.</p>
 
                     <div class="shrink-0 w-[85vw] md:w-80 flex flex-col items-center text-center cursor-pointer group transition-transform duration-500 hover:-translate-y-2">
                         <div class="mobile-carousel-aspect mb-6 img-zoom-container bg-black border border-white/10 group-hover:border-[var(--accent-gold)] group-hover:shadow-[0_0_20px_rgba(197,160,89,0.2)] w-full overflow-hidden flex items-center justify-center transition-all duration-500">
-                            <img src="img/robata.webp" onerror="this.src='https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/hata-san-bologna-15.jpg'" alt="Robata" class="w-full h-full object-cover">
+                            <img loading="lazy" srcset="assets/img/robata-480.webp 480w, assets/img/robata-575.webp 575w" sizes="(min-width: 768px) 320px, 85vw" decoding="async" width="575" height="780" src="assets/img/robata-480.webp" alt="Robata" class="w-full h-full object-cover">
                         </div>
                         <h3 class="text-base md:text-lg tracking-[0.2em] uppercase mb-2 text-white">Robata</h3>
                         <p class="text-[var(--accent-gold)] text-xs md:text-sm tracking-widest">● 炉端</p>
@@ -305,7 +315,7 @@ Dal mare al piatto, ogni dettaglio conta.</p>
 
                     <div class="shrink-0 w-[85vw] md:w-80 flex flex-col items-center text-center cursor-pointer group transition-transform duration-500 hover:-translate-y-2">
                         <div class="mobile-carousel-aspect mb-6 img-zoom-container bg-black border border-white/10 group-hover:border-[var(--accent-gold)] group-hover:shadow-[0_0_20px_rgba(197,160,89,0.2)] w-full overflow-hidden flex items-center justify-center transition-all duration-500">
-                            <img src="img/cucina_contemporanea.jpg" onerror="this.src='https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/cucina_contemporanea.jpg'" alt="Cucina Contemporanea" class="w-full h-full object-cover">
+                            <img loading="lazy" srcset="assets/img/cucina_contemporanea-480.webp 480w, assets/img/cucina_contemporanea-960.webp 960w, assets/img/cucina_contemporanea-1365.webp 1365w" sizes="(min-width: 768px) 320px, 85vw" decoding="async" width="1365" height="2048" src="assets/img/cucina_contemporanea-960.webp" alt="Cucina Contemporanea" class="w-full h-full object-cover">
                         </div>
                         <h3 class="text-base md:text-lg tracking-[0.2em] uppercase mb-2 text-white">Cucina Contemporanea</h3>
                         <p class="text-[var(--accent-gold)] text-xs md:text-sm tracking-widest">● 現代料理</p>
@@ -313,7 +323,7 @@ Dal mare al piatto, ogni dettaglio conta.</p>
 
                     <div class="shrink-0 w-[85vw] md:w-80 flex flex-col items-center text-center cursor-pointer group transition-transform duration-500 hover:-translate-y-2">
                         <div class="mobile-carousel-aspect mb-6 img-zoom-container bg-black border border-white/10 group-hover:border-[var(--accent-gold)] group-hover:shadow-[0_0_20px_rgba(197,160,89,0.2)] w-full overflow-hidden flex items-center justify-center transition-all duration-500">
-                            <img src="img/carbone_binchotan.jpg" onerror="this.src='https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/carbone_binchotan.jpg'" alt="Carbone Binchotan" class="w-full h-full object-cover">
+                            <img loading="lazy" srcset="assets/img/carbone_binchotan-480.webp 480w, assets/img/carbone_binchotan-960.webp 960w, assets/img/carbone_binchotan-1440.webp 1440w" sizes="(min-width: 768px) 320px, 85vw" decoding="async" width="2560" height="1707" src="assets/img/carbone_binchotan-960.webp" alt="Carbone Binchotan" class="w-full h-full object-cover">
                         </div>
                         <h3 class="text-base md:text-lg tracking-[0.2em] uppercase mb-2 text-white">Carbone Binchotan</h3>
                         <p class="text-[var(--accent-gold)] text-xs md:text-sm tracking-widest">● 備長炭</p>
@@ -321,7 +331,7 @@ Dal mare al piatto, ogni dettaglio conta.</p>
 
                     <div class="shrink-0 w-[85vw] md:w-80 flex flex-col items-center text-center cursor-pointer group transition-transform duration-500 hover:-translate-y-2">
                         <div class="mobile-carousel-aspect mb-6 img-zoom-container bg-black border border-white/10 group-hover:border-[var(--accent-gold)] group-hover:shadow-[0_0_20px_rgba(197,160,89,0.2)] w-full overflow-hidden flex items-center justify-center transition-all duration-500">
-                            <img src="img/giardino.jpg" onerror="this.src='https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/giardino.jpg'" alt="Giardino" class="w-full h-full object-cover">
+                            <img loading="lazy" srcset="assets/img/giardino-480.webp 480w, assets/img/giardino-960.webp 960w, assets/img/giardino-1440.webp 1440w" sizes="(min-width: 768px) 320px, 85vw" decoding="async" width="1707" height="2560" src="assets/img/giardino-960.webp" alt="Giardino" class="w-full h-full object-cover">
                         </div>
                         <h3 class="text-base md:text-lg tracking-[0.2em] uppercase mb-2 text-white">Giardino</h3>
                         <p class="text-[var(--accent-gold)] text-xs md:text-sm tracking-widest">● 庭園</p>
@@ -374,7 +384,7 @@ Dal mare al piatto, ogni dettaglio conta.</p>
                     <div class="w-full lg:w-2/5 mt-8 lg:mt-0" data-aos="fade-left" data-aos-delay="300">
                         <div class="aspect-[4/5] w-full relative group shadow-2xl border border-white/10 img-zoom-container">
                              <div class="absolute inset-0 border border-[var(--accent-gold)] opacity-30 translate-x-4 translate-y-4 -z-10 transition-transform duration-500 group-hover:translate-x-6 group-hover:translate-y-6"></div>
-                             <img src="img/interno.webp" onerror="this.src='https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/hata-san-bologna-16-1.jpg'" alt="Interni Hata San" class="w-full h-full object-cover">
+                             <img loading="lazy" srcset="assets/img/interno-480.webp 480w, assets/img/interno-575.webp 575w" sizes="(min-width: 1024px) 40vw, (min-width: 768px) 50vw, 100vw" decoding="async" width="575" height="776" src="assets/img/interno-480.webp" alt="Interni Hata San" class="w-full h-full object-cover">
                         </div>
                     </div>
 
@@ -527,78 +537,6 @@ Dal mare al piatto, ogni dettaglio conta.</p>
 
     </div>
 
-    <script>
-        AOS.init({ once: true, offset: 100, duration: 800, easing: 'ease-out-cubic' });
 
-        const navbar = document.getElementById('navbar');
-        const navLogo = document.getElementById('nav-logo-container');
-        const heroLogo = document.getElementById('hero-logo-container');
-
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                navbar.classList.add('nav-scrolled');
-                navbar.classList.remove('py-6');
-                navbar.classList.add('py-4');
-            } else {
-                navbar.classList.remove('nav-scrolled');
-                navbar.classList.add('py-6');
-                navbar.classList.remove('py-4');
-            }
-
-            if (heroLogo) {
-                const heroLogoRect = heroLogo.getBoundingClientRect();
-                if (heroLogoRect.bottom < 50) {
-                    navLogo.classList.add('show-logo');
-                } else {
-                    navLogo.classList.remove('show-logo');
-                }
-            }
-        });
-
-        // --- GESTIONE CAROSELLO ORIZZONTALE (LOOP INFINITO) ---
-        const carousel = document.getElementById('horizontal-carousel');
-        let isHovered = false;
-        const speed = 1.0; 
-
-        if (carousel) {
-            const items = Array.from(carousel.children);
-            items.forEach(item => {
-                const clone = item.cloneNode(true);
-                carousel.appendChild(clone);
-            });
-
-            let resetPoint = 0;
-            function calculateResetPoint() {
-                const firstOriginal = carousel.children[0];
-                const firstClone = carousel.children[items.length];
-                resetPoint = firstClone.offsetLeft - firstOriginal.offsetLeft;
-            }
-            
-            window.addEventListener('load', calculateResetPoint);
-            window.addEventListener('resize', calculateResetPoint);
-            calculateResetPoint();
-
-            carousel.addEventListener('mouseenter', () => isHovered = true);
-            carousel.addEventListener('mouseleave', () => isHovered = false);
-
-            carousel.addEventListener('touchstart', () => isHovered = true, {passive: true});
-            carousel.addEventListener('touchend', () => {
-                setTimeout(() => { isHovered = false; }, 1000);
-            }, {passive: true});
-
-            function autoScroll() {
-                if(!isHovered && carousel && resetPoint > 0) {
-                    carousel.scrollLeft += speed;
-                    
-                    if (carousel.scrollLeft >= resetPoint) {
-                        carousel.scrollLeft -= resetPoint;
-                    }
-                }
-                requestAnimationFrame(autoScroll);
-            }
-            
-            autoScroll();
-        }
-    </script>
 </body>
 </html>

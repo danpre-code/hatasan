@@ -1,0 +1,16 @@
+[
+  {
+    "file": "index.html",
+    "carouselMovesInView": true,
+    "carouselStopsOffscreen": true,
+    "videoStopsOffscreen": true,
+    "videoResumes": true
+  },
+  {
+    "file": "en/index.html",
+    "carouselMovesInView": true,
+    "carouselStopsOffscreen": true,
+    "videoStopsOffscreen": true,
+    "videoResumes": true
+  }
+]

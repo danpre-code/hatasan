@@ -1,0 +1,188 @@
+2026-11-24T23:05:48.267Z LH:ChromeLauncher Waiting for browser.
+2026-11-24T23:05:48.269Z LH:ChromeLauncher Waiting for browser...
+2026-11-24T23:05:48.771Z LH:ChromeLauncher Waiting for browser.....
+2026-11-24T23:05:49.272Z LH:ChromeLauncher Waiting for browser.......
+2026-11-24T23:05:49.276Z LH:ChromeLauncher Waiting for browser.......[32m✓[0m
+2026-11-24T23:05:49.721Z LH:status Connecting to browser
+2026-11-24T23:05:49.728Z LH:status Navigating to about:blank
+2026-11-24T23:05:49.735Z LH:status Benchmarking machine
+2026-11-24T23:05:50.742Z LH:status Host device pixel ratio
+2026-11-24T23:05:50.743Z LH:status Preparing target for navigation mode
+2026-11-24T23:05:50.759Z LH:status Cleaning origin data
+2026-11-24T23:05:50.784Z LH:status Cleaning browser cache
+2026-11-24T23:05:50.796Z LH:status Preparing network conditions
+2026-11-24T23:05:50.845Z LH:status Navigating to https://www.hatasanrestaurant.it/
+2026-11-24T23:06:00.141Z LH:status Getting artifact: DevtoolsLog
+2026-11-24T23:06:00.145Z LH:status Getting artifact: Trace
+2026-11-24T23:06:00.146Z LH:status Getting artifact: CSSUsage
+2026-11-24T23:06:00.287Z LH:status Getting artifact: ImageElements
+2026-11-24T23:06:00.710Z LH:method <= browser ERR:error Runtime.evaluate 
+2026-11-24T23:06:00.998Z LH:method <= browser ERR:error Runtime.evaluate 
+2026-11-24T23:06:01.258Z LH:method <= browser ERR:error Runtime.evaluate 
+2026-11-24T23:06:01.556Z LH:method <= browser ERR:error Runtime.evaluate 
+2026-11-24T23:06:01.763Z LH:status Getting artifact: JsUsage
+2026-11-24T23:06:01.764Z LH:status Getting artifact: NetworkUserAgent
+2026-11-24T23:06:01.764Z LH:status Getting artifact: Scripts
+2026-11-24T23:06:01.807Z LH:method <= browser ERR:error Runtime.evaluate 
+2026-11-24T23:06:01.954Z LH:status Getting artifact: SourceMaps
+2026-11-24T23:06:01.954Z LH:status Getting artifact: Stacks
+2026-11-24T23:06:01.954Z LH:status Collect stacks
+2026-11-24T23:06:01.966Z LH:status Getting artifact: Stylesheets
+2026-11-24T23:06:02.011Z LH:status Getting artifact: TraceElements
+2026-11-24T23:06:02.087Z LH:status Trace Engine total
+2026-11-24T23:06:02.087Z LH:status Trace Engine parse
+2026-11-24T23:06:02.088Z LH:status Trace Engine parse:handleEvent
+2026-11-24T23:06:02.190Z LH:status Trace Engine parse:Meta:finalize
+2026-11-24T23:06:02.193Z LH:status Trace Engine parse:AnimationFrames:finalize
+2026-11-24T23:06:02.194Z LH:status Trace Engine parse:Animations:finalize
+2026-11-24T23:06:02.199Z LH:status Trace Engine parse:Samples:finalize
+2026-11-24T23:06:02.200Z LH:status Trace Engine parse:NetworkRequests:finalize
+2026-11-24T23:06:02.205Z LH:status Trace Engine parse:Renderer:finalize
+2026-11-24T23:06:02.220Z LH:status Trace Engine parse:Flows:finalize
+2026-11-24T23:06:02.227Z LH:status Trace Engine parse:AsyncJSCalls:finalize
+2026-11-24T23:06:02.229Z LH:status Trace Engine parse:DOMStats:finalize
+2026-11-24T23:06:02.230Z LH:status Trace Engine parse:UserTimings:finalize
+2026-11-24T23:06:02.232Z LH:status Trace Engine parse:ExtensionTraceData:finalize
+2026-11-24T23:06:02.233Z LH:status Trace Engine parse:LayerTree:finalize
+2026-11-24T23:06:02.235Z LH:status Trace Engine parse:Frames:finalize
+2026-11-24T23:06:02.243Z LH:status Trace Engine parse:GPU:finalize
+2026-11-24T23:06:02.244Z LH:status Trace Engine parse:ImagePainting:finalize
+2026-11-24T23:06:02.245Z LH:status Trace Engine parse:Initiators:finalize
+2026-11-24T23:06:02.247Z LH:status Trace Engine parse:Invalidations:finalize
+2026-11-24T23:06:02.248Z LH:status Trace Engine parse:PageLoadMetrics:finalize
+2026-11-24T23:06:02.249Z LH:status Trace Engine parse:LargestImagePaint:finalize
+2026-11-24T23:06:02.250Z LH:status Trace Engine parse:LargestTextPaint:finalize
+2026-11-24T23:06:02.251Z LH:status Trace Engine parse:Screenshots:finalize
+2026-11-24T23:06:02.252Z LH:status Trace Engine parse:LayoutShifts:finalize
+2026-11-24T23:06:02.254Z LH:status Trace Engine parse:Memory:finalize
+2026-11-24T23:06:02.255Z LH:status Trace Engine parse:PageFrames:finalize
+2026-11-24T23:06:02.256Z LH:status Trace Engine parse:Scripts:finalize
+2026-11-24T23:06:02.258Z LH:status Trace Engine parse:SelectorStats:finalize
+2026-11-24T23:06:02.259Z LH:status Trace Engine parse:UserInteractions:finalize
+2026-11-24T23:06:02.261Z LH:status Trace Engine parse:Workers:finalize
+2026-11-24T23:06:02.262Z LH:status Trace Engine parse:Warnings:finalize
+2026-11-24T23:06:02.263Z LH:status Trace Engine parse:handler.data()
+2026-11-24T23:06:02.264Z LH:status Trace Engine insights
+2026-11-24T23:06:02.264Z LH:status Trace Engine insights:CLSCulprits
+2026-11-24T23:06:02.264Z LH:status Trace Engine insights:Cache
+2026-11-24T23:06:02.264Z LH:status Trace Engine insights:CharacterSet
+2026-11-24T23:06:02.265Z LH:status Trace Engine insights:DOMSize
+2026-11-24T23:06:02.265Z LH:status Trace Engine insights:DocumentLatency
+2026-11-24T23:06:02.265Z LH:status Trace Engine insights:DuplicatedJavaScript
+2026-11-24T23:06:02.266Z LH:status Trace Engine insights:FontDisplay
+2026-11-24T23:06:02.266Z LH:status Trace Engine insights:ForcedReflow
+2026-11-24T23:06:02.266Z LH:status Trace Engine insights:INPBreakdown
+2026-11-24T23:06:02.266Z LH:status Trace Engine insights:ImageDelivery
+2026-11-24T23:06:02.266Z LH:status Trace Engine insights:LCPBreakdown
+2026-11-24T23:06:02.266Z LH:status Trace Engine insights:LCPDiscovery
+2026-11-24T23:06:02.266Z LH:status Trace Engine insights:LegacyJavaScript
+2026-11-24T23:06:02.266Z LH:status Trace Engine insights:ModernHTTP
+2026-11-24T23:06:02.267Z LH:status Trace Engine insights:NetworkDependencyTree
+2026-11-24T23:06:02.267Z LH:status Trace Engine insights:RenderBlocking
+2026-11-24T23:06:02.267Z LH:status Trace Engine insights:SlowCSSSelector
+2026-11-24T23:06:02.267Z LH:status Trace Engine insights:ThirdParties
+2026-11-24T23:06:02.269Z LH:status Trace Engine insights:Viewport
+2026-11-24T23:06:02.269Z LH:status Trace Engine insights:createLanternContext
+2026-11-24T23:06:02.290Z LH:status Trace Engine insights:CLSCulprits
+2026-11-24T23:06:02.291Z LH:status Trace Engine insights:Cache
+2026-11-24T23:06:02.293Z LH:status Trace Engine insights:CharacterSet
+2026-11-24T23:06:02.294Z LH:status Trace Engine insights:DOMSize
+2026-11-24T23:06:02.294Z LH:status Trace Engine insights:DocumentLatency
+2026-11-24T23:06:02.295Z LH:status Trace Engine insights:DuplicatedJavaScript
+2026-11-24T23:06:02.295Z LH:status Trace Engine insights:FontDisplay
+2026-11-24T23:06:02.295Z LH:status Trace Engine insights:ForcedReflow
+2026-11-24T23:06:02.295Z LH:status Trace Engine insights:INPBreakdown
+2026-11-24T23:06:02.295Z LH:status Trace Engine insights:ImageDelivery
+2026-11-24T23:06:02.295Z LH:status Trace Engine insights:LCPBreakdown
+2026-11-24T23:06:02.295Z LH:status Trace Engine insights:LCPDiscovery
+2026-11-24T23:06:02.295Z LH:status Trace Engine insights:LegacyJavaScript
+2026-11-24T23:06:02.318Z LH:status Trace Engine insights:ModernHTTP
+2026-11-24T23:06:02.319Z LH:status Trace Engine insights:NetworkDependencyTree
+2026-11-24T23:06:02.321Z LH:status Trace Engine insights:RenderBlocking
+2026-11-24T23:06:02.322Z LH:status Trace Engine insights:SlowCSSSelector
+2026-11-24T23:06:02.322Z LH:status Trace Engine insights:ThirdParties
+2026-11-24T23:06:02.332Z LH:status Trace Engine insights:Viewport
+2026-11-24T23:06:02.333Z LH:status Trace Engine insights:createLanternContext
+2026-11-24T23:06:02.349Z LH:status Trace Engine insights:CLSCulprits
+2026-11-24T23:06:02.350Z LH:status Trace Engine insights:Cache
+2026-11-24T23:06:02.352Z LH:status Trace Engine insights:CharacterSet
+2026-11-24T23:06:02.352Z LH:status Trace Engine insights:DOMSize
+2026-11-24T23:06:02.352Z LH:status Trace Engine insights:DocumentLatency
+2026-11-24T23:06:02.353Z LH:status Trace Engine insights:DuplicatedJavaScript
+2026-11-24T23:06:02.353Z LH:status Trace Engine insights:FontDisplay
+2026-11-24T23:06:02.353Z LH:status Trace Engine insights:ForcedReflow
+2026-11-24T23:06:02.353Z LH:status Trace Engine insights:INPBreakdown
+2026-11-24T23:06:02.353Z LH:status Trace Engine insights:ImageDelivery
+2026-11-24T23:06:02.355Z LH:status Trace Engine insights:LCPBreakdown
+2026-11-24T23:06:02.355Z LH:status Trace Engine insights:LCPDiscovery
+2026-11-24T23:06:02.355Z LH:status Trace Engine insights:LegacyJavaScript
+2026-11-24T23:06:02.364Z LH:status Trace Engine insights:ModernHTTP
+2026-11-24T23:06:02.365Z LH:status Trace Engine insights:NetworkDependencyTree
+2026-11-24T23:06:02.365Z LH:status Trace Engine insights:RenderBlocking
+2026-11-24T23:06:02.366Z LH:status Trace Engine insights:SlowCSSSelector
+2026-11-24T23:06:02.366Z LH:status Trace Engine insights:ThirdParties
+2026-11-24T23:06:02.368Z LH:status Trace Engine insights:Viewport
+2026-11-24T23:06:02.436Z LH:method <= browser ERR:error DOM.resolveNode 
+2026-11-24T23:06:02.437Z LH:method <= browser ERR:error DOM.resolveNode 
+2026-11-24T23:06:02.437Z LH:method <= browser ERR:error DOM.resolveNode 
+2026-11-24T23:06:02.445Z LH:status Getting artifact: FullPageScreenshot
+2026-11-24T23:06:07.005Z LH:status Getting artifact: BFCacheFailures
+2026-11-24T23:06:07.382Z LH:status Analyzing and running audits...
+2026-11-24T23:06:07.383Z LH:status Auditing: First Contentful Paint
+2026-11-24T23:06:07.429Z LH:status Auditing: Largest Contentful Paint
+2026-11-24T23:06:07.438Z LH:status Auditing: Speed Index
+2026-11-24T23:06:07.558Z LH:status Auditing: Screenshot Thumbnails
+2026-11-24T23:06:07.559Z LH:status Auditing: Final Screenshot
+2026-11-24T23:06:07.563Z LH:status Auditing: Total Blocking Time
+2026-11-24T23:06:07.573Z LH:status Auditing: Max Potential First Input Delay
+2026-11-24T23:06:07.580Z LH:status Auditing: Cumulative Layout Shift
+2026-11-24T23:06:07.586Z LH:status Auditing: Initial server response time was short
+2026-11-24T23:06:07.587Z LH:status Auditing: Time to Interactive
+2026-11-24T23:06:07.588Z LH:status Auditing: User Timing marks and measures
+2026-11-24T23:06:07.591Z LH:status Auditing: Avoid multiple page redirects
+2026-11-24T23:06:07.594Z LH:status Auditing: Minimizes main-thread work
+2026-11-24T23:06:07.607Z LH:status Auditing: JavaScript execution time
+2026-11-24T23:06:07.620Z LH:status Auditing: Diagnostics
+2026-11-24T23:06:07.621Z LH:status Auditing: Network Requests
+2026-11-24T23:06:07.626Z LH:status Auditing: Network Round Trip Times
+2026-11-24T23:06:07.626Z LH:status Auditing: Server Backend Latencies
+2026-11-24T23:06:07.627Z LH:status Auditing: Tasks
+2026-11-24T23:06:07.627Z LH:status Auditing: Metrics
+2026-11-24T23:06:07.630Z LH:status Auditing: Resources Summary
+2026-11-24T23:06:07.631Z LH:status Auditing: Avoid large layout shifts
+2026-11-24T23:06:07.635Z LH:status Auditing: Avoid long main-thread tasks
+2026-11-24T23:06:07.652Z LH:status Auditing: Avoid non-composited animations
+2026-11-24T23:06:07.656Z LH:status Auditing: Image elements have explicit `width` and `height`
+2026-11-24T23:06:07.658Z LH:status Auditing: Script Treemap Data
+2026-11-24T23:06:07.713Z LH:status Auditing: Avoids enormous network payloads
+2026-11-24T23:06:07.714Z LH:status Auditing: Minify CSS
+2026-11-24T23:06:07.750Z LH:status Auditing: Minify JavaScript
+2026-11-24T23:06:07.840Z LH:status Auditing: Reduce unused CSS
+2026-11-24T23:06:07.846Z LH:status Auditing: Reduce unused JavaScript
+2026-11-24T23:06:07.861Z LH:status Auditing: Page didn't prevent back/forward cache restoration
+2026-11-24T23:06:07.862Z LH:status Auditing: Use efficient cache lifetimes
+2026-11-24T23:06:07.863Z LH:status Auditing: Layout shift culprits
+2026-11-24T23:06:07.864Z LH:status Auditing: Document request latency
+2026-11-24T23:06:07.865Z LH:status Auditing: Optimize DOM size
+2026-11-24T23:06:07.866Z LH:status Auditing: Duplicated JavaScript
+2026-11-24T23:06:07.866Z LH:status Auditing: Font display
+2026-11-24T23:06:07.867Z LH:status Auditing: Forced reflow
+2026-11-24T23:06:07.867Z LH:status Auditing: Improve image delivery
+2026-11-24T23:06:07.869Z LH:status Auditing: INP breakdown
+2026-11-24T23:06:07.869Z LH:status Auditing: LCP breakdown
+2026-11-24T23:06:07.870Z LH:status Auditing: LCP request discovery
+2026-11-24T23:06:07.870Z LH:status Auditing: Legacy JavaScript
+2026-11-24T23:06:07.871Z LH:status Auditing: Modern HTTP
+2026-11-24T23:06:07.871Z LH:status Auditing: Network dependency tree
+2026-11-24T23:06:07.872Z LH:status Auditing: Render-blocking requests
+2026-11-24T23:06:07.873Z LH:status Auditing: 3rd parties
+2026-11-24T23:06:07.876Z LH:status Auditing: Optimize viewport for mobile
+2026-11-24T23:06:07.876Z LH:status Generating results...
+2026-11-24T23:06:07.889Z LH:pwmetrics-events:error Interactive timestamp not found
+2026-11-24T23:06:07.889Z LH:pwmetrics-events:error On Load timestamp not found
+2026-11-24T23:06:07.901Z LH:saveAssets devtools log saved to disk: /Users/davide/Documents/projects/HataSun/docs/performance/current-site/originals/lighthouse/root-desktop-2-0.devtoolslog.json
+2026-11-24T23:06:07.948Z LH:saveAssets trace file streamed to disk: /Users/davide/Documents/projects/HataSun/docs/performance/current-site/originals/lighthouse/root-desktop-2-0.trace.json
+2026-11-24T23:06:07.950Z LH:Printer json output written to /Users/davide/Documents/projects/HataSun/docs/performance/current-site/originals/lighthouse/root-desktop-2.report.json
+2026-11-24T23:06:07.952Z LH:Printer html output written to /Users/davide/Documents/projects/HataSun/docs/performance/current-site/originals/lighthouse/root-desktop-2.report.html
+2026-11-24T23:06:07.952Z LH:ChromeLauncher Killing Chrome instance 78933
+2026-11-24T23:06:08.015Z LH:CLI Protip: Run lighthouse with `--view` to immediately open the HTML report in your browser

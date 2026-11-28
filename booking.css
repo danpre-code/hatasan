@@ -1,0 +1,76 @@
+/* Loaded only inside Guestplan's shadow root by booking.js. */
+:host {
+    --hatasan-gold: #c5a059;
+}
+
+#gstpln-widget-nwe {
+    --background: #242424;
+    --foreground: #f2f2f2;
+    --popover: #242424;
+    --popover-foreground: #f2f2f2;
+    --border: #484848;
+    --input: #484848;
+    --accent: #343434;
+    --accent-foreground: #ffffff;
+    --muted-foreground: #b0b0b0;
+    --ring: var(--hatasan-gold);
+}
+
+.gp-widget--body {
+    background-color: #191919 !important;
+    border: 1px solid var(--hatasan-gold) !important;
+    box-shadow: 0 12px 36px rgb(0 0 0 / 45%) !important;
+}
+
+.gp-widget--fab {
+    border: 1px solid var(--hatasan-gold) !important;
+}
+
+.combo-accordion-content,
+.combo-accordion-content .bg-white {
+    background-color: #242424 !important;
+    color: #f2f2f2;
+}
+
+.combo-accordion-content [data-slot="calendar-cell-trigger"] {
+    background-color: #242424 !important;
+    color: #f2f2f2 !important;
+}
+
+.combo-accordion-content [data-selected],
+.combo-accordion-content [data-state="on"] {
+    background-color: var(--hatasan-gold) !important;
+    border-color: var(--hatasan-gold) !important;
+    color: #191919 !important;
+}
+
+.combo-accordion-content [data-slot="calendar-cell-trigger"]:is(
+    [data-disabled], [data-unavailable], [data-day-future], [data-outside-view]
+) {
+    background-color: #242424 !important;
+    color: #a0a0a0 !important;
+    opacity: 0.45;
+}
+
+button[data-slot="button"].bg-primary {
+    background: transparent !important;
+    border: 1px solid var(--hatasan-gold) !important;
+    color: var(--hatasan-gold) !important;
+}
+
+button[data-slot="button"].bg-primary:hover:not(:disabled) {
+    background: rgb(197 160 89 / 12%) !important;
+}
+
+button[data-slot="button"].bg-primary:active:not(:disabled) {
+    background: rgb(197 160 89 / 20%) !important;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--hatasan-gold) !important;
+    outline-offset: 2px;
+}

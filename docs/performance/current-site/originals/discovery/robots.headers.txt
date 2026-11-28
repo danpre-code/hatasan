@@ -1,0 +1,17 @@
+Date: Tue, 24 Nov 2026 22:59:38 GMT
+Server: Apache
+Content-Security-Policy: upgrade-insecure-requests
+X-Robots-Tag: noindex, follow
+Link: <https://www.hatasanrestaurant.it/wp-json/>; rel="https://api.w.org/"
+Vary: Accept-Encoding
+X-Adsense-Platform-Domain: altervista.com
+Content-Type: text/plain; charset=utf-8
+X-Varnish: 702087778
+Age: 0
+Via: 1.1 ns623.altervista.org (Varnish/7.3)
+Accept-Ranges: bytes
+AV-Cache: MISS
+Server-Timing: cache; desc=MISS
+Connection: close
+Transfer-Encoding: chunked
+

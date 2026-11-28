@@ -1,0 +1,68 @@
+[
+  {
+    "name": "page-sitemap",
+    "requested_url": "https://www.hatasanrestaurant.it/page-sitemap.xml",
+    "final_url": "https://www.hatasanrestaurant.it/page-sitemap.xml",
+    "redirects": [],
+    "status": 200,
+    "started_at_utc": "2026-11-24T23:16:11.212036+00:00",
+    "total_get_seconds": 1.541313124995213,
+    "body_bytes": 48623,
+    "content_type": "text/xml; charset=UTF-8",
+    "content_encoding": null
+  },
+  {
+    "name": "menu-food-document",
+    "requested_url": "https://www.hatasanrestaurant.it/manu-hata-san-aprile-2026/",
+    "final_url": "https://www.hatasanrestaurant.it/wp-content/uploads/2026/04/Manu-Hata-San-Aprile-2026.pdf",
+    "redirects": [
+      {
+        "url": "https://www.hatasanrestaurant.it/manu-hata-san-aprile-2026/",
+        "status": 301,
+        "location": "https://www.hatasanrestaurant.it/wp-content/uploads/2026/04/Manu-Hata-San-Aprile-2026.pdf"
+      }
+    ],
+    "status": 200,
+    "started_at_utc": "2026-11-24T23:16:14.772157+00:00",
+    "total_get_seconds": 1.7851248339866288,
+    "body_bytes": 468480,
+    "content_type": "application/pdf",
+    "content_encoding": null
+  },
+  {
+    "name": "menu-drink-document",
+    "requested_url": "https://www.hatasanrestaurant.it/menu-drink/",
+    "final_url": "https://www.hatasanrestaurant.it/wp-content/uploads/2025/04/Menu-drink.pdf",
+    "redirects": [
+      {
+        "url": "https://www.hatasanrestaurant.it/menu-drink/",
+        "status": 301,
+        "location": "https://www.hatasanrestaurant.it/wp-content/uploads/2025/04/Menu-drink.pdf"
+      }
+    ],
+    "status": 200,
+    "started_at_utc": "2026-11-24T23:16:18.579680+00:00",
+    "total_get_seconds": 2.993025250005303,
+    "body_bytes": 1827340,
+    "content_type": "application/pdf",
+    "content_encoding": null
+  },
+  {
+    "name": "business-lunch-document",
+    "requested_url": "https://www.hatasanrestaurant.it/business-lunch-2/",
+    "final_url": "https://www.hatasanrestaurant.it/wp-content/uploads/2026/04/BUSINESS-LUNCH.pdf",
+    "redirects": [
+      {
+        "url": "https://www.hatasanrestaurant.it/business-lunch-2/",
+        "status": 301,
+        "location": "https://www.hatasanrestaurant.it/wp-content/uploads/2026/04/BUSINESS-LUNCH.pdf"
+      }
+    ],
+    "status": 200,
+    "started_at_utc": "2026-11-24T23:16:23.678044+00:00",
+    "total_get_seconds": 2.1207665000110865,
+    "body_bytes": 1095861,
+    "content_type": "application/pdf",
+    "content_encoding": null
+  }
+]

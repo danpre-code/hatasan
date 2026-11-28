@@ -1,0 +1,17 @@
+Date: Tue, 24 Nov 2026 22:59:54 GMT
+Server: Apache
+Content-Security-Policy: upgrade-insecure-requests
+AV-Custom-Post-Type: page
+Link: <https://www.hatasanrestaurant.it/wp-json/>; rel="https://api.w.org/", <https://www.hatasanrestaurant.it/wp-json/wp/v2/pages/50>; rel="alternate"; title="JSON"; type="application/json", <https://www.hatasanrestaurant.it/?p=50>; rel=shortlink
+Vary: Accept-Encoding
+X-Adsense-Platform-Domain: altervista.com
+Content-Type: text/html; charset=UTF-8
+X-Varnish: 4741595623
+Age: 0
+Via: 1.1 ns523.altervista.org (Varnish/7.3)
+Accept-Ranges: bytes
+AV-Cache: MISS
+Server-Timing: cache; desc=MISS
+Connection: close
+Transfer-Encoding: chunked
+

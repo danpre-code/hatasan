@@ -1,0 +1,18 @@
+{
+  "outputRoot": "/Users/davide/Documents/projects/HataSun/docs/performance/optimized-site/after",
+  "repeats": 3,
+  "pages": [
+    {
+      "id": "home",
+      "url": "http://127.0.0.1:4173/index.html"
+    },
+    {
+      "id": "menu",
+      "url": "http://127.0.0.1:4173/menu.html"
+    },
+    {
+      "id": "order",
+      "url": "http://127.0.0.1:4173/ordina.html"
+    }
+  ]
+}

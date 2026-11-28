@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.hatasanrestaurant.it/",
+  "final_url": "https://www.hatasanrestaurant.it/",
+  "http_status": 200,
+  "method": "curl GET with redirect following",
+  "response_date_header_utc": "Tue, 24 Nov 2026 22:58:39 GMT",
+  "client_timestamp": "Not captured for exploratory fetch; do not substitute server Date header for client time",
+  "body_file": "root.html",
+  "headers_file": "root.headers.txt",
+  "note": "Curl does not execute JavaScript; the browser subsequently navigates to /Home/."
+}

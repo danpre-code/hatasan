@@ -1,0 +1,1 @@
+{"name":"PageSpeed Insights","short_name":"PageSpeed Insights","start_url":"/?lfhs\u003d2","display":"standalone","icons":[{"src":"https://www.gstatic.com/pagespeed/insights/ui/logo/favicon_48.png","type":"image/png","sizes":"48x48"}]}

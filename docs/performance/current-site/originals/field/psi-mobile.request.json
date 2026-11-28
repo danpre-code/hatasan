@@ -1,0 +1,20 @@
+{
+  "requested_at_utc": "2026-11-24T23:00:56.507719+00:00",
+  "request_url": "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fwww.hatasanrestaurant.it%2F&strategy=mobile&category=performance&locale=it",
+  "api_key_used": false,
+  "http_status": 429,
+  "final_url": "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fwww.hatasanrestaurant.it%2F&strategy=mobile&category=performance&locale=it",
+  "headers": {
+    "Vary": "X-Origin",
+    "Content-Type": "application/json; charset=UTF-8",
+    "Date": "Tue, 24 Nov 2026 23:00:56 GMT",
+    "Server": "ESF",
+    "X-XSS-Protection": "0",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-Content-Type-Options": "nosniff",
+    "Alt-Svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+    "Accept-Ranges": "none",
+    "Connection": "close",
+    "Transfer-Encoding": "chunked"
+  }
+}

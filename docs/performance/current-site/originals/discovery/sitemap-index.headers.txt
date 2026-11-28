@@ -1,0 +1,16 @@
+Date: Tue, 24 Nov 2026 22:59:43 GMT
+Server: Apache
+Content-Security-Policy: upgrade-insecure-requests
+X-Robots-Tag: noindex, follow
+Vary: Accept-Encoding
+X-Adsense-Platform-Domain: altervista.com
+Content-Type: text/xml; charset=UTF-8
+X-Varnish: 4324786494
+Age: 0
+Via: 1.1 ns608.altervista.org (Varnish/7.3)
+Accept-Ranges: bytes
+AV-Cache: MISS
+Server-Timing: cache; desc=MISS
+Connection: close
+Transfer-Encoding: chunked
+

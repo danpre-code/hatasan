@@ -1,0 +1,15 @@
+Date: Sun, 22 Nov 2026 16:52:29 GMT
+Server: Apache
+Last-Modified: Thu, 30 Apr 2026 17:01:20 GMT
+ETag: "10b8b5-650b069df355f"
+Content-Length: 1095861
+X-Adsense-Platform-Domain: altervista.com
+Content-Type: application/pdf
+X-Varnish: 5128683851 3806757766
+Age: 195835
+Via: 1.1 ns620.altervista.org (Varnish/7.3)
+Accept-Ranges: bytes
+AV-Cache: HIT:1
+Server-Timing: cache; desc=HIT
+Connection: close
+

@@ -1,0 +1,191 @@
+page,device,data_type,metric,current_n,current_median,current_min,current_max,new_n,new_median,new_min,new_max,compatible_protocol_verified,notes
+contatti,desktop,lab,performance_score,3,66.0,64.0,66.0,,,,,,
+contatti,desktop,lab,lcp_ms,3,1253.0035,1151.5335,1393.33,,,,,,
+contatti,desktop,lab,cls,3,0.7922925275989499,0.7922925275989499,0.7927355871494031,,,,,,
+contatti,desktop,lab,tbt_ms,3,47.99999999999977,45.5,110,,,,,,
+contatti,desktop,lab,fcp_ms,3,806.662,802.8995,851.6284999999998,,,,,,
+contatti,desktop,lab,speed_index_ms,3,2805.7405832017103,2613.439094335932,3174.658262575902,,,,,,
+contatti,desktop,lab,tti_ms,3,3929.4571499999993,3824.5604000000003,4054.1261999999997,,,,,,
+contatti,desktop,lab,ttfb_simulated_ms,3,1406,1355,2188,,,,,,
+contatti,desktop,lab,server_response_observed_ms,3,1287,1254,2092,,,,,,
+contatti,desktop,lab,lcp_observed_ms,3,1942,1942,2723,,,,,,
+contatti,desktop,lab,fcp_observed_ms,3,1942,1942,2723,,,,,,
+contatti,desktop,lab,dcl_observed_ms,3,4,1,2933,,,,,,
+contatti,desktop,lab,load_observed_ms,3,3351,2725,3401,,,,,,
+contatti,desktop,lab,trace_end_observed_ms,3,6322,5761,6427,,,,,,
+contatti,desktop,lab,transfer_bytes,3,3514443,3513010,3516820,,,,,,
+contatti,desktop,lab,http_requests,3,113,113,113,,,,,,
+contatti,desktop,lab,unfinished_requests,3,0,0,0,,,,,,
+contatti,desktop,lab,http_errors,3,0,0,0,,,,,,
+contatti,desktop,lab,main_thread_ms,3,887.1339999999936,808.1199999999894,1208.8839999999846,,,,,,
+contatti,mobile,lab,performance_score,3,61.0,52.0,63.0,,,,,,
+contatti,mobile,lab,lcp_ms,3,7268.193150000002,7155.507499999999,7457.644999999998,,,,,,
+contatti,mobile,lab,cls,3,0,0,0,,,,,,
+contatti,mobile,lab,tbt_ms,3,337,286,565,,,,,,
+contatti,mobile,lab,fcp_ms,3,2311.3984,2300.0825,2336.5624999999995,,,,,,
+contatti,mobile,lab,speed_index_ms,3,5851.960971643015,5698.017211562801,7228.362277598704,,,,,,
+contatti,mobile,lab,tti_ms,3,18997.977699999996,16792.569215000003,19705.193750000006,,,,,,
+contatti,mobile,lab,ttfb_simulated_ms,3,1314,653,2072,,,,,,
+contatti,mobile,lab,server_response_observed_ms,3,1226,83,1981,,,,,,
+contatti,mobile,lab,lcp_observed_ms,3,2035,876,2823,,,,,,
+contatti,mobile,lab,fcp_observed_ms,3,1906,676,2700,,,,,,
+contatti,mobile,lab,dcl_observed_ms,3,2005,830,2875,,,,,,
+contatti,mobile,lab,load_observed_ms,3,2281,1330,3605,,,,,,
+contatti,mobile,lab,trace_end_observed_ms,3,5215,3743,5997,,,,,,
+contatti,mobile,lab,transfer_bytes,3,3303681,2832418,3309555,,,,,,
+contatti,mobile,lab,http_requests,3,84,71,88,,,,,,
+contatti,mobile,lab,unfinished_requests,3,0,0,0,,,,,,
+contatti,mobile,lab,http_errors,3,0,0,0,,,,,,
+contatti,mobile,lab,main_thread_ms,3,2785.8080000000164,2343.8760000000157,3905.1839999999634,,,,,,
+home,desktop,lab,performance_score,3,48.0,48.0,49.0,,,,,,
+home,desktop,lab,lcp_ms,3,6708.065499999999,6359.186999999998,7800.507500000003,,,,,,
+home,desktop,lab,cls,3,0.2920868899213438,0.29186871552403476,0.2920868899213438,,,,,,
+home,desktop,lab,tbt_ms,3,100.5,40,103,,,,,,
+home,desktop,lab,fcp_ms,3,1101.462,1091.366,1119.2110000000002,,,,,,
+home,desktop,lab,speed_index_ms,3,6703.751425760522,5558.390480047066,7591.996452179321,,,,,,
+home,desktop,lab,tti_ms,3,6939.525949999999,6583.323099999998,8074.4754500000045,,,,,,
+home,desktop,lab,ttfb_simulated_ms,3,1666,363,2643,,,,,,
+home,desktop,lab,server_response_observed_ms,3,1577,49,2546,,,,,,
+home,desktop,lab,lcp_observed_ms,3,7882,7146,10895,,,,,,
+home,desktop,lab,fcp_observed_ms,3,2892,1315,4060,,,,,,
+home,desktop,lab,dcl_observed_ms,3,6116,2,7837,,,,,,
+home,desktop,lab,load_observed_ms,3,9429,7653,11188,,,,,,
+home,desktop,lab,trace_end_observed_ms,3,11830,10046,13720,,,,,,
+home,desktop,lab,transfer_bytes,3,12432410,12432087,12433597,,,,,,
+home,desktop,lab,http_requests,3,98,98,98,,,,,,
+home,desktop,lab,unfinished_requests,3,0,0,0,,,,,,
+home,desktop,lab,http_errors,3,0,0,0,,,,,,
+home,desktop,lab,main_thread_ms,3,1318.3549999999698,970.6969999999966,1378.095999999969,,,,,,
+home,mobile,lab,performance_score,3,41.0,19.0,43.0,,,,,,
+home,mobile,lab,lcp_ms,3,47032.167499999974,46460.98200000002,47928.771,,,,,,
+home,mobile,lab,cls,3,0.001012824263766098,0.001012824263766098,0.6938031591737546,,,,,,
+home,mobile,lab,tbt_ms,3,626,621,702,,,,,,
+home,mobile,lab,fcp_ms,3,3556.8745000000004,3410.366,3849.5590000000007,,,,,,
+home,mobile,lab,speed_index_ms,3,19297.699525500775,17835.23359637519,19383.241894476487,,,,,,
+home,mobile,lab,tti_ms,3,48771.38679999998,48182.99320000001,49667.1713,,,,,,
+home,mobile,lab,ttfb_simulated_ms,3,1887,1581,2447,,,,,,
+home,mobile,lab,server_response_observed_ms,3,1631,1487,2357,,,,,,
+home,mobile,lab,lcp_observed_ms,3,10225,9302,11207,,,,,,
+home,mobile,lab,fcp_observed_ms,3,3361,2760,3684,,,,,,
+home,mobile,lab,dcl_observed_ms,3,10202,1,11184,,,,,,
+home,mobile,lab,load_observed_ms,3,10520,9597,11522,,,,,,
+home,mobile,lab,trace_end_observed_ms,3,13093,12024,13959,,,,,,
+home,mobile,lab,transfer_bytes,3,13194862,13190128,13218906,,,,,,
+home,mobile,lab,http_requests,3,93,92,96,,,,,,
+home,mobile,lab,unfinished_requests,3,0,0,0,,,,,,
+home,mobile,lab,http_errors,3,0,0,0,,,,,,
+home,mobile,lab,main_thread_ms,3,3880.1639999992863,3754.8759999999465,4180.603999999958,,,,,,
+menu,desktop,lab,performance_score,3,38.0,38.0,40.0,,,,,,
+menu,desktop,lab,lcp_ms,3,5059.808000000001,5009.237000000001,5139.202499999999,,,,,,
+menu,desktop,lab,cls,3,0.8312009056598955,0.8312009056598955,0.8312009056598955,,,,,,
+menu,desktop,lab,tbt_ms,3,82.99999999999955,82,86,,,,,,
+menu,desktop,lab,fcp_ms,3,1853.769,1703.4485,1871.5549999999998,,,,,,
+menu,desktop,lab,speed_index_ms,3,3340.686408921696,2749.8410200030758,3612.639365676844,,,,,,
+menu,desktop,lab,tti_ms,3,5060.008000000002,5009.437000000002,5139.4025,,,,,,
+menu,desktop,lab,ttfb_simulated_ms,3,1391,1030,2074,,,,,,
+menu,desktop,lab,server_response_observed_ms,3,1297,89,1980,,,,,,
+menu,desktop,lab,lcp_observed_ms,3,3385,2392,4103,,,,,,
+menu,desktop,lab,fcp_observed_ms,3,2149,1141,2870,,,,,,
+menu,desktop,lab,dcl_observed_ms,3,2,1,3362,,,,,,
+menu,desktop,lab,load_observed_ms,3,3643,2792,4339,,,,,,
+menu,desktop,lab,trace_end_observed_ms,3,6082,5231,6771,,,,,,
+menu,desktop,lab,transfer_bytes,3,4717019,4715817,4721387,,,,,,
+menu,desktop,lab,http_requests,3,73,73,77,,,,,,
+menu,desktop,lab,unfinished_requests,3,0,0,0,,,,,,
+menu,desktop,lab,http_errors,3,0,0,0,,,,,,
+menu,desktop,lab,main_thread_ms,3,755.3400000000034,732.7530000000073,812.4349999999969,,,,,,
+menu,mobile,lab,performance_score,3,23.0,17.0,24.0,,,,,,
+menu,mobile,lab,lcp_ms,3,24001.572000000007,23735.494500000004,24211.667250000006,,,,,,
+menu,mobile,lab,cls,3,0.6436360479771149,0.6436360479771149,0.6436360479771149,,,,,,
+menu,mobile,lab,tbt_ms,3,700,571,1280.4999999999995,,,,,,
+menu,mobile,lab,fcp_ms,3,3080.5455,2863.3585000000003,3109.4365000000003,,,,,,
+menu,mobile,lab,speed_index_ms,3,7412.715771646699,6171.141729054163,9240.453181595482,,,,,,
+menu,mobile,lab,tti_ms,3,25697.147200000007,25636.539675000007,25899.86815000001,,,,,,
+menu,mobile,lab,ttfb_simulated_ms,3,1312,1018,1497,,,,,,
+menu,mobile,lab,server_response_observed_ms,3,52,43,1407,,,,,,
+menu,mobile,lab,lcp_observed_ms,3,2215,2143,3720,,,,,,
+menu,mobile,lab,fcp_observed_ms,3,994,866,2494,,,,,,
+menu,mobile,lab,dcl_observed_ms,3,2082,1,3661,,,,,,
+menu,mobile,lab,load_observed_ms,3,2467,2363,4072,,,,,,
+menu,mobile,lab,trace_end_observed_ms,3,4889,4784,6605,,,,,,
+menu,mobile,lab,transfer_bytes,3,4717252,4712419,4719955,,,,,,
+menu,mobile,lab,http_requests,3,72,68,72,,,,,,
+menu,mobile,lab,unfinished_requests,3,0,0,0,,,,,,
+menu,mobile,lab,http_errors,3,0,0,0,,,,,,
+menu,mobile,lab,main_thread_ms,3,2991.947999999998,2715.516000000019,3707.135999999909,,,,,,
+root,desktop,lab,performance_score,2,54.0,46.0,62.0,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,lcp_ms,2,5013.224499999998,2994.4939999999997,7031.954999999998,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,cls,2,0.2918518518518519,0.2918518518518519,0.2918518518518519,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,tbt_ms,2,22.75,0,45.5,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,fcp_ms,2,1516.1442499999998,1502.347,1529.9414999999997,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,speed_index_ms,2,4723.074555783174,1542.1207699677598,7904.028341598589,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,tti_ms,2,5155.954699999999,3010.4524,7301.4569999999985,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,ttfb_simulated_ms,2,1436.5,202,2671,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,server_response_observed_ms,2,1350.0,44,2656,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,lcp_observed_ms,2,6075.0,1231,10919,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,fcp_observed_ms,2,2575.5,1231,3920,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,dcl_observed_ms,2,25.0,8,42,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,load_observed_ms,1,12085,12085,12085,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,trace_end_observed_ms,2,7902.0,1392,14412,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,transfer_bytes,2,10147181.0,5147195,15147167,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,http_requests,2,145.5,137,154,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,unfinished_requests,2,14.0,0,28,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,http_errors,2,0.0,0,0,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,desktop,lab,main_thread_ms,2,1396.2029999999727,1125.3809999999908,1667.0249999999546,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,performance_score,2,37.0,13.0,61.0,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,lcp_ms,2,26624.3038,14082.02835,39166.57925,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,cls,2,0.40246240886998785,0.1111216585662211,0.6938031591737546,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,tbt_ms,2,455.25000000000045,137.5,773.0000000000009,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,fcp_ms,2,4973.96076,3626.7630199999994,6321.1585,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,speed_index_ms,2,11621.514239264929,4452.551055010977,18790.47742351888,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,tti_ms,2,27514.541148000004,14148.277771000001,40880.80452500001,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,ttfb_simulated_ms,2,677.5,659,696,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,server_response_observed_ms,2,48.0,40,56,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,lcp_observed_ms,2,4793.5,1175,8412,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,fcp_observed_ms,2,2153.0,1175,3131,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,dcl_observed_ms,2,24.0,5,43,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,load_observed_ms,1,9967,9967,9967,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,trace_end_observed_ms,2,6849.5,1377,12322,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,transfer_bytes,2,9324684.0,5145535,13503833,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,http_requests,2,145.0,142,148,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,unfinished_requests,2,15.0,1,29,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,http_errors,2,0.0,0,0,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+root,mobile,lab,main_thread_ms,2,5568.90399999989,3704.811999999974,7432.995999999807,,,,,,Diagnostic only; redirect warnings and invalid attempts; not eligible for quantified improvement
+take-away,desktop,lab,performance_score,3,19.0,16.0,21.0,,,,,,
+take-away,desktop,lab,lcp_ms,3,4817.645999999999,4593.694000000001,5996.964499999998,,,,,,
+take-away,desktop,lab,cls,3,0.7683101851851852,0.7683101851851852,0.7733038251813181,,,,,,
+take-away,desktop,lab,tbt_ms,3,515.5,477.49999999999955,570.9999999999993,,,,,,
+take-away,desktop,lab,fcp_ms,3,1154.011,1146.326,1849.8609999999999,,,,,,
+take-away,desktop,lab,speed_index_ms,3,4343.98438771243,4203.7970067804,4889.919395674243,,,,,,
+take-away,desktop,lab,tti_ms,3,5328.980774999998,5242.265575000002,6244.389149999998,,,,,,
+take-away,desktop,lab,ttfb_simulated_ms,3,3866,3788,4409,,,,,,
+take-away,desktop,lab,server_response_observed_ms,3,3765,3696,4315,,,,,,
+take-away,desktop,lab,lcp_observed_ms,3,9734,9188,9963,,,,,,
+take-away,desktop,lab,fcp_observed_ms,3,4274,4132,4870,,,,,,
+take-away,desktop,lab,dcl_observed_ms,3,3,2,9581,,,,,,
+take-away,desktop,lab,load_observed_ms,3,10191,9933,10736,,,,,,
+take-away,desktop,lab,trace_end_observed_ms,3,13181,12569,13217,,,,,,
+take-away,desktop,lab,transfer_bytes,3,8426778,8426576,8426889,,,,,,
+take-away,desktop,lab,http_requests,3,146,146,146,,,,,,
+take-away,desktop,lab,unfinished_requests,3,0,0,0,,,,,,
+take-away,desktop,lab,http_errors,3,0,0,0,,,,,,
+take-away,desktop,lab,main_thread_ms,3,2931.7979999998556,2912.408999999887,2990.384999999796,,,,,,
+take-away,mobile,lab,performance_score,3,6.0,5.0,30.0,,,,,,
+take-away,mobile,lab,lcp_ms,3,25572.528500000008,18184.91949999999,25630.21549999999,,,,,,
+take-away,mobile,lab,cls,3,1,0.0012196043906729183,1,,,,,,
+take-away,mobile,lab,tbt_ms,3,3756.5369999999984,3712.19,3946.500000000001,,,,,,
+take-away,mobile,lab,fcp_ms,3,3024.9360000000006,3022.5090000000005,3137.0109999999995,,,,,,
+take-away,mobile,lab,speed_index_ms,3,14793.634555234717,14743.464958642928,16266.57042626826,,,,,,
+take-away,mobile,lab,tti_ms,3,28136.600400000014,21083.401399999988,28193.903999999988,,,,,,
+take-away,mobile,lab,ttfb_simulated_ms,3,3930,3802,4735,,,,,,
+take-away,mobile,lab,server_response_observed_ms,3,3838,3707,4634,,,,,,
+take-away,mobile,lab,lcp_observed_ms,3,9376,8345,10401,,,,,,
+take-away,mobile,lab,fcp_observed_ms,3,4245,4124,5169,,,,,,
+take-away,mobile,lab,dcl_observed_ms,3,1,0,9072,,,,,,
+take-away,mobile,lab,load_observed_ms,3,9693,9640,10741,,,,,,
+take-away,mobile,lab,trace_end_observed_ms,3,12642,12115,13846,,,,,,
+take-away,mobile,lab,transfer_bytes,3,8427491,8426920,8430609,,,,,,
+take-away,mobile,lab,http_requests,3,146,146,146,,,,,,
+take-away,mobile,lab,unfinished_requests,3,0,0,0,,,,,,
+take-away,mobile,lab,http_errors,3,0,0,0,,,,,,
+take-away,mobile,lab,main_thread_ms,3,12467.487999998952,12094.459999999031,13503.587999998565,,,,,,

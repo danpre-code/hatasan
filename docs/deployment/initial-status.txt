@@ -1,0 +1,33 @@
+## main...origin/main
+ M contatti.html
+ M en/contatti.html
+ M en/eventi.html
+ M en/index.html
+ M en/menu.html
+ M en/order.html
+ M eventi.html
+ M fire-background.css
+ M index.html
+ M menu.html
+ M navigation.js
+ M ordina.html
+?? .gitignore
+?? README.md
+?? _headers
+?? _redirects
+?? assets/
+?? booking.css
+?? booking.js
+?? docs/
+?? home.js
+?? img/apple-touch-icon.png
+?? img/favicon-192x192.png
+?? img/favicon-32x32.png
+?? package-lock.json
+?? package.json
+?? scripts/
+?? styles/
+?? tailwind.config.cjs
+?? video/
+?? workers/
+?? wrangler.jsonc

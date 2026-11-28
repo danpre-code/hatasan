@@ -1,0 +1,17 @@
+ M contatti.html
+ M en/contatti.html
+ M en/eventi.html
+ M en/index.html
+ M en/menu.html
+ M en/order.html
+ M eventi.html
+ M index.html
+ M menu.html
+ M ordina.html
+?? booking.css
+?? booking.js
+?? docs/
+?? img/apple-touch-icon.png
+?? img/favicon-192x192.png
+?? img/favicon-32x32.png
+?? video/

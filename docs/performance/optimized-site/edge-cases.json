@@ -1,0 +1,412 @@
+[
+  {
+    "test": "reduced-motion",
+    "videoRequests": 0,
+    "posterVisible": true
+  },
+  {
+    "test": "save-data",
+    "videoRequests": 0,
+    "posterVisible": true
+  },
+  {
+    "test": "booking-failure-retry-double-click",
+    "passed": true
+  },
+  {
+    "test": "booking-direct-hash-en",
+    "passed": true
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "index.html",
+    "width": 320,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/index.html",
+    "width": 320,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "ordina.html",
+    "width": 320,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/order.html",
+    "width": 320,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "menu.html",
+    "width": 320,
+    "overflow": false,
+    "broken": [],
+    "pdfs": [
+      {
+        "url": "http://127.0.0.1:4173/Menu-Hata-San-Novembre-2026.pdf",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/Menu-drink.pdf",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/menu.html",
+    "width": 320,
+    "overflow": false,
+    "broken": [],
+    "pdfs": [
+      {
+        "url": "http://127.0.0.1:4173/Menu-Hata-San-Novembre-2026-EN.pdf",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/Menu-drink.pdf",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "eventi.html",
+    "width": 320,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/eventi.html",
+    "width": 320,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "contatti.html",
+    "width": 320,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/contatti.html",
+    "width": 320,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "index.html",
+    "width": 768,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/index.html",
+    "width": 768,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "ordina.html",
+    "width": 768,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/order.html",
+    "width": 768,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "menu.html",
+    "width": 768,
+    "overflow": false,
+    "broken": [],
+    "pdfs": [
+      {
+        "url": "http://127.0.0.1:4173/Menu-Hata-San-Novembre-2026.pdf",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/Menu-drink.pdf",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/menu.html",
+    "width": 768,
+    "overflow": false,
+    "broken": [],
+    "pdfs": [
+      {
+        "url": "http://127.0.0.1:4173/Menu-Hata-San-Novembre-2026-EN.pdf",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/Menu-drink.pdf",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "eventi.html",
+    "width": 768,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/eventi.html",
+    "width": 768,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "contatti.html",
+    "width": 768,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/contatti.html",
+    "width": 768,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "index.html",
+    "width": 1024,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/index.html",
+    "width": 1024,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "ordina.html",
+    "width": 1024,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/order.html",
+    "width": 1024,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "menu.html",
+    "width": 1024,
+    "overflow": false,
+    "broken": [],
+    "pdfs": [
+      {
+        "url": "http://127.0.0.1:4173/Menu-Hata-San-Novembre-2026.pdf",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/Menu-drink.pdf",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/menu.html",
+    "width": 1024,
+    "overflow": false,
+    "broken": [],
+    "pdfs": [
+      {
+        "url": "http://127.0.0.1:4173/Menu-Hata-San-Novembre-2026-EN.pdf",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/Menu-drink.pdf",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "eventi.html",
+    "width": 1024,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/eventi.html",
+    "width": 1024,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "contatti.html",
+    "width": 1024,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/contatti.html",
+    "width": 1024,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "index.html",
+    "width": 1440,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/index.html",
+    "width": 1440,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "ordina.html",
+    "width": 1440,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/order.html",
+    "width": 1440,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "menu.html",
+    "width": 1440,
+    "overflow": false,
+    "broken": [],
+    "pdfs": [
+      {
+        "url": "http://127.0.0.1:4173/Menu-Hata-San-Novembre-2026.pdf",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/Menu-drink.pdf",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/menu.html",
+    "width": 1440,
+    "overflow": false,
+    "broken": [],
+    "pdfs": [
+      {
+        "url": "http://127.0.0.1:4173/Menu-Hata-San-Novembre-2026-EN.pdf",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/Menu-drink.pdf",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "eventi.html",
+    "width": 1440,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/eventi.html",
+    "width": 1440,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "contatti.html",
+    "width": 1440,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  },
+  {
+    "test": "responsive-images-links",
+    "file": "en/contatti.html",
+    "width": 1440,
+    "overflow": false,
+    "broken": [],
+    "pdfs": []
+  }
+]

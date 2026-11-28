@@ -1,0 +1,20 @@
+[
+  {
+    "run": "root-mobile-1",
+    "purpose": "Initial protocol verification, retained as first sample",
+    "first_log_timestamp_utc": "2026-11-24T22:59:54.528Z",
+    "last_log_timestamp_utc": "2026-11-24T23:00:24.100Z",
+    "fetch_time_utc": "2026-11-24T22:59:58.877Z",
+    "exit_code": 0,
+    "command": "CHROME_PATH=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome node /private/tmp/hatasan-perf-tools/node_modules/lighthouse/cli/index.js https://www.hatasanrestaurant.it/ --only-categories=performance --form-factor=mobile --throttling-method=simulate --locale=it --output=json --output=html --output-path=docs/performance/current-site/originals/lighthouse/root-mobile-1 --save-assets --chrome-flags=\"--headless=new --no-first-run --no-default-browser-check\""
+  },
+  {
+    "run": "root-mobile-4",
+    "purpose": "One replacement attempt after NO_FCP errors; root series remains diagnostic",
+    "first_log_timestamp_utc": "2026-11-24T23:13:58.482Z",
+    "last_log_timestamp_utc": "2026-11-24T23:14:21.060Z",
+    "fetch_time_utc": "2026-11-24T23:14:03.783Z",
+    "exit_code": 0,
+    "command": "CHROME_PATH=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome node /private/tmp/hatasan-perf-tools/node_modules/lighthouse/cli/index.js https://www.hatasanrestaurant.it/ --only-categories=performance --form-factor=mobile --throttling-method=simulate --locale=it --output=json --output=html --output-path=docs/performance/current-site/originals/lighthouse/root-mobile-4 --save-assets --chrome-flags=\"--headless=new --no-first-run --no-default-browser-check\""
+  }
+]

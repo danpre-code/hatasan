@@ -1,0 +1,7 @@
+{
+  "baselineCases": 20,
+  "afterCases": 20,
+  "tolerancePx": 1,
+  "geometryChanges": [],
+  "orderFlowsIdentical": true
+}

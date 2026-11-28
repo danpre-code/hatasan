@@ -1,0 +1,153 @@
+{
+  "wrangler": "4.168.0",
+  "base": "http://127.0.0.1:4175",
+  "rows": [
+    {
+      "path": "/",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/en/",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/en",
+      "status": 301,
+      "location": "/en/",
+      "type": null,
+      "cache": null
+    },
+    {
+      "path": "/index.html",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/menu.html",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/eventi.html",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/contatti.html",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/ordina.html",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/en/index.html",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/en/menu.html",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/en/eventi.html",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/en/contatti.html",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/en/order.html",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/assets/tailwind.css",
+      "status": 200,
+      "location": null,
+      "type": "text/css; charset=utf-8",
+      "cache": "public, max-age=86400, must-revalidate"
+    },
+    {
+      "path": "/assets/fonts/montserrat-latin.woff2",
+      "status": 200,
+      "location": null,
+      "type": "font/woff2",
+      "cache": "public, max-age=86400, must-revalidate"
+    },
+    {
+      "path": "/video/hero.mp4",
+      "status": 200,
+      "location": null,
+      "type": "video/mp4",
+      "cache": "public, max-age=86400, must-revalidate"
+    },
+    {
+      "path": "/assets/video/hero-mobile.mp4",
+      "status": 200,
+      "location": null,
+      "type": "video/mp4",
+      "cache": "public, max-age=86400, must-revalidate"
+    },
+    {
+      "path": "/Menu-Hata-San-Novembre-2026.pdf",
+      "status": 200,
+      "location": null,
+      "type": "application/pdf",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "/docs/performance/optimized-site/README.md",
+      "status": 404,
+      "location": null,
+      "type": null,
+      "cache": null
+    },
+    {
+      "path": "/package.json",
+      "status": 404,
+      "location": null,
+      "type": null,
+      "cache": null
+    },
+    {
+      "test": "video-range",
+      "status": 206,
+      "contentRange": "bytes 0-1023/426969",
+      "bytes": 1024,
+      "note": "Partial response verified."
+    }
+  ]
+}

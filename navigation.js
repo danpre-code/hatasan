@@ -47,3 +47,8 @@
         if (event.matches) setOpen(false);
     });
 })();
+
+// Hidden tabs should not keep decorative CSS animation work active.
+document.addEventListener('visibilitychange', () => {
+    document.documentElement.classList.toggle('page-hidden', document.hidden);
+});

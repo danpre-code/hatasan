@@ -96,3 +96,6 @@
 @media (prefers-reduced-motion: reduce) {
     .flame { animation: none; }
 }
+
+/* Pause decorative effects while a tab is hidden. */
+html.page-hidden .flame { animation-play-state: paused; }

@@ -3,17 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
     <title>Ordina Online | Hata San Bologna</title>
     <link rel="alternate" hreflang="it" href="ordina.html">
     <link rel="alternate" hreflang="en" href="en/order.html">
     <link rel="alternate" hreflang="x-default" href="ordina.html">
     <meta name="description" content="Ordina online Take Away e Delivery da Hata San a Bologna: Sushi, Tartare, Sashimi, Uramaki, Wagyu A5 e specialità alla griglia Robatayaki. Consegna gratuita entro 5 km.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/cinzel-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/booking-launcher.css">
     <link rel="stylesheet" href="navigation.css">
     <link rel="stylesheet" href="fire-background.css">
     <script src="navigation.js" defer></script>
+    <script src="booking.js" defer></script>
     <style>
+        /* Reserve the populated category row and keep the footer below the fold during parsing. */
+        #category-nav { min-height: 38.5px; }
+        main { min-height: 100vh; }
+        @media (min-width: 768px) { #category-nav { min-height: 38px; } }
+
         :root {
             --bg-dark: #000000;
             --text-light: #f5f5f5;
@@ -91,6 +102,8 @@
             .btn-outline, .btn-outline::before, .dish-card, .cat-pill { transition: none; }
         }
     </style>
+    <!-- Preserve the cascade order of the former runtime-generated utilities. -->
+    <link rel="stylesheet" href="assets/tailwind.css">
 </head>
 <body id="inizio">
 
@@ -124,7 +137,7 @@
         </div>
         
         <a href="index.html" aria-label="Hata San — homepage" class="w-1/3 flex justify-center">
-            <img src="img/hatasan-logo-orizzontale.svg" onerror="this.src='https://www.hatasanrestaurant.it/wp-content/uploads/2025/03/Livello_1.svg'" alt="Hata San" class="h-8 md:h-10 w-auto filter drop-shadow-md">
+            <img width="278" height="89" src="img/hatasan-logo-orizzontale.svg" alt="Hata San" class="h-8 md:h-10 w-auto filter drop-shadow-md">
         </a>
         
         <div class="nav-actions w-1/3 flex justify-end gap-3 md:gap-6 items-center">
@@ -133,7 +146,7 @@
                 <a href="en/order.html" lang="en" hreflang="en" data-language-link aria-label="Read in English">EN</a>
             </div>
             <a href="ordina.html" aria-current="page" class="nav-order hidden sm:block text-[10px] md:text-xs tracking-[0.2em] uppercase border-b border-[var(--accent-gold)] text-[var(--accent-gold)] transition-all py-1">Ordina Ora</a>
-            <a href="contatti.html" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
+            <a href="#gstpln_openWidget" class="nav-booking btn-outline text-[10px] md:text-xs px-3 py-2 md:px-6 md:py-3">Prenota</a>
         </div>
         <div id="mobile-menu" hidden>
             <a href="menu.html">Il nostro menu</a>
@@ -727,12 +740,12 @@
             return '€ ' + num.toFixed(2).replace('.', ',');
         }
 
-        document.addEventListener('DOMContentLoaded', () => {
-            renderCategoryNav();
-            renderMenu();
-            renderCart();
-            initScrollSpy();
-        });
+        // All target elements precede this script: render before the first paint,
+        // without waiting for deferred navigation/booking scripts.
+        renderCategoryNav();
+        renderMenu();
+        renderCart();
+        initScrollSpy();
 
         function renderCategoryNav() {
             const nav = document.getElementById('category-nav');

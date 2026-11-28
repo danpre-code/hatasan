@@ -1,0 +1,176 @@
+[
+  {
+    "input": "img/carbone_binchotan.jpg",
+    "width": 2560,
+    "height": 1707,
+    "bytes": 473191,
+    "outputs": [
+      {
+        "path": "assets/img/carbone_binchotan-480.webp",
+        "width": 480,
+        "bytes": 17454
+      },
+      {
+        "path": "assets/img/carbone_binchotan-960.webp",
+        "width": 960,
+        "bytes": 50660
+      },
+      {
+        "path": "assets/img/carbone_binchotan-1440.webp",
+        "width": 1440,
+        "bytes": 88986
+      }
+    ]
+  },
+  {
+    "input": "img/cucina.jpg",
+    "width": 1365,
+    "height": 2048,
+    "bytes": 1087346,
+    "outputs": [
+      {
+        "path": "assets/img/cucina-480.webp",
+        "width": 480,
+        "bytes": 20098
+      },
+      {
+        "path": "assets/img/cucina-960.webp",
+        "width": 960,
+        "bytes": 68690
+      },
+      {
+        "path": "assets/img/cucina-1365.webp",
+        "width": 1365,
+        "bytes": 198328
+      }
+    ]
+  },
+  {
+    "input": "img/cucina_contemporanea.jpg",
+    "width": 1365,
+    "height": 2048,
+    "bytes": 348600,
+    "outputs": [
+      {
+        "path": "assets/img/cucina_contemporanea-480.webp",
+        "width": 480,
+        "bytes": 20516
+      },
+      {
+        "path": "assets/img/cucina_contemporanea-960.webp",
+        "width": 960,
+        "bytes": 52962
+      },
+      {
+        "path": "assets/img/cucina_contemporanea-1365.webp",
+        "width": 1365,
+        "bytes": 87812
+      }
+    ]
+  },
+  {
+    "input": "img/giardino.jpg",
+    "width": 1707,
+    "height": 2560,
+    "bytes": 709220,
+    "outputs": [
+      {
+        "path": "assets/img/giardino-480.webp",
+        "width": 480,
+        "bytes": 59622
+      },
+      {
+        "path": "assets/img/giardino-960.webp",
+        "width": 960,
+        "bytes": 163064
+      },
+      {
+        "path": "assets/img/giardino-1440.webp",
+        "width": 1440,
+        "bytes": 274796
+      }
+    ]
+  },
+  {
+    "input": "img/interno.webp",
+    "width": 575,
+    "height": 776,
+    "bytes": 465296,
+    "outputs": [
+      {
+        "path": "assets/img/interno-480.webp",
+        "width": 480,
+        "bytes": 35748
+      },
+      {
+        "path": "assets/img/interno-575.webp",
+        "width": 575,
+        "bytes": 54428
+      }
+    ]
+  },
+  {
+    "input": "img/robata-2.webp",
+    "width": 1080,
+    "height": 720,
+    "bytes": 43040,
+    "outputs": [
+      {
+        "path": "assets/img/robata-2-480.webp",
+        "width": 480,
+        "bytes": 9216
+      },
+      {
+        "path": "assets/img/robata-2-960.webp",
+        "width": 960,
+        "bytes": 21390
+      },
+      {
+        "path": "assets/img/robata-2-1080.webp",
+        "width": 1080,
+        "bytes": 27796
+      }
+    ]
+  },
+  {
+    "input": "img/robata.webp",
+    "width": 575,
+    "height": 780,
+    "bytes": 441372,
+    "outputs": [
+      {
+        "path": "assets/img/robata-480.webp",
+        "width": 480,
+        "bytes": 27106
+      },
+      {
+        "path": "assets/img/robata-575.webp",
+        "width": 575,
+        "bytes": 38984
+      }
+    ]
+  },
+  {
+    "input": "img/sushi.jpg",
+    "width": 2560,
+    "height": 1707,
+    "bytes": 271863,
+    "outputs": [
+      {
+        "path": "assets/img/sushi-480.webp",
+        "width": 480,
+        "bytes": 9826
+      },
+      {
+        "path": "assets/img/sushi-960.webp",
+        "width": 960,
+        "bytes": 26372
+      },
+      {
+        "path": "assets/img/sushi-1440.webp",
+        "width": 1440,
+        "bytes": 45402
+      }
+    ]
+  }
+]

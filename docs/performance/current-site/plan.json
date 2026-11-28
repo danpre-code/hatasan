@@ -1,0 +1,26 @@
+{
+  "outputRoot": "/Users/davide/Documents/projects/HataSun/docs/performance/current-site",
+  "repeats": 3,
+  "pages": [
+    {
+      "id": "root",
+      "url": "https://www.hatasanrestaurant.it/"
+    },
+    {
+      "id": "home",
+      "url": "https://www.hatasanrestaurant.it/home/"
+    },
+    {
+      "id": "menu",
+      "url": "https://www.hatasanrestaurant.it/menu/"
+    },
+    {
+      "id": "contatti",
+      "url": "https://www.hatasanrestaurant.it/contatti/"
+    },
+    {
+      "id": "take-away",
+      "url": "https://www.hatasanrestaurant.it/take-away/"
+    }
+  ]
+}
