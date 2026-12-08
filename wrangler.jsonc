@@ -1,18 +1,49 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "hatasan",
-  "workers_dev": true,
-  "preview_urls": false,
-  "compatibility_date": "2026-11-25",
-  "assets": {
-    "directory": "./dist",
-    "html_handling": "none",
-    "not_found_handling": "404-page",
-    "binding": "ASSETS",
-    "run_worker_first": [
-      "/video/hero.mp4",
-      "/assets/video/hero-mobile.mp4"
-    ]
-  },
-  "main": "workers/video-range.mjs"
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "hatasan",
+	"workers_dev": true,
+	"preview_urls": false,
+	"compatibility_date": "2026-11-25",
+	"assets": {
+		"directory": "./dist",
+		"html_handling": "none",
+		"not_found_handling": "404-page",
+		"binding": "ASSETS",
+		"run_worker_first": [
+			"/video/hero.mp4",
+			"/assets/video/hero-mobile.mp4",
+			"/api/*",
+			"/staff",
+			"/staff/*",
+			"/staff.html",
+			"/media/*"
+		]
+	},
+	"main": "workers/video-range.mjs",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "hatasan-orders",
+			"database_id": "c97e924e-102c-481b-a9c1-c9e3d01ca7bd",
+			"migrations_dir": "migrations"
+		}
+	],
+	"r2_buckets": [
+		{
+			"binding": "IMAGES",
+			"bucket_name": "hatasan-menu-images"
+		}
+	],
+	"triggers": {
+		"crons": [
+			"* * * * *"
+		]
+	},
+	"vars": {
+		"RESTAURANT_EMAIL": "hatasanbologna@gmail.com",
+		"PUBLIC_ORIGIN": "https://hatasan.temp1234.workers.dev",
+		"ACCESS_ISSUER": "https://green-waterfall-fe64.cloudflareaccess.com",
+		"STAFF_EMAILS": "davidevirgilio91@gmail.com",
+		"ACCESS_AUD": "5656b7f87ccd55357532255afc1de90d8404aa43288ee397087b938a1c5fc7cc"
+	}
 }

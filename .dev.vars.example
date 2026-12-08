@@ -1,0 +1,12 @@
+# Copy to .dev.vars for local Wrangler; never commit real secrets.
+PUBLIC_ORIGIN="http://localhost:8787"
+RESTAURANT_EMAIL="hatasanbologna@gmail.com"
+ACCESS_ISSUER="https://YOUR-TEAM.cloudflareaccess.com"
+ACCESS_AUD="YOUR-STAFF-APPLICATION-AUDIENCE"
+STAFF_EMAILS="staff@example.com"
+RESEND_FROM="Hata San <ordini@YOUR-VERIFIED-DOMAIN>"
+RESEND_API_KEY=""
+RESEND_WEBHOOK_SECRET=""
+TELEGRAM_BOT_TOKEN=""
+TELEGRAM_CHAT_ID=""
+GEOAPIFY_API_KEY=""

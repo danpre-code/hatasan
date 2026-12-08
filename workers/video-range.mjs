@@ -1,7 +1,11 @@
+import {handleOrders, drain} from './orders-api.mjs';
 // Static Assets ignores Range. Route only the two hero MP4s through this Worker
 // so browsers that require byte ranges (including Safari) can play them.
 export default {
-    async fetch(request, env) {
+    async scheduled(event, env, ctx) { ctx.waitUntil(drain(env)); },
+    async fetch(request, env, ctx) {
+        const handled = await handleOrders(request, env, ctx);
+        if (handled) return handled;
         const pathname = new URL(request.url).pathname;
         if (!['/video/hero.mp4', '/assets/video/hero-mobile.mp4'].includes(pathname)) {
             return env.ASSETS.fetch(request);

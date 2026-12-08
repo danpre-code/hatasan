@@ -7,20 +7,11 @@
     };
     const themeUrl = new URL('booking.css', document.currentScript.src).href;
     const english = document.documentElement.lang.startsWith('en');
-    const label = english ? 'Reserve a Table' : 'Prenota un tavolo';
-    const launcher = document.createElement('button');
-    launcher.type = 'button';
-    launcher.className = 'booking-launcher';
-    launcher.setAttribute('data-booking-trigger', '');
-    launcher.setAttribute('aria-label', label);
-    // Same table symbol and label as Guestplan's floating control.
-    launcher.innerHTML = '<svg viewBox="0 0 500 500" aria-hidden="true"><path fill="currentColor" d="M437.5 112.5v275h21.26C484.8 348.05 500 300.81 500 250s-15.2-98.05-41.24-137.5zM112.5 62.5h275V41.24C348.05 15.2 300.81 0 250 0s-98.05 15.2-137.5 41.24zM112.5 112.5h275v275h-275zM387.5 437.5h-275v21.26C151.95 484.8 199.19 500 250 500s98.05-15.2 137.5-41.24zM62.5 387.5v-275H41.24C15.2 151.95 0 199.19 0 250s15.2 98.05 41.24 137.5z"/></svg><span></span>';
-    launcher.querySelector('span').textContent = label;
     const status = document.createElement('div');
     status.className = 'booking-status';
     status.setAttribute('role', 'status');
     status.hidden = true;
-    document.body.append(launcher, status);
+    document.body.append(status);
     let loading;
     let opening = false;
     function loadWidget() {
@@ -32,6 +23,12 @@
             const fail = () => { clearTimeout(timer); reject(new Error('Guestplan unavailable')); };
             const check = () => {
                 const root = document.getElementById('gstpln-widget-host')?.shadowRoot;
+                if (root && !root.querySelector('[data-hatasan-hide-launcher]')) {
+                    const style = document.createElement('style');
+                    style.setAttribute('data-hatasan-hide-launcher', '');
+                    style.textContent = '.gp-widget--fab { display: none !important; }';
+                    root.appendChild(style);
+                }
                 if (root && !root.querySelector('[data-hatasan-theme]')) {
                     // Optional overrides depend on Guestplan's internal selectors.
                     const theme = document.createElement('link');
@@ -68,13 +65,11 @@
     async function openWidget() {
         if (opening) return;
         opening = true;
-        launcher.setAttribute('aria-busy', 'true');
         status.hidden = false;
         status.textContent = english ? 'Loading reservations…' : 'Caricamento prenotazioni…';
         try {
             await loadWidget();
             window._gstpln.openWidget();
-            launcher.hidden = true;
             status.hidden = true;
         } catch {
             status.replaceChildren(document.createTextNode(english ? 'Reservations unavailable. Retry or ' : 'Prenotazioni non disponibili. Riprova oppure '));
@@ -84,7 +79,6 @@
             status.appendChild(contact);
         } finally {
             opening = false;
-            launcher.removeAttribute('aria-busy');
         }
     }
     document.addEventListener('click', event => {

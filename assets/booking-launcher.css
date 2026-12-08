@@ -1,24 +1,8 @@
-.booking-launcher {
-    position: fixed; right: 16px; bottom: 16px; z-index: 2147483647;
-    display: flex; align-items: center; gap: 8px; height: 48px; padding: 10px 14px 10px 12px;
-    border: 1px solid #c5a059; border-radius: 64px; background: #191919; color: #fff;
-    font: 700 14px/1.5 Arial, sans-serif; text-transform: uppercase; cursor: pointer;
-    box-shadow: 0 4px 6px rgb(0 0 0 / 50%);
-}
-.booking-launcher svg { width: 24px; height: 24px; }
-.booking-launcher:hover { background: #343434; }
-.booking-launcher:focus-visible { outline: 2px solid #c5a059; outline-offset: 2px; }
-.booking-launcher[hidden], .booking-status[hidden] { display: none; }
-.booking-launcher[aria-busy="true"] { cursor: progress; }
+.booking-status[hidden] { display: none; }
 .booking-status {
-    position: fixed; right: 16px; bottom: 76px; z-index: 2147483647;
+    position: fixed; right: 16px; top: 80px; z-index: 2147483647;
     max-width: min(340px, calc(100vw - 32px)); padding: 12px 16px;
     background: #191919; color: #f2f2f2; border: 1px solid #c5a059;
     font: 14px/1.5 Arial, sans-serif; border-radius: 6px;
 }
 .booking-status a { color: #c5a059; text-decoration: underline; }
-@media (max-width: 479px) {
-    .booking-launcher { height: 40px; padding: 10px; gap: 6px; }
-    .booking-launcher svg { width: 20px; height: 20px; }
-    .booking-status { bottom: 68px; }
-}
