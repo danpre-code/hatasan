@@ -79,7 +79,7 @@ npx wrangler secret put GEOAPIFY_API_KEY
 
 ## 7. GitHub e prima pubblicazione
 
-Il workflow `.github/workflows/deploy.yml` esegue test, verifica configurazione, build, migrazioni remote e deploy. I secret GitHub esistenti `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` devono appartenere allo stesso account. Al token servono anche permessi D1 Edit e R2 Storage Edit per i nuovi binding, oltre ai permessi Workers già presenti.
+Il workflow `.github/workflows/deploy.yml` esegue test, verifica configurazione, build, controllo account e accesso D1 con una query di sola lettura, migrazioni remote e deploy. Il controllo confronta il secret account con `account_id` nel progetto e mostra solo l’ID pubblico del token, mai il suo valore segreto. I secret GitHub esistenti `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` devono appartenere allo stesso account. Al token servono anche permessi D1 Edit e R2 Storage Edit per i nuovi binding, oltre ai permessi Workers già presenti.
 
 **Prima del primo push su main**, creare D1/R2 e inserire l'UUID reale. Finché resta l'UUID segnaposto il workflow si ferma prima del deploy, mantenendo online la versione precedente. Se la pubblicazione è gestita anche da Workers Builds, evitare due pipeline concorrenti e usare gli stessi comandi di test/migrazione prima del deploy.
 
