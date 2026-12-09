@@ -10,3 +10,7 @@ RESEND_WEBHOOK_SECRET=""
 TELEGRAM_BOT_TOKEN=""
 TELEGRAM_CHAT_ID=""
 GEOAPIFY_API_KEY=""
+
+# Optional demonstration mode: only this test email can submit an order.
+DEMO_MODE="false"
+DEMO_EMAIL=""

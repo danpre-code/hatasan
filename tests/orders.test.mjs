@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import worker from '../workers/video-range.mjs';
 import {catalogue} from '../workers/orders-api.mjs';
 import {availability,validateSelection,validateSettings,instants,rome,calculateOrder} from '../workers/order-core.mjs';
-import {dispatchOne,drain,resendWebhook} from '../workers/notifications.mjs';
+import {dispatchOne,drain,resendWebhook,notificationPayload} from '../workers/notifications.mjs';
 import {database,settings,identity,environment} from './helpers.mjs';
 const db=database(),env=environment(db),auth=await identity(),token=await auth.token();env.PUBLIC_ORIGIN='https://example.test';
 const tasks=[];const ctx={waitUntil(p){tasks.push(p);}};
@@ -137,4 +137,34 @@ test('expired worker lease recovers email but holds ambiguous Telegram without d
  for(const n of [telegram,email])db.sqlite.prepare("UPDATE notifications SET status='processing',lease_until=0 WHERE id=?").run(n.id);
  const before=telegramCalls.length;await dispatchOne(env,telegram.id);assert.equal(telegramCalls.length,before);assert.equal(db.sqlite.prepare('SELECT status FROM notifications WHERE id=?').get(telegram.id).status,'unknown');
  await dispatchOne(env,email.id);assert.equal(db.sqlite.prepare('SELECT status FROM notifications WHERE id=?').get(email.id).status,'sent');
+});
+
+test('demo rejects other recipients, marks saved orders and pins email routing across production migration',async()=>{
+ const previous={mode:env.DEMO_MODE,email:env.DEMO_EMAIL,from:env.RESEND_FROM};
+ env.DEMO_MODE='true';env.DEMO_EMAIL='davide@fosburyalpha.com';env.RESEND_FROM='Hata San Demo <onboarding@resend.dev>';
+ try{
+  const before=db.sqlite.prepare('SELECT COUNT(*) AS n FROM orders').get().n;
+  const denied=await request('/api/orders',await input({demo:false}),{headers:{'Idempotency-Key':crypto.randomUUID()}});
+  assert.equal(denied.status,403);assert.equal(denied.data.code,'DEMO_EMAIL_ONLY');assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM orders').get().n,before);
+  const menu=(await request('/api/menu')).data;assert.equal(menu.demo,true);assert.ok(!JSON.stringify(menu).includes(env.DEMO_EMAIL));
+  const value=await input({language:'en'});value.customer.email=env.DEMO_EMAIL;
+  const key=crypto.randomUUID(),created=await request('/api/orders',value,{headers:{'Idempotency-Key':key}});
+  assert.equal(created.status,201);assert.equal(created.data.order.is_demo,true);assert.match(created.data.order.number,/^DEMO-HS-/);
+  await Promise.all(tasks.splice(0));
+  for(const channel of ['restaurant_email','customer_email']){
+   const call=resendCalls.find(c=>c.headers['Idempotency-Key']===created.data.order.id+'_'+channel),payload=JSON.parse(call.body);
+   assert.deepEqual(payload.to,[env.DEMO_EMAIL]);assert.match(payload.subject,/^\[DEMO\]/);assert.ok(!payload.text.includes('automatically accepted'));
+  }
+  const listing=(await request('/api/staff/orders',undefined,{staff:true})).data.orders;
+  assert.equal(listing.find(o=>o.id===created.data.order.id).is_demo,1);
+  const saved=db.sqlite.prepare('SELECT * FROM orders WHERE id=?').get(created.data.order.id),items=db.sqlite.prepare('SELECT * FROM order_items WHERE order_id=?').all(saved.id);
+  env.DEMO_MODE='false';
+  const later=notificationPayload('restaurant_email',saved,items,{...env,RESTAURANT_EMAIL:'real-restaurant@example.com'});
+  assert.deepEqual(later.to,['davide@fosburyalpha.com']);assert.match(later.subject,/^\[DEMO\]/);
+  const replay=await request('/api/orders',value,{headers:{'Idempotency-Key':key}});assert.equal(replay.data.order.is_demo,true);assert.equal(replay.data.order.id,saved.id);await Promise.all(tasks.splice(0));
+ }finally{
+  if(previous.mode===undefined)delete env.DEMO_MODE;else env.DEMO_MODE=previous.mode;
+  if(previous.email===undefined)delete env.DEMO_EMAIL;else env.DEMO_EMAIL=previous.email;
+  env.RESEND_FROM=previous.from;
+ }
 });

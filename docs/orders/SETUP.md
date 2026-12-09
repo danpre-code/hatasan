@@ -1,6 +1,6 @@
 # Configurare il sistema ordini
 
-Implementazione locale per il Worker esistente `hatasan`. Il dominio attuale è `https://hatasan.temp1234.workers.dev`. Nessuna risorsa remota è stata creata e nessun deploy è stato eseguito durante l'implementazione. La pubblicazione GitHub resta automatica dopo la configurazione iniziale qui sotto.
+Implementazione locale per il Worker esistente `hatasan`. Il dominio attuale è `https://hatasan.temp1234.workers.dev`. La configurazione iniziale di D1, R2 e Cloudflare Access è stata eseguita dal titolare e la prima pubblicazione GitHub è riuscita l’8 dicembre 2026. Gli ordini sono ancora disabilitati durante il collaudo; Resend, Telegram e verifica indirizzi restano da configurare. I passaggi seguenti documentano la configurazione, da non ripetere sulle risorse già create.
 
 ## 1. Database e foto (una volta sola)
 
@@ -45,6 +45,16 @@ Aggiungere in Resend un webhook pubblico verso:
 `https://hatasan.temp1234.workers.dev/api/webhooks/resend`
 
 Sottoscrivere almeno `email.sent`, `email.delivered`, `email.delivery_delayed`, `email.failed`, `email.bounced`, `email.complained` ed eventuale `email.suppressed` se disponibile. Copiare il signing secret `whsec_…`. Il webhook verifica la firma Svix sul corpo originale e la finestra temporale; gli ID evento sono univoci per i replay. L'endpoint non deve essere incluso nell'applicazione Access.
+
+### Dimostrazione senza DNS del mittente
+
+Per la dimostrazione richiesta, la configurazione locale usa `DEMO_MODE="true"`, `DEMO_EMAIL="davide@fosburyalpha.com"` e `RESEND_FROM="Hata San Demo <onboarding@resend.dev>"`. L’indirizzo demo è quello confermato dall’utente come email del suo account Resend. Il mittente di prova può inviare solo a tale account: [restrizione Resend](https://resend.com/docs/knowledge-base/403-error-resend-dev-domain).
+
+Il server accetta nuovi ordini demo solo con quell’email cliente; non basta modificare il frontend per aggirare il controllo. Conferma e notifiche sono marcate DEMO e il numero inizia con `DEMO-HS-`. La casella demo riceve entrambe le email, anche se `RESTAURANT_EMAIL` conserva il destinatario operativo. La scelta demo e la casella destinataria sono salvate nelle regole dell’ordine: il successivo passaggio al dominio reale non deve inviare i vecchi ordini demo al ristorante. Non occorrono nuove tabelle o migrazioni.
+
+La chiave `RESEND_API_KEY` e il signing secret `RESEND_WEBHOOK_SECRET` vanno impostati come segreti Cloudflare. Prima delle prove bisogna pubblicare la configurazione demo e configurare gli orari, inizialmente con il solo ritiro; gli ordini restano disabilitati finché lo staff non completa questi passaggi.
+
+Per l’uso reale: verificare un dominio mittente, cambiare `RESEND_FROM`, controllare `RESTAURANT_EMAIL` e impostare `DEMO_MODE="false"`. Collegare il dominio web comporta anche l’aggiornamento di `PUBLIC_ORIGIN`, percorsi Access, webhook Resend e link Telegram. Conservare il database e i dettagli storici; non reinviare le notifiche dei vecchi ordini di prova come ordini reali.
 
 ## 4. Telegram
 

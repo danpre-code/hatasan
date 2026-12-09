@@ -44,7 +44,10 @@
 		"PUBLIC_ORIGIN": "https://hatasan.temp1234.workers.dev",
 		"ACCESS_ISSUER": "https://green-waterfall-fe64.cloudflareaccess.com",
 		"STAFF_EMAILS": "davidevirgilio91@gmail.com",
-		"ACCESS_AUD": "5656b7f87ccd55357532255afc1de90d8404aa43288ee397087b938a1c5fc7cc"
+		"ACCESS_AUD": "5656b7f87ccd55357532255afc1de90d8404aa43288ee397087b938a1c5fc7cc",
+		"DEMO_MODE": "true",
+		"DEMO_EMAIL": "davide@fosburyalpha.com",
+		"RESEND_FROM": "Hata San Demo <onboarding@resend.dev>"
 	},
 	"account_id": "95097bca255b07b269ead667179ebb79"
 }

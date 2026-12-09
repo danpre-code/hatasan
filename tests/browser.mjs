@@ -7,6 +7,12 @@ import puppeteer from 'puppeteer-core';
 import worker from '../workers/video-range.mjs';
 import {database,settings,identity,environment} from './helpers.mjs';
 import {rome,addDays} from '../workers/order-core.mjs';
+// Pin only the test clock to lunchtime, keeping timers real. This makes ASAP reproducible at night.
+const NativeDate=globalThis.Date,realStart=NativeDate.now(),testStart=NativeDate.parse('2026-12-08T11:00:00Z');
+globalThis.Date=class extends NativeDate{
+ constructor(...args){super(...(args.length?args:[testStart+NativeDate.now()-realStart]));}
+ static now(){return testStart+NativeDate.now()-realStart;}
+};
 const db=database();settings(db,{delivery:{enabled:true,minimumCents:3000,feeCents:0,radiusKm:5,latitude:44.48,longitude:11.36}});
 const env=environment(db),auth=await identity(),token=await auth.token();
 const pending=new Set(),ctx={waitUntil(p){pending.add(p);p.finally(()=>pending.delete(p));}};
@@ -35,6 +41,13 @@ const browser=await puppeteer.launch({executablePath:process.env.CHROME_PATH||'/
 const errors=[];
 async function page(width,height,staff=false){
  const p=await browser.newPage();p.setDefaultTimeout(20000);const wait=p.waitForFunction.bind(p);p.waitForFunction=async(fn,options,...args)=>{await p.bringToFront();return wait(fn,{polling:100,...options},...args);};const click=p.click.bind(p);p.click=async(...args)=>{await p.bringToFront();return click(...args);};await p.setViewport({width,height,deviceScaleFactor:1,isMobile:width<600,hasTouch:true});
+ await p.evaluateOnNewDocument(start=>{
+  const NativeDate=globalThis.Date,realStart=NativeDate.now();
+  globalThis.Date=class extends NativeDate{
+   constructor(...args){super(...(args.length?args:[start+NativeDate.now()-realStart]));}
+   static now(){return start+NativeDate.now()-realStart;}
+  };
+ },Date.now());
  if(staff)await p.setExtraHTTPHeaders({'Cf-Access-Jwt-Assertion':token});
  p.on('pageerror',e=>errors.push(e.message));await p.setRequestInterception(true);
  p.on('request',r=>{if(r.url().startsWith('http://localhost:4199')||r.url().startsWith('data:'))r.continue();else r.abort();});return p;
@@ -86,6 +99,15 @@ try{
  const saved=db.sqlite.prepare("SELECT choice,estimate FROM orders WHERE email='asap@example.com'").get();assert.equal(saved.choice,'asap');assert.equal(saved.estimate,null);console.log('PASS mobile ASAP with persisted choice and null estimate');
  await two.setOfflineMode(true);await two.evaluate(()=>poll());assert.match(await two.$eval('#status',e=>e.textContent),/interrotta/);await two.setOfflineMode(false);await two.evaluate(()=>poll());await two.waitForFunction(()=>document.querySelector('#status').textContent.includes('Connesso'));assert.match(await two.$eval('#status',e=>e.textContent),/Connesso/);console.log('PASS tablet connection recovery');
  await asap.setOfflineMode(true);await asap.evaluate(()=>loadOrderMenu());assert.match(await asap.$eval('#catalogue-status',e=>e.textContent),/last saved menu/);assert.equal(await asap.$$eval('.dish-card',e=>e.length),133);await asap.setOfflineMode(false);console.log('PASS last valid menu for offline browsing');
+ // Demo mode is visible and rejects unintended recipients before saving.
+ env.DEMO_MODE='true';env.DEMO_EMAIL='demo@example.com';
+ const demo=await page(390,844);pages.push(demo);await demo.goto('http://localhost:4199/en/order.html');await demo.waitForFunction(()=>document.querySelector('#catalogue-status').textContent.includes('DEMO'));await demo.waitForFunction(()=>document.querySelector('#order-date option'));
+ await demo.evaluate(()=>{const date=document.querySelector('#order-date');date.value=date.options[date.options.length-1].value;populateOrderSlots();updateQty('ant-1',1);});await demo.evaluate(()=>openCheckoutModal());
+ await demo.type('#cust-name','Demo test');await demo.type('#cust-email','wrong@example.com');await demo.type('#cust-phone','3331234567');const beforeDemo=db.sqlite.prepare('SELECT COUNT(*) AS n FROM orders').get().n;
+ await demo.click('#checkout-form button[type=submit]');await demo.waitForFunction(()=>document.querySelector('#checkout-error').textContent.includes('DEMO'));assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM orders').get().n,beforeDemo);
+ await demo.$eval('#cust-email',e=>e.value='demo@example.com');await demo.click('#checkout-form button[type=submit]');await demo.waitForSelector('#order-confirmation:not([hidden])');
+ assert.match(await demo.$eval('#order-confirmation',e=>e.textContent),/No real order/);assert.match(await demo.$eval('#order-confirmation h2',e=>e.textContent),/DEMO-HS-/);await demo.screenshot({path:out+'/demo-confirmation-en-390.png',fullPage:false});
+ delete env.DEMO_MODE;delete env.DEMO_EMAIL;console.log('PASS demo email restriction, visible test confirmation and no real-order acceptance');
  // Regression smoke for the existing bilingual static pages, with booking/navigation scripts intact.
  const smoke=await page(390,900);pages.push(smoke);
  for(const width of [390,1440]){

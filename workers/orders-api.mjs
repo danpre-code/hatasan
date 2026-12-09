@@ -1,3 +1,4 @@
+import {demoEnabled,demoRulesForOrder,storedDemo} from './demo.mjs';
 import {readLimited} from './request-body.mjs';
 import staffPage from './staff-page.mjs';
 import {HttpError,assert,textField,validateSettings,availability,calculateOrder,validateSelection,distanceKm,rome,addDays} from './order-core.mjs';
@@ -25,7 +26,7 @@ async function receipt(env,order) {
  const items=(await env.DB.prepare('SELECT dish_id,name_it,name_en,price_cents,quantity,note,allergens FROM order_items WHERE order_id=? ORDER BY rowid').bind(order.id).all()).results;
  // Never return the idempotency key or internal notification payloads in customer responses.
  const {id,number,created_at,language,mode,requested_date,requested_time,choice,estimate,customer_name,email,phone,address,directions,notes,subtotal_cents,delivery_cents,total_cents}=order;
- return {id,number,created_at,language,mode,requested_date,requested_time,choice,estimate,customer_name,email,phone,address,directions,notes,subtotal_cents,delivery_cents,total_cents,items};
+ return {id,number,created_at,language,mode,requested_date,requested_time,choice,estimate,customer_name,email,phone,address,directions,notes,subtotal_cents,delivery_cents,total_cents,items,is_demo:storedDemo(order).demo};
 }
 async function deliveryCheck(order,settings,env) {
  if(order.mode!=='delivery')return null;
@@ -47,11 +48,12 @@ async function createOrder(request,env,ctx) {
  const requestHash=await hash(JSON.stringify(stable(input)));
  const existing=await env.DB.prepare('SELECT * FROM orders WHERE idempotency_key=?').bind(key).first();
  if(existing){assert(existing.request_hash===requestHash,'IDEMPOTENCY_CONFLICT','Il tentativo salvato ha dati diversi / saved attempt contains different data',409);ctx.waitUntil(drain(env,existing.id));return json({order:await receipt(env,existing),replayed:true});}
- const cat=await catalogue(env),order=calculateOrder(input,cat,cat.settings),delivery=await deliveryCheck(order,cat.settings,env);
+ const cat=await catalogue(env),order=calculateOrder(input,cat,cat.settings);
+ const demo=demoRulesForOrder(env,order),delivery=await deliveryCheck(order,cat.settings,env);
  // Recheck the clock after a potentially slow address lookup.
  order.selection=validateSelection(cat.settings,order.mode,input.selection,new Date());
- const id=crypto.randomUUID(),now=new Date().toISOString(),number=`HS-${rome().date.replaceAll('-','')}-${id.replaceAll('-','').slice(0,12).toUpperCase()}`;
- const fields={id,number,idempotency_key:key,request_hash:requestHash,created_at:now,language:order.language,mode:order.mode,requested_date:order.selection.date,requested_time:order.selection.time,choice:order.selection.choice,estimate:order.selection.estimate,customer_name:order.customer.name,email:order.customer.email,phone:order.customer.phone,address:order.customer.address,directions:order.customer.directions,notes:order.notes,subtotal_cents:order.subtotal,delivery_cents:order.delivery,total_cents:order.total,rules_json:JSON.stringify({revision:cat.revision,delivery,settings:cat.settings})};
+ const id=crypto.randomUUID(),now=new Date().toISOString(),number=`${demo.demo?'DEMO-':''}HS-${rome().date.replaceAll('-','')}-${id.replaceAll('-','').slice(0,12).toUpperCase()}`;
+ const fields={id,number,idempotency_key:key,request_hash:requestHash,created_at:now,language:order.language,mode:order.mode,requested_date:order.selection.date,requested_time:order.selection.time,choice:order.selection.choice,estimate:order.selection.estimate,customer_name:order.customer.name,email:order.customer.email,phone:order.customer.phone,address:order.customer.address,directions:order.customer.directions,notes:order.notes,subtotal_cents:order.subtotal,delivery_cents:order.delivery,total_cents:order.total,rules_json:JSON.stringify({revision:cat.revision,delivery,settings:cat.settings,...demo})};
  const statements=[env.DB.prepare(`INSERT INTO orders(${Object.keys(fields).join(',')}) SELECT ${Object.keys(fields).map(()=>'?').join(',')} FROM meta WHERE id=1 AND revision=? ON CONFLICT(idempotency_key) DO NOTHING`).bind(...Object.values(fields),cat.revision)];
  for(const i of order.items)statements.push(env.DB.prepare(`INSERT INTO order_items(order_id,dish_id,name_it,name_en,description_it,description_en,allergens,price_cents,quantity,note) SELECT ?,?,?,?,?,?,?,?,?,? WHERE EXISTS(SELECT 1 FROM orders WHERE id=?)`).bind(id,i.id,i.name_it,i.name_en,i.description_it,i.description_en,i.allergens,i.price_cents,i.quantity,i.note,id));
  for(const channel of ['restaurant_email','customer_email','telegram'])statements.push(env.DB.prepare('INSERT INTO notifications(id,order_id,channel) SELECT ?,?,? WHERE EXISTS(SELECT 1 FROM orders WHERE id=?)').bind(id+'_'+channel,id,channel,id));
@@ -108,12 +110,12 @@ async function orders(request,env) {
   const events=(await env.DB.prepare('SELECT seq,order_id FROM order_events WHERE seq>? ORDER BY seq LIMIT 100').bind(Number(since)).all()).results;
   if(!events.length)return json({orders:[],cursor:Number(since),more:false});
   const ids=[...new Set(events.map(e=>e.order_id))];
-  const list=(await env.DB.prepare(`SELECT id,number,created_at,mode,requested_date,requested_time,choice,customer_name,total_cents,seen_at,seen_by FROM orders WHERE id IN (${ids.map(()=>'?').join(',')})`).bind(...ids).all()).results;
+  const list=(await env.DB.prepare(`SELECT id,number,created_at,mode,requested_date,requested_time,choice,customer_name,total_cents,seen_at,seen_by,COALESCE(json_extract(rules_json,'$.demo'),0) AS is_demo FROM orders WHERE id IN (${ids.map(()=>'?').join(',')})`).bind(...ids).all()).results;
   return json({orders:list,cursor:events.at(-1).seq,more:events.length===100});
  }
  const from=u.searchParams.get('from')||rome().date,to=u.searchParams.get('to')||addDays(from,30),after=u.searchParams.get('after')||'';
  assert(/^\d{4}-\d{2}-\d{2}$/.test(from)&&/^\d{4}-\d{2}-\d{2}$/.test(to)&&from<=to&&to<=addDays(from,31),'VALIDATION','Intervallo massimo 31 giorni');
- const result=await env.DB.batch([env.DB.prepare('SELECT COALESCE(MAX(seq),0) AS seq FROM order_events'),env.DB.prepare(`SELECT id,number,created_at,mode,requested_date,requested_time,choice,customer_name,total_cents,seen_at,seen_by FROM orders WHERE requested_date>=? AND requested_date<=? AND (requested_date||created_at||id)>? ORDER BY requested_date,created_at,id LIMIT 101`).bind(from,to,after)]);
+ const result=await env.DB.batch([env.DB.prepare('SELECT COALESCE(MAX(seq),0) AS seq FROM order_events'),env.DB.prepare(`SELECT id,number,created_at,mode,requested_date,requested_time,choice,customer_name,total_cents,seen_at,seen_by,COALESCE(json_extract(rules_json,'$.demo'),0) AS is_demo FROM orders WHERE requested_date>=? AND requested_date<=? AND (requested_date||created_at||id)>? ORDER BY requested_date,created_at,id LIMIT 101`).bind(from,to,after)]);
  const list=result[1].results,more=list.length>100;list.length=Math.min(100,list.length);
  return json({orders:list,cursor:result[0].results[0].seq,next:more?list.at(-1).requested_date+list.at(-1).created_at+list.at(-1).id:null});
 }
@@ -173,9 +175,9 @@ export async function handleOrders(request,env,ctx) {
   }
   assert(env.DB,'DB_CONFIG','Ordini temporaneamente non disponibili / ordering temporarily unavailable',503);
   if(p==='/api/menu'&&request.method==='GET'){
-   const cached=publicMenus.get(env.DB);if(cached&&cached.until>Date.now())return json(cached.value);
+   const cached=publicMenus.get(env.DB);if(cached&&cached.until>Date.now())return json({...cached.value,demo:demoEnabled(env)});
    const c=await catalogue(env);
-   const value={revision:c.revision,categories:c.categories.filter(c=>!c.archived),dishes:c.dishes.filter(d=>!d.archived&&c.categories.some(cat=>cat.id===d.category_id&&!cat.archived)),rules:{minimumCents:c.settings.delivery.minimumCents,feeCents:c.settings.delivery.feeCents,deliveryEnabled:c.settings.delivery.enabled},orderingEnabled:c.settings.confirmed};
+   const value={revision:c.revision,categories:c.categories.filter(c=>!c.archived),dishes:c.dishes.filter(d=>!d.archived&&c.categories.some(cat=>cat.id===d.category_id&&!cat.archived)),rules:{minimumCents:c.settings.delivery.minimumCents,feeCents:c.settings.delivery.feeCents,deliveryEnabled:c.settings.delivery.enabled},orderingEnabled:c.settings.confirmed,demo:demoEnabled(env)};
    publicMenus.set(env.DB,{until:Date.now()+15000,value});return json(value);
   }
   if(p==='/api/availability'&&request.method==='GET'){

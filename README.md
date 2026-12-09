@@ -37,6 +37,6 @@ Configurazione iniziale e GitHub: [docs/orders/SETUP.md](docs/orders/SETUP.md). 
 
 `npm run test:orders` esegue le prove API; `npm run test:orders:browser` include smartphone/tablet in Chrome e provider simulati. Per provare le API usare `npm run db:migrate:local`, `npm run build` e `npm run dev:orders`: il solo server statico non fornisce il database. Le vecchie prove performance del checkout WhatsApp restano una testimonianza della versione precedente, non verificano il nuovo flusso.
 
-Prima di pubblicare serve l’UUID D1 reale in `wrangler.jsonc`; il workflow blocca il deploy con il segnaposto. Non sono state eseguite prove di invio su servizi reali né pubblicazioni durante questa implementazione.
+La prima pubblicazione Cloudflare è riuscita l’8 dicembre 2026: il catalogo online e i reindirizzamenti Access sono stati verificati. Gli ordini restano disabilitati mentre si completano accesso interattivo staff e configurazione dei provider. Le notifiche non sono ancora state provate su destinatari reali. Il workflow controlla account e accesso D1 prima delle migrazioni.
 
 Relazione e procedure: [docs/performance/optimized-site/README.md](docs/performance/optimized-site/README.md).

@@ -1,3 +1,4 @@
+import {storedDemo} from './demo.mjs';
 import {readLimited} from './request-body.mjs';
 import {money,assert} from './order-core.mjs';
 const enc=new TextEncoder();
@@ -19,16 +20,17 @@ export function summary(order,items,lang='it') {
 }
 export function notificationPayload(channel,order,items,env) {
  const internal=channel==='restaurant_email', lang=internal?'it':order.language;
+ const {demo,demoEmail}=storedDemo(order),prefix=demo?'[DEMO] ':'';
  if(channel==='telegram'){
   assert(env.TELEGRAM_BOT_TOKEN&&env.TELEGRAM_CHAT_ID&&/^https:\/\//.test(env.PUBLIC_ORIGIN||''),'NOTIFICATION_CONFIG','Configurare Telegram e PUBLIC_ORIGIN',503);
   const lines=items.map(i=>`${i.quantity} × ${i.name_it}`).join('\n');
-  const message=`Ordine ${order.number} · ${order.mode==='delivery'?'Consegna':'Ritiro'}\n${order.requested_date} · ${order.choice==='asap'?'Il prima possibile (richiesto)':order.requested_time+' (richiesto)'}\n${order.customer_name}\n${lines.length>2600?lines.slice(0,2600)+'\n… riepilogo completo nel dettaglio':lines}\nTotale: ${money(order.total_cents)}\n${env.PUBLIC_ORIGIN.replace(/\/$/,'')}/staff/?order=${order.id}`;
+  const message=`${prefix}Ordine ${order.number} · ${order.mode==='delivery'?'Consegna':'Ritiro'}\n${order.requested_date} · ${order.choice==='asap'?'Il prima possibile (richiesto)':order.requested_time+' (richiesto)'}\n${order.customer_name}\n${lines.length>2600?lines.slice(0,2600)+'\n… riepilogo completo nel dettaglio':lines}\nTotale: ${money(order.total_cents)}\n${env.PUBLIC_ORIGIN.replace(/\/$/,'')}/staff/?order=${order.id}`;
   return {chat_id:env.TELEGRAM_CHAT_ID,text:message.slice(0,4000),link_preview_options:{is_disabled:true}};
  }
  assert(env.RESEND_API_KEY&&env.RESEND_FROM&&env.RESTAURANT_EMAIL,'NOTIFICATION_CONFIG','Configurare Resend, mittente e destinatario interno',503);
- return {from:env.RESEND_FROM,to:[internal?env.RESTAURANT_EMAIL:order.email],
-  subject:internal?`[${order.number}] ${order.mode==='delivery'?'Consegna':'Ritiro'} ${order.requested_date} ${order.choice==='asap'?'Prima possibile':order.requested_time}`:(lang==='en'?`Hata San · Order ${order.number} received`:`Hata San · Ordine ${order.number} ricevuto`),
-  text:(internal?'':lang==='en'?'Your order has been received and automatically accepted. We will contact you if changes are needed. The time is your request, not a guaranteed estimate.\n\n':'Ordine ricevuto e accettato automaticamente. Ti contatteremo in caso di problemi o modifiche. L’orario è una richiesta, non una stima garantita.\n\n')+summary(order,items,lang),
+ return {from:env.RESEND_FROM,to:[demo?demoEmail:internal?env.RESTAURANT_EMAIL:order.email],
+  subject:prefix+(internal?`[${order.number}] ${order.mode==='delivery'?'Consegna':'Ritiro'} ${order.requested_date} ${order.choice==='asap'?'Prima possibile':order.requested_time}`:(lang==='en'?`Hata San · Order ${order.number} received`:`Hata San · Ordine ${order.number} ricevuto`)),
+  text:(demo?(lang==='en'?'DEMONSTRATION ONLY. No real order will be prepared.\n\n':'SOLO DIMOSTRAZIONE. Nessun ordine reale verrà preparato.\n\n'):internal?'':lang==='en'?'Your order has been received and automatically accepted. We will contact you if changes are needed. The time is your request, not a guaranteed estimate.\n\n':'Ordine ricevuto e accettato automaticamente. Ti contatteremo in caso di problemi o modifiche. L’orario è una richiesta, non una stima garantita.\n\n')+summary(order,items,lang),
   tags:[{name:'notification_id',value:order.id+'_'+channel}]};
 }
 async function record(env,n,status,error='',extra={}) {

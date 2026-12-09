@@ -23,7 +23,7 @@ async function loadOrderMenu(){
   const c=await orderApi('/api/menu');if(requestId!==menuRequest)return;orderCatalogue=c;orderOnline=true;menuData=buildOrderMenu(c);
   DELIVERY_FEE=c.rules.feeCents/100;MIN_DELIVERY_ORDER=c.rules.minimumCents/100;
   try{localStorage.setItem('hs-last-menu',JSON.stringify(c));}catch{}
-  document.getElementById('catalogue-status').textContent=c.orderingEnabled?orderT('Ordini online · Orari richiesti, soggetti a eventuali modifiche comunicate dal ristorante.','Online ordering · Requested times; the restaurant will contact you if changes are needed.'):orderT('Menu consultabile. Gli ordini saranno attivati dopo la conferma delle impostazioni da parte del ristorante.','Browse the menu. Ordering will open once the restaurant confirms its settings.');
+  document.getElementById('catalogue-status').textContent=(c.demo?orderT('DEMO · Solo ordini di prova con l’email concordata. ','DEMO · Test orders only, using the agreed email address. '):'')+(c.orderingEnabled?orderT('Ordini online · Orari richiesti, soggetti a eventuali modifiche comunicate dal ristorante.','Online ordering · Requested times; the restaurant will contact you if changes are needed.'):orderT('Menu consultabile. Gli ordini saranno attivati dopo la conferma delle impostazioni da parte del ristorante.','Browse the menu. Ordering will open once the restaurant confirms its settings.'));
  }catch{
   if(requestId!==menuRequest)return;orderOnline=false;
   if(!orderCatalogue){try{orderCatalogue=JSON.parse(localStorage.getItem('hs-last-menu'));if(orderCatalogue)menuData=buildOrderMenu(orderCatalogue);}catch{}}
@@ -54,7 +54,7 @@ function selectionFromForm(){const time=document.getElementById('time-slot-selec
 function selectionLabel(s){return `${serviceMode==='delivery'?orderT('Consegna','Delivery'):orderT('Ritiro in Via Augusto Murri, 77','Pickup at Via Augusto Murri, 77')} · ${s.date} · ${s.choice==='asap'?orderT('Il prima possibile (nessuna stima)','As soon as possible (no estimate)'):s.time+' '+orderT('(richiesto)','(requested)')}`;}
 function checkoutReview(){
  const items=Object.values(cart),subtotal=items.reduce((sum,c)=>sum+Math.round(c.item.price*100)*c.qty,0),fee=serviceMode==='delivery'?Math.round(DELIVERY_FEE*100):0;
- document.getElementById('checkout-review').textContent=[selectionLabel(checkoutSelection),...items.map(c=>`${c.qty} × ${c.item.name} — ${formatPrice(c.item.price*c.qty)}${c.note?'\n  '+c.note:''}`),orderT('Subtotale: ','Subtotal: ')+formatPrice(subtotal/100),orderT('Consegna: ','Delivery: ')+formatPrice(fee/100),orderT('Totale: ','Total: ')+formatPrice((subtotal+fee)/100)].join('\n');
+ document.getElementById('checkout-review').textContent=[...(orderCatalogue?.demo?[orderT('DEMO — ordine di prova, nessuna preparazione reale','DEMO — test order, no real preparation')]:[]),selectionLabel(checkoutSelection),...items.map(c=>`${c.qty} × ${c.item.name} — ${formatPrice(c.item.price*c.qty)}${c.note?'\n  '+c.note:''}`),orderT('Subtotale: ','Subtotal: ')+formatPrice(subtotal/100),orderT('Consegna: ','Delivery: ')+formatPrice(fee/100),orderT('Totale: ','Total: ')+formatPrice((subtotal+fee)/100)].join('\n');
  document.getElementById('checkout-modal-total').textContent=formatPrice((subtotal+fee)/100);
 }
 async function openCheckoutModal(){
@@ -93,7 +93,7 @@ async function submitOrder(event){
   orderPending=null;orderStorage.set('hs-pending',null);orderStorage.set('hs-receipt',result.order);
   cart={};persistOrderDraft();renderMenu();renderCart();closeCheckoutModal();showOrderConfirmation(result.order);
  }catch(error){
-  if((error.status>=400&&error.status<500&&error.code!=='IDEMPOTENCY_CONFLICT')||['ORDERING_DISABLED','DELIVERY_UNVERIFIABLE','DELIVERY_CONFIG','DB_CONFIG'].includes(error.code)){
+  if((error.status>=400&&error.status<500&&error.code!=='IDEMPOTENCY_CONFLICT')||['ORDERING_DISABLED','DELIVERY_UNVERIFIABLE','DELIVERY_CONFIG','DB_CONFIG','DEMO_CONFIG'].includes(error.code)){
    orderPending=null;orderStorage.set('hs-pending',null);
    if(error.code==='MENU_CHANGED'){document.getElementById('review-cart').hidden=false;await loadOrderMenu();}
    if(error.code==='SLOT_CHANGED'){await loadAvailability();document.getElementById('choose-new-time').hidden=false;}
@@ -109,10 +109,10 @@ async function reviewChangedCart(){
 }
 function showOrderConfirmation(o){
  const el=document.getElementById('order-confirmation');el.replaceChildren();el.hidden=false;
- const title=document.createElement('h2');title.textContent=orderT('Ordine ricevuto: ','Order received: ')+o.number;el.append(title);
- const p=document.createElement('p');p.textContent=orderT('Accettato automaticamente. Il ristorante ti contatterà in caso di problemi o modifiche.','Automatically accepted. The restaurant will contact you if changes are needed.');el.append(p);
+ const title=document.createElement('h2');title.textContent=(o.is_demo?orderT('Ordine di prova: ','Test order: '):orderT('Ordine ricevuto: ','Order received: '))+o.number;el.append(title);
+ const p=document.createElement('p');p.textContent=o.is_demo?orderT('Dimostrazione completata. Nessun ordine reale verrà preparato.','Demonstration complete. No real order will be prepared.'):orderT('Accettato automaticamente. Il ristorante ti contatterà in caso di problemi o modifiche.','Automatically accepted. The restaurant will contact you if changes are needed.');el.append(p);
  const pre=document.createElement('div');pre.style.whiteSpace='pre-line';pre.textContent=[o.customer_name,o.email,o.phone,o.address,o.directions,`${o.mode==='delivery'?orderT('Consegna','Delivery'):orderT('Ritiro','Pickup')} · ${o.requested_date} · ${o.choice==='asap'?orderT('Il prima possibile (nessuna stima)','As soon as possible (no estimate)'):o.requested_time+orderT(' (richiesto)',' (requested)')}`,...o.items.map(i=>`${i.quantity} × ${i[orderEnglish?'name_en':'name_it']} · ${formatPrice(i.price_cents*i.quantity/100)}${i.note?'\n'+i.note:''}`),o.notes,orderT('Consegna: ','Delivery: ')+formatPrice(o.delivery_cents/100),orderT('Totale: ','Total: ')+formatPrice(o.total_cents/100)].filter(Boolean).join('\n');el.append(pre);
- const a=document.createElement('a');a.textContent=orderT('Informazioni e assistenza su WhatsApp','Information and help on WhatsApp');a.href='https://wa.me/393758067748?text='+encodeURIComponent(orderT('Informazioni sull’ordine ','Information about order ')+o.number);a.target='_blank';a.rel='noopener';el.append(a);
+ const a=document.createElement('a');a.textContent=orderT('Informazioni e assistenza su WhatsApp','Information and help on WhatsApp');a.href='https://wa.me/393758067748?text='+encodeURIComponent(orderT('Informazioni sull’ordine ','Information about order ')+o.number);a.target='_blank';a.rel='noopener';if(!o.is_demo)el.append(a);
  const close=document.createElement('button');close.type='button';close.className='order-button';close.textContent=orderT('Chiudi','Close');close.onclick=()=>{el.hidden=true;orderStorage.set('hs-receipt',null);};el.append(document.createElement('br'),close);el.focus();
 }
 

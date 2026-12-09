@@ -1,6 +1,6 @@
 # Verifica e stato della consegna
 
-Data: 8 dicembre 2026. **Implementazione e prove locali; nessuna pubblicazione o ricezione reale di email/Telegram.** Nessun account cliente è richiesto. WhatsApp rimane solo assistenza, con riferimento al numero dopo il salvataggio.
+Data: 8 dicembre 2026. **Implementazione e prove locali completate; prima pubblicazione Cloudflare riuscita. Ricezione reale di email/Telegram ancora da verificare.** Nessun account cliente è richiesto. WhatsApp rimane solo assistenza, con riferimento al numero dopo il salvataggio.
 
 ## Riprodurre le prove
 
@@ -13,7 +13,7 @@ npx wrangler d1 migrations apply hatasan-orders --local
 npx wrangler deploy --dry-run
 ```
 
-Il test API usa lo stesso handler Worker, WebCrypto per JWT/HMAC e SQLite con transazioni, foreign key e trigger. Il test browser usa Chrome con viewport smartphone 390×844 e tablet 1024×1366, il Worker reale collegato a SQLite locale e richieste provider intercettate. Le foto usano un adattatore R2 in memoria. I test non costituiscono una misura di latenza, quote o recapito dei servizi Cloudflare/Resend/Telegram/Geoapify.
+Il test API usa lo stesso handler Worker, WebCrypto per JWT/HMAC e SQLite con transazioni, foreign key e trigger. Il test browser usa Chrome con viewport smartphone 390×844 e tablet 1024×1366, il Worker reale collegato a SQLite locale, orologio di prova controllato a mezzogiorno e richieste provider intercettate. Le foto usano un adattatore R2 in memoria. I test non costituiscono una misura di latenza, quote o recapito dei servizi Cloudflare/Resend/Telegram/Geoapify.
 
 ## Copertura locale
 
@@ -29,16 +29,28 @@ Il test API usa lo stesso handler Worker, WebCrypto per JWT/HMAC e SQLite con tr
 - Simulazioni 429, errore di rete, processo interrotto e lease scaduta: email/Telegram indipendenti; chiave Resend stabile; Telegram incerto sospeso per evitare doppioni.
 - Webhook Resend firmato, evento duplicato, ritardo e consegna fuori ordine; “delivered” distinto da “Visto”.
 - Regressione delle otto pagine statiche IT/EN (home, menu, eventi, contatti) a 390 e 1440 px, senza overflow, con apertura/chiusura della navigazione mobile. Il widget prenotazioni non è stato completato né verificato sul servizio esterno.
+- Modalità demo: ordini respinti per email diverse da quella concordata, numero e conferma marcati DEMO, destinatari di entrambe le email fissati alla casella di prova anche dopo il cambio di configurazione. Il catalogo pubblico non espone l’indirizzo di prova.
 - Compatibilità del Worker video: 13 casi Range preesistenti. Build statica e bundle Worker in dry-run; migrazioni eseguite anche nel runtime D1 locale Wrangler.
 
 Screenshot delle prove in [evidence/](evidence/). Non sono prove di funzionamento su un iPhone/iPad fisico o Safari: per l'uso reale fare una prova sul tablet effettivo.
+
+## Prima verifica online — 8 dicembre 2026
+
+Il titolare ha confermato il deploy GitHub riuscito dopo aver aggiunto i permessi D1 al token effettivamente usato dal workflow. Verifiche HTTP eseguite sull’URL Cloudflare pubblicato, senza creare ordini o inviare notifiche:
+
+- `/index.html`: HTTP 200.
+- `/api/menu`: HTTP 200, 16 categorie e 133 piatti, `orderingEnabled: false`.
+- `/api/availability?mode=pickup`: HTTP 200, fuso Europe/Rome, ordinazione disabilitata.
+- `/staff/` e `/api/staff/orders` senza autenticazione: HTTP 302 verso il login del team `green-waterfall-fe64.cloudflareaccess.com`.
+
+D1, bucket R2 e configurazione Access sono stati predisposti dal titolare. L’utente autorizzato ha confermato il login interattivo con codice email e la visualizzazione delle sezioni Ordini, Menu, Orari e chiusure, Notifiche. Le modifiche staff, logout/scadenza sessione sul tablet e gli invii dei provider devono ancora essere collaudati online. Gli ordini restano disabilitati durante la configurazione.
 
 ## Da completare sui servizi reali
 
 Servono ancora:
 
-1. Database D1 remoto e relativo UUID, bucket R2 e permessi Cloudflare/GitHub aggiornati.
-2. Configurazione Access sui soli percorsi staff, email staff e durata sessione concordate; prova login/logout sul tablet del ristorante e verifica dal dominio workers.dev.
+1. Prova di logout e scadenza sessione sul tablet del ristorante; il primo login interattivo e la visualizzazione dell’area staff sono stati confermati dall’utente.
+2. Collaudo online delle modifiche menu, disponibilità e foto R2 tramite area staff.
 3. Un dominio mittente di cui si possano modificare i DNS, verifica Resend, API key e signing secret webhook.
 4. Account Telegram del titolare per BotFather, bot e gruppo privato, token e chat ID; nessun bot o gruppo è stato creato automaticamente.
 5. Chiave Geoapify e coordinate confermate del ristorante, con prova di un indirizzo dentro/fuori raggio e dell'indirizzo ambiguo.
@@ -47,4 +59,4 @@ Servono ancora:
 
 Dopo la configurazione effettuare due ordini marcati chiaramente TEST, uno IT e uno EN, verificando: riga D1, comparsa sul tablet, ricezione reale delle due email, eventi firmati Resend `sent` e `delivered`, messaggio nel gruppo e apertura del dettaglio dopo autenticazione. Verificare anche logout/sessione scaduta e riapertura del tablet. Registrare data, numeri ordine, destinatari di prova approvati ed esiti in questa sezione. Non chiamare “letta” una email solo perché Resend dice delivered.
 
-**Esiti reali attuali: non eseguiti.** Gli invii automatici e i tempi sul dispositivo non sono garantiti; il riferimento operativo è sempre il database con la schermata ordini.
+**Esiti reali attuali: prima pubblicazione e controlli pubblici verificati; ordini completi e ricezione delle notifiche ancora da provare.** Gli invii automatici e i tempi sul dispositivo non sono garantiti; il riferimento operativo è sempre il database con la schermata ordini.
