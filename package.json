@@ -8,7 +8,7 @@
     "media": "node scripts/optimize-media.mjs",
     "serve": "node docs/performance/optimized-site/scripts/serve.mjs .",
     "test:site": "npm run test:orders:browser",
-    "test:orders": "node --test --test-concurrency=1 tests/orders.test.mjs tests/cloudflare-access.test.mjs",
+    "test:orders": "node --test --test-concurrency=1 tests/orders.test.mjs tests/cloudflare-access.test.mjs tests/telegram-setup.test.mjs",
     "test:orders:browser": "npm run build && node tests/browser.mjs",
     "dev:orders": "wrangler dev --local",
     "db:migrate:local": "wrangler d1 migrations apply hatasan-orders --local",

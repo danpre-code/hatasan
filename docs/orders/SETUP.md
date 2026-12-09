@@ -1,6 +1,6 @@
 # Configurare il sistema ordini
 
-Implementazione locale per il Worker esistente `hatasan`. Il dominio attuale è `https://hatasan.temp1234.workers.dev`. La configurazione iniziale di D1, R2 e Cloudflare Access è stata eseguita dal titolare e la prima pubblicazione GitHub è riuscita l’8 dicembre 2026. Gli ordini sono ancora disabilitati durante il collaudo; Resend, Telegram e verifica indirizzi restano da configurare. I passaggi seguenti documentano la configurazione, da non ripetere sulle risorse già create.
+Implementazione locale per il Worker esistente `hatasan`. Il dominio attuale è `https://hatasan.temp1234.workers.dev`. La configurazione iniziale di D1, R2 e Cloudflare Access è stata eseguita dal titolare e la prima pubblicazione GitHub è riuscita l’8 dicembre 2026. Dal 9 dicembre 2026 è pubblicata la modalità DEMO con email di prova concordata, inizialmente con solo ritiro e poi anche con consegna. I segreti Resend e il webhook sono stati configurati dal titolare; la ricezione delle due email per ordini demo italiano e inglese e gli eventi di consegna Resend sono stati verificati. Il bot Telegram e il gruppo demo sono configurati, con primo messaggio ricevuto dopo reinvio dall’area staff e successivo invio automatico completo per l’ordine inglese. La verifica indirizzi è configurata e il primo ordine demo con consegna è stato verificato. I passaggi seguenti documentano la configurazione, da non ripetere sulle risorse già create.
 
 ## 1. Database e foto (una volta sola)
 
@@ -60,9 +60,19 @@ Per l’uso reale: verificare un dominio mittente, cambiare `RESEND_FROM`, contr
 
 Nell'app Telegram, il titolare deve creare il bot con **@BotFather**, comando `/newbot`, e un gruppo **privato “Ordini”**. Aggiungere il bot e lo staff, consentendo al bot di pubblicare messaggi. Non occorre renderlo amministratore se i permessi del gruppo consentono l'invio.
 
-Salvare il token come segreto. Per ottenere il chat ID, inviare un messaggio di prova nel gruppo menzionando il bot e consultare `getUpdates` con un client locale, mantenendo token e risposta fuori da Git e dai log condivisi. Gli ID dei supergruppi iniziano normalmente con `-100`. Non impostare un webhook Telegram: questo sistema invia messaggi e non richiede comandi dal gruppo. La creazione tramite BotFather richiede l'account Telegram del titolare e non è stata eseguita.
+Per il collaudo del 9 dicembre 2026 l’utente ha creato `@hatasan_bologna_ordini_bot` e il gruppo “Ordini Demo Hata San”, salvato `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID` in Cloudflare e confermato la ricezione del primo messaggio demo dopo “Riprova invio” nell’area staff.
+
+Per ottenere il chat ID creare un gruppo privato di prova, aggiungere il bot e inviare nel gruppo `/start@hatasan_bologna_ordini_bot`. Poi eseguire:
+
+```sh
+node scripts/telegram-chat-id.mjs hatasan_bologna_ordini_bot
+```
+
+Il comando chiede nuovamente il token con input nascosto, verifica il nome del bot e legge `getUpdates` senza inviare messaggi o confermare/cancellare gli aggiornamenti. Ripristina i tipi di aggiornamento predefiniti con `allowed_updates: []`, evitando filtri precedenti, e attende fino a 20 secondi: durante la ricerca inviare un nuovo `/start@hatasan_bologna_ordini_bot` nel gruppo. Il filtro vale per gli aggiornamenti successivi alla chiamata; se la ricerca termina prima dell’invio, inviare il comando Telegram e ripetere la ricerca. Mostra soltanto titolo, tipo e ID dei gruppi; non salva il token né mostra i messaggi privati. Copiare l’ID completo, compreso il segno meno, nel segreto `TELEGRAM_CHAT_ID`. Gli ID dei supergruppi iniziano normalmente con `-100`. Non impostare un webhook Telegram: questo sistema invia messaggi e non richiede comandi dal gruppo. La creazione tramite BotFather richiede l’account Telegram del titolare. Una volta configurato il gruppo, il recupero automatico può pubblicare anche il messaggio demo precedentemente bloccato; le email già inviate non vengono ripetute.
 
 ## 5. Raggio di consegna
+
+Il 9 dicembre 2026 l’utente ha confermato il salvataggio di `GEOAPIFY_API_KEY`, l’inserimento delle coordinate proposte (44.480618, 11.362082) e l’abilitazione della consegna dall’area staff. L’API pubblica conferma la consegna abilitata con 8 giorni disponibili e `demo: true` nel catalogo. Il primo ordine demo con consegna all’indirizzo del ristorante è stato accettato con distanza salvata di circa 0,014 km, due email consegnate e Telegram inviato. Blocchi fuori raggio e per indirizzo incompleto verificati dall’utente.
 
 Creare una chiave Geoapify per il controllo dell'indirizzo sul server. Configurare le coordinate esatte di Via Augusto Murri 77 nell'area staff. Il server richiede un risultato a livello di edificio, civico e confidenza almeno 0,9, poi verifica **5 km in linea d'aria**, senza fidarsi di coordinate inviate dal browser. La definizione del raggio va confermata con il ristoratore. Indirizzi ambigui o servizio indisponibile bloccano la consegna; il cliente conserva i dati e può scegliere il ritiro o chiedere assistenza. Il servizio riceve soltanto l'indirizzo, senza nome/email/telefono. L'attribuzione Geoapify/OpenStreetMap è mostrata nel checkout. [Documentazione geocodifica e confidenza](https://apidocs.geoapify.com/docs/geocoding/forward-geocoding/).
 
