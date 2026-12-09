@@ -45,7 +45,7 @@ function populateOrderSlots(){
  const select=document.getElementById('time-slot-select'),date=document.getElementById('order-date').value,old=select.value;
  const d=orderAvailability?.days.find(d=>d.date===date);
  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome'}).format(new Date(orderAvailability?.serverTime||Date.now()));
- select.innerHTML=(orderAvailability?.asap&&date===today?'<option value="asap">'+orderT('Il prima possibile · nessuna stima garantita','As soon as possible · no guaranteed estimate')+'</option>':'')+(d?.slots||[]).map(t=>`<option value="${t}">${t} · ${orderT('richiesto','requested')}</option>`).join('');
+ select.innerHTML=(orderAvailability?.asap&&date===today?'<option value="asap">'+orderT('Il prima possibile · nessuna stima garantita','As soon as possible · no guaranteed estimate')+'</option>':'')+(d?.slots||[]).map(t=>`<option value="${t}">${t}</option>`).join('');
  if([...select.options].some(o=>o.value===old))select.value=old;
  if(!select.options.length)select.innerHTML='<option value="">'+orderT('Nessuna fascia disponibile','No times available')+'</option>';
  selectedTime=(date?date+' · ':'')+(select.selectedOptions[0]?.textContent||'');renderCart();

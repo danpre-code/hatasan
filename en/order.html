@@ -200,12 +200,10 @@
                             </button>
                         </div>
 
-                        <div class="relative">
-                            <label class="sr-only" for="order-date">Requested date</label>
-                            <select id="order-date" aria-label="Requested date" class="order-select" onchange="populateOrderSlots()"></select>
-                            <select id="time-slot-select" aria-label="Requested time" onchange="updateTimeSlot(this.options[this.selectedIndex]?.textContent || '')" class="order-select"></select>
-                            <svg class="w-4 h-4 text-[var(--accent-gold)] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                            <svg class="w-3.5 h-3.5 text-gray-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        <div class="order-schedule">
+                            <label class="sr-only" for="order-date">Date</label>
+                            <select id="order-date" aria-label="Date" class="order-select" onchange="populateOrderSlots()"></select>
+                            <select id="time-slot-select" aria-label="Time" onchange="updateTimeSlot(this.options[this.selectedIndex]?.textContent || '')" class="order-select"></select>
                         </div>
                     </div>
                 </div>
