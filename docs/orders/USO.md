@@ -1,5 +1,13 @@
 # Uso quotidiano e recupero dati
 
+## Inizio dell’ordine
+
+Le pagine ordini italiana e inglese aprono un popup con ritiro/consegna, giorno e orario. Per la consegna, il cliente inserisce via, numero civico e città: prima di proseguire al menu il server verifica l’indirizzo con le stesse regole applicate all’invio finale. Un indirizzo fuori raggio o non identificabile resta nel modulo con un messaggio; si può correggerlo, scegliere il ritiro o premere **Do solo un’occhiata** per consultare il menu con il flusso precedente.
+
+Le scelte confermate e l’indirizzo passano alla pagina, al checkout e al riepilogo dell’ordine. **Modifica dettagli** nella pagina e il comando di modifica nel checkout riaprono il popup senza svuotare il carrello o i contatti. Annullare una modifica conserva le scelte precedenti. I dati restano nella sessione della scheda e vengono riproposti a una ricarica, se gli orari sono ancora disponibili. Anche il checkout continua a consentire la modifica dell’indirizzo e a verificarlo sul server all’invio.
+
+La prevalidazione non crea ordini né invia notifiche. Se la verifica o gli orari non sono disponibili, **Do solo un’occhiata** resta utilizzabile. Un invio precedente ancora da verificare riapre direttamente il checkout con il tentativo originale, senza modificarne i dati.
+
 ## Tablet
 
 Aprire `https://hatasan.temp1234.workers.dev/staff/` e accedere con un'email autorizzata. Tenere il tablet alimentato e lo schermo attivo durante il servizio: un dispositivo sospeso non può garantire aggiornamenti o suoni. La pagina mostra lo stato della connessione e l'ora dell'ultimo aggiornamento riuscito; dopo una disconnessione riprova automaticamente.

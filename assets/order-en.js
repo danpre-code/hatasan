@@ -356,7 +356,7 @@
             persistOrderDraft();
         }
 
-        function setServiceMode(mode) {
+        function setServiceMode(mode, availability) {
             if (mode !== serviceMode && guardOrderChange()) return;
             serviceMode = mode;
             const btnPickup = document.getElementById('btn-pickup');
@@ -370,7 +370,8 @@
                 btnPickup.className = "flex-1 sm:flex-initial px-4 py-2 rounded-md text-xs uppercase tracking-widest font-medium transition-all text-gray-400 hover:text-white";
             }
             renderCart();
-            loadAvailability();
+            if (availability) { availabilityRequest++; applyOrderAvailability(availability); return; }
+            return loadAvailability();
         }
 
         function updateTimeSlot(val) {

@@ -2,6 +2,8 @@
 
 Aggiornato al 9 dicembre 2026. **Implementazione e prove locali completate; pubblicazione Cloudflare e ordini demo italiano e inglese verificati con due email e un messaggio Telegram ricevuti per ciascun ordine.** Nessun account cliente è richiesto. WhatsApp rimane solo assistenza, con riferimento al numero dopo il salvataggio.
 
+Il popup iniziale con prevalidazione dell’indirizzo e modifica delle preferenze è coperto dalle prove locali descritte sotto. La prevalidazione non crea ordini né invia notifiche.
+
 ## Riprodurre le prove
 
 ```sh
@@ -13,10 +15,11 @@ npx wrangler d1 migrations apply hatasan-orders --local
 npx wrangler deploy --dry-run
 ```
 
-Il test API usa lo stesso handler Worker, WebCrypto per JWT/HMAC e SQLite con transazioni, foreign key e trigger. Il test browser usa Chrome con viewport smartphone 390×844 e tablet 1024×1366, il Worker reale collegato a SQLite locale, orologio di prova controllato a mezzogiorno e richieste provider intercettate. Le foto usano un adattatore R2 in memoria. I test non costituiscono una misura di latenza, quote o recapito dei servizi Cloudflare/Resend/Telegram/Geoapify.
+Il test API usa lo stesso handler Worker, WebCrypto per JWT/HMAC e SQLite con transazioni, foreign key e trigger. Il test browser usa Chrome con viewport smartphone da 320×700, desktop 1440×900 e tablet 1024×1366, il Worker reale collegato a SQLite locale, orologio di prova controllato a mezzogiorno e richieste provider intercettate. Le foto usano un adattatore R2 in memoria. I test non costituiscono una misura di latenza, quote o recapito dei servizi Cloudflare/Resend/Telegram/Geoapify. Per salvare le schermate fuori dal repository, impostare `ORDER_EVIDENCE_DIR` prima di eseguire il test browser.
 
 ## Copertura locale
 
+- Popup iniziale in italiano e inglese a 320, 390 e 1440 px: consultazione senza preferenze, prevalidazione fuori raggio, conservazione di indirizzo/giorno/orario alla ricarica e nel checkout, modifiche senza perdere carrello/contatti, annullamento, navigazione da tastiera e consultazione offline. Risposte tardive e controlli annullati non sovrascrivono le scelte; un orario scaduto richiede una nuova conferma. L’ordine di consegna completo conserva i dati selezionati nel popup. L’API di prevalidazione controlla origine, formato, disponibilità e raggio senza creare ordini o notifiche.
 - Importazione di 133 piatti/16 categorie, nomi/descrizioni IT/EN e prezzi originali; migrazioni ripetibili senza perdere ordini.
 - Checkout completo da smartphone in italiano (ritiro) e inglese (consegna), programmato e “Il prima possibile”; conferma con numero e riepilogo. La scelta ASAP e la stima assente sono salvate separatamente.
 - Calendario settimanale con più servizi, chiusure ed eccezioni, minimo anticipo distinto, scadenza della fascia, conversione Europe/Rome in inverno/estate e ore mancanti/ripetute ai cambi DST.

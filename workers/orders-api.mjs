@@ -184,6 +184,15 @@ export async function handleOrders(request,env,ctx) {
    const s=JSON.parse((await env.DB.prepare('SELECT json FROM settings WHERE id=1').first()).json);
    return json(availability(s,u.searchParams.get('mode')||'pickup'));
   }
+  if(p==='/api/delivery/check'&&request.method==='POST'){
+   sameOrigin(request,env);
+   const input=await body(request,2000),address=textField(input?.address,'Indirizzo',300);
+   const s=JSON.parse((await env.DB.prepare('SELECT json FROM settings WHERE id=1').first()).json);
+   assert(s.confirmed,'ORDERING_DISABLED','Ordini temporaneamente non disponibili / ordering temporarily unavailable',503);
+   assert(s.delivery.enabled,'DELIVERY_DISABLED','Consegna non disponibile. Scegli il ritiro / delivery unavailable, choose pickup',409);
+   const result=await deliveryCheck({mode:'delivery',customer:{address}},s,env);
+   return json({deliverable:true,address:result.formatted});
+  }
   if(p==='/api/orders'&&request.method==='POST')return await createOrder(request,env,ctx);
   if(p==='/api/webhooks/resend'&&request.method==='POST')return await resendWebhook(request,env);
   return json({code:'NOT_FOUND',message:'Endpoint non trovato'},404);

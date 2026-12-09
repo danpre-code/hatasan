@@ -2,7 +2,7 @@
 const orderEnglish=document.documentElement.lang.startsWith('en');
 const orderT=(it,en)=>orderEnglish?en:it;
 function escapeOrderHtml(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-let orderCatalogue=null,orderOnline=false,orderAvailability=null,orderBusy=false,orderPending=null,orderDraftReady=false,checkoutSelection=null,menuRequest=0,availabilityRequest=0;
+let orderCatalogue=null,orderOnline=false,orderAvailability=null,orderBusy=false,orderPending=null,orderDraftReady=false,checkoutSelection=null,menuRequest=0,availabilityRequest=0,orderPreferredSelection=null;
 const orderStorage={get(k){try{return JSON.parse(sessionStorage.getItem(k));}catch{return null;}},set(k,v){try{sessionStorage.setItem(k,JSON.stringify(v));}catch{}}};
 async function orderApi(path,options={}){
  const r=await fetch(path,{...options,headers:{'Content-Type':'application/json',...options.headers},signal:AbortSignal.timeout(20000),cache:'no-store'});
@@ -12,7 +12,9 @@ async function orderApi(path,options={}){
 function persistOrderDraft(){
  if(!orderDraftReady)return;
  const fields={};for(const id of ['cust-name','cust-email','cust-phone','cust-address','cust-directions','cust-notes'])fields[id]=document.getElementById(id)?.value||'';
- orderStorage.set('hs-draft',{cart,fields,mode:serviceMode});
+ const selection=selectionFromForm();
+ orderStorage.set('hs-draft',{cart,fields,mode:serviceMode,selection:selection.date&&selection.time?selection:orderPreferredSelection});
+ updateOrderAddressSummary();
 }
 function buildOrderMenu(c){
  return c.categories.filter(cat=>/^[a-z0-9-]+$/.test(cat.id)).map(cat=>({id:cat.id,title:cat['name_'+(orderEnglish?'en':'it')],items:c.dishes.filter(d=>d.category_id===cat.id&&/^[a-z0-9-]+$/.test(d.id)).map(d=>({...d,name:d['name_'+(orderEnglish?'en':'it')],desc:d['description_'+(orderEnglish?'en':'it')],price:d.price_cents/100}))}));
@@ -31,22 +33,33 @@ async function loadOrderMenu(){
  }
  renderCategoryNav();renderMenu();renderCart();
 }
+function orderDateOptions(a){
+ return a.days.map(d=>`<option value="${d.date}">${escapeOrderHtml(new Intl.DateTimeFormat(orderEnglish?'en-GB':'it-IT',{dateStyle:'full',timeZone:'Europe/Rome'}).format(new Date(d.date+'T12:00:00Z')))}</option>`).join('');
+}
+function orderTimeOptions(a,date,compact=false){
+ const d=a?.days.find(d=>d.date===date);
+ const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome'}).format(new Date(a?.serverTime||Date.now()));
+ return (a?.asap&&date===today?'<option value="asap">'+(compact?orderT('Il prima possibile','As soon as possible'):orderT('Il prima possibile · nessuna stima garantita','As soon as possible · no guaranteed estimate'))+'</option>':'')+(d?.slots||[]).map(t=>`<option value="${t}">${t}</option>`).join('');
+}
+function applyOrderAvailability(a){
+ const day=document.getElementById('order-date'),date=orderPreferredSelection?.date||day.value;
+ orderAvailability=a;day.innerHTML=orderDateOptions(a);
+ if(a.days.some(d=>d.date===date))day.value=date;
+ populateOrderSlots(orderPreferredSelection?.time);orderPreferredSelection=null;
+}
 async function loadAvailability(){
  const requestId=++availabilityRequest,mode=serviceMode;
  try{
-  const a=await orderApi('/api/availability?mode='+mode),day=document.getElementById('order-date'),old=day.value;
-  if(requestId!==availabilityRequest||mode!==serviceMode)return;orderAvailability=a;
-  day.innerHTML=a.days.map(d=>`<option value="${d.date}">${escapeOrderHtml(new Intl.DateTimeFormat(orderEnglish?'en-GB':'it-IT',{dateStyle:'full',timeZone:'Europe/Rome'}).format(new Date(d.date+'T12:00:00Z')))}</option>`).join('');
-  if(a.days.some(d=>d.date===old))day.value=old;
-  populateOrderSlots();
+  const a=await orderApi('/api/availability?mode='+mode);
+  if(requestId!==availabilityRequest||mode!==serviceMode)return;
+  applyOrderAvailability(a);
  }catch{if(requestId!==availabilityRequest||mode!==serviceMode)return;orderAvailability=null;document.getElementById('time-slot-select').innerHTML='<option value="">'+orderT('Orari non disponibili','Times unavailable')+'</option>';}
 }
-function populateOrderSlots(){
+function populateOrderSlots(preferredTime){
  const select=document.getElementById('time-slot-select'),date=document.getElementById('order-date').value,old=select.value;
- const d=orderAvailability?.days.find(d=>d.date===date);
- const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome'}).format(new Date(orderAvailability?.serverTime||Date.now()));
- select.innerHTML=(orderAvailability?.asap&&date===today?'<option value="asap">'+orderT('Il prima possibile · nessuna stima garantita','As soon as possible · no guaranteed estimate')+'</option>':'')+(d?.slots||[]).map(t=>`<option value="${t}">${t}</option>`).join('');
- if([...select.options].some(o=>o.value===old))select.value=old;
+ select.innerHTML=orderTimeOptions(orderAvailability,date);
+ const time=preferredTime||old;
+ if([...select.options].some(o=>o.value===time))select.value=time;
  if(!select.options.length)select.innerHTML='<option value="">'+orderT('Nessuna fascia disponibile','No times available')+'</option>';
  selectedTime=(date?date+' · ':'')+(select.selectedOptions[0]?.textContent||'');renderCart();
 }
@@ -75,6 +88,7 @@ async function openCheckoutModal(){
 function lockPendingForm(){
  const pending=!!orderPending;
  for(const field of document.querySelectorAll('#checkout-form input,#checkout-form textarea'))field.disabled=pending;
+ document.getElementById('edit-checkout-setup').disabled=pending||orderBusy;
  const btn=document.querySelector('#checkout-form button[type=submit]');btn.disabled=orderBusy;btn.textContent=orderBusy?orderT('Invio…','Sending…'):pending?orderT('Verifica / ritenta lo stesso ordine','Check / retry the same order'):orderT('Conferma e invia ordine','Confirm and place order');
 }
 async function submitOrder(event){

@@ -204,6 +204,10 @@
                             <label class="sr-only" for="order-date">Data</label>
                             <select id="order-date" aria-label="Data" class="order-select" onchange="populateOrderSlots()"></select>
                             <select id="time-slot-select" aria-label="Orario" onchange="updateTimeSlot(this.options[this.selectedIndex]?.textContent || '')" class="order-select"></select>
+                            <div class="order-setup-summary">
+                                <span id="order-address-summary" hidden></span>
+                                <button type="button" id="edit-order-setup" onclick="openOrderSetup()">Modifica dettagli</button>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -412,7 +416,37 @@
         </div>
     </div>
 
-    <!-- MODALE DI CHECKOUT FINALE -->
+    <!-- PREFERENZE INIZIALI DELL'ORDINE -->
+    <dialog id="order-setup-modal" class="order-setup-modal" aria-labelledby="order-setup-title" aria-describedby="order-setup-description" onkeydown="trapOrderSetupFocus(event)" oncancel="event.preventDefault(); closeOrderSetup()">
+        <p class="order-setup-eyebrow">Hata San · Take Away &amp; Delivery</p>
+        <h2 id="order-setup-title" class="zuma-font">Come vuoi ordinare?</h2>
+        <p id="order-setup-description">Scegli modalità, giorno e orario. Per la consegna verifichiamo subito il tuo indirizzo.</p>
+        <form id="order-setup-form" onsubmit="submitOrderSetup(event)">
+            <fieldset id="order-setup-fields">
+                <fieldset class="order-setup-modes">
+                    <legend>Modalità</legend>
+                    <label><input type="radio" name="mode" value="pickup" checked onchange="loadOrderSetupAvailability()"><span>Ritiro (Pickup)</span></label>
+                    <label><input type="radio" name="mode" value="delivery" onchange="loadOrderSetupAvailability()"><span>Consegna</span></label>
+                </fieldset>
+                <p id="setup-pickup-note" class="order-setup-note">Ritiro in Via Augusto Murri, 77 · Bologna</p>
+                <div class="order-setup-datetime">
+                    <label class="order-field" for="setup-date">Giorno<select id="setup-date" class="order-select" required disabled onchange="populateOrderSetupSlots()"><option value="">Caricamento…</option></select></label>
+                    <label class="order-field" for="setup-time">Orario<select id="setup-time" class="order-select" required disabled><option value="">Caricamento…</option></select></label>
+                </div>
+                <p class="order-setup-note">L’orario è una preferenza: ti contattiamo in caso di modifiche.</p>
+                <div id="setup-address-fields" hidden>
+                    <label class="order-field" for="setup-address">Indirizzo di consegna<input id="setup-address" type="text" autocomplete="street-address" maxlength="300" placeholder="Via, numero civico e città" aria-describedby="setup-address-help"></label>
+                    <p id="setup-address-help" class="order-setup-note">Consegna gratuita entro 5 km · Ordine minimo 30 €. Inserisci anche il numero civico per verificare la zona.</p>
+                    <p class="order-setup-attribution">Verifica indirizzi: <a href="https://www.geoapify.com/" target="_blank" rel="noopener">Geoapify</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></p>
+                </div>
+            </fieldset>
+            <p id="order-setup-status" class="order-setup-note" role="status"></p>
+            <p id="order-setup-error" class="order-error" role="alert"></p>
+            <button type="submit" id="order-setup-continue" class="order-button order-setup-submit" disabled>Continua al menu</button>
+        </form>
+        <button type="button" id="order-setup-browse" class="order-setup-browse" onclick="closeOrderSetup()">Do solo un’occhiata</button>
+    </dialog>
+
     <div id="checkout-modal" role="dialog" aria-modal="true" aria-label="Checkout" class="fixed inset-0 z-50 hidden items-center justify-center p-4 overflow-y-auto">
         <div class="absolute inset-0 bg-black/85" onclick="closeCheckoutModal()"></div>
         <div class="relative bg-zinc-950 border border-[var(--accent-gold)]/40 rounded-xl max-w-lg w-full p-6 md:p-8 shadow-2xl z-10 my-8">
@@ -422,6 +456,8 @@
 
             <h3 class="text-2xl zuma-font text-white tracking-wider mb-1">COMPLETA L'ORDINE</h3>
             <p id="checkout-summary-tag" class="text-xs text-[var(--accent-gold)] uppercase tracking-widest mb-6">Ritiro in Via Augusto Murri, 77</p>
+
+            <button type="button" id="edit-checkout-setup" class="order-setup-edit" onclick="openOrderSetup(true)">Modifica ritiro, consegna, giorno o orario</button>
 
             <form id="checkout-form" oninput="persistOrderDraft()" onsubmit="submitOrder(event)" class="space-y-4">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -439,7 +475,7 @@
                 <div id="delivery-address-fields" class="hidden space-y-4">
                     <div>
                         <label for="cust-address" class="block text-[11px] uppercase tracking-wider text-gray-400 mb-1.5">Indirizzo di Consegna (Bologna - entro 5 km) *</label>
-                        <input type="text" id="cust-address" maxlength="300" autocomplete="street-address" placeholder="Via, Numero Civico, Citofono" class="w-full bg-black border border-white/15 rounded-lg px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-[var(--accent-gold)]">
+                        <input type="text" id="cust-address" maxlength="300" autocomplete="street-address" placeholder="Via, numero civico e città" class="w-full bg-black border border-white/15 rounded-lg px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-[var(--accent-gold)]">
                     </div>
                 </div>
 
@@ -484,6 +520,7 @@
 
     <script src="assets/order-client.js"></script>
     <script src="assets/order-it.js"></script>
+    <script src="assets/order-setup.js"></script>
     <script src="assets/order-init.js"></script>
 </body>
 </html>
